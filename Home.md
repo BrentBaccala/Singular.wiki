@@ -1,3 +1,4 @@
-Hi!
-Hey!
-Welcome to the Singular wiki!
+Welcome to the Singular2' wiki!
+
+
+Read: [[How To Contribute]]
