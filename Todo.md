@@ -8,7 +8,7 @@
 # Ideas for improving _libpolys_:
 
 * we have a lot of **easy** to-get-get-rid-of-warnings (in compile time): eliminate them.
-* Try to use clang / Sun-Studio-compiler for libpolys: don't work as of now :( 
+* try to make use of **clang** and **Sun-Studio-compiler** for _libpolys_: don't work as of now :( 
 * no `n_InpAdd`/`n_InpDiv`: only `n_InpMult`!
 
 * Moreover we have 3 (!) variants of division **WITHOUT ANY DESCRIPTIONS!!!**:
