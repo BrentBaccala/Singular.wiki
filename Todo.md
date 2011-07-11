@@ -1,4 +1,13 @@
+Ideas for Singular on top of _libpolys_:
+
+1. make script
+1. eliminate mod2.h (replace by aux...h)
+1. try _compiling_ a .cc with _all_ the _header_ #includes inside!
+
+
 Ideas for improving _libpolys_:
+
+* we have a lot of **easy** to-get-get-rid-of-warnings (in compile time): eliminate them.
 
 * no `n_InpAdd`/`n_InpDiv`: only `n_InpMult`!
 
