@@ -1,20 +1,28 @@
 Ideas for Singular on top of _libpolys_:
 
 1. make script
-1. eliminate mod2.h (replace by aux...h)
-1. try _compiling_ a .cc with _all_ the _header_ #includes inside!
+1. eliminate `mod2.h` (replace by `aux...h`)
+1. try _compiling_ a **.cc** with _all_ the _header_ `#include`s inside!
 
 
 Ideas for improving _libpolys_:
 
 * we have a lot of **easy** to-get-get-rid-of-warnings (in compile time): eliminate them.
 
+* In the face of brand new extension fields by Frank: the following seem to be _deprecated_:
+  1. `number ndPar(int, const coeffs r) { return n_Init(0,r); }`
+  1. `int    ndParDeg(number, const coeffs) { return 0; }`
+
+together with the corresponding `n_Par/n_ParDeg`...right??? 
+
+
+
 * no `n_InpAdd`/`n_InpDiv`: only `n_InpMult`!
 
 * Moreover we have 3 (!) variants of division **WITHOUT ANY DESCRIPTIONS!!!**:
-  1. number n_Div(number a, number b, const coeffs r)
-  1. number n_IntDiv(number a, number b, const coeffs r)
-  1. number n_ExactDiv(number a, number b, const coeffs r)
+  1. `number n_Div(number a, number b, const coeffs r)`
+  1. `number n_IntDiv(number a, number b, const coeffs r)`
+  1. `number n_ExactDiv(number a, number b, const coeffs r)`
 
 * Writing/reading/conversion-to-string OF polynomials/numbers is **very** inconsistent and misleading!
 * number output (`n_Write`) _MUST NOT_ change a number!
