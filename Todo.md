@@ -17,5 +17,5 @@ Ideas for improving _libpolys_:
   1. number n_ExactDiv(number a, number b, const coeffs r)
 
 * Writing/reading/conversion-to-string OF polynomials/numbers is **very** inconsistent and misleading!
-
+* number output (`n_Write`) _MUST NOT_ change a number!
 * Only n_Test(NUMBER, COEFFS): no way to test a domain consistency... same for polys/rings?
