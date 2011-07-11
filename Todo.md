@@ -21,6 +21,15 @@
 * same goes for the conversion to integer by `n_Int`!
 * Only n_Test(NUMBER, COEFFS): no way to test a domain consistency... same for polys/rings?
 
+### Errors in _libpolys_:
+
+* 
+*
+
+
+
+
+
 ### Note: Frank will take a look!
 
 * In the face of brand new extension fields by Frank: the following seem to be _obsolete_ together with the corresponding `n_Par/n_ParDeg`...right??? 
