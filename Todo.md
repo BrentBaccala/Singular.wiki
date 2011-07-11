@@ -18,4 +18,5 @@ Ideas for improving _libpolys_:
 
 * Writing/reading/conversion-to-string OF polynomials/numbers is **very** inconsistent and misleading!
 * number output (`n_Write`) _MUST NOT_ change a number!
+* same goes for the conversion to integer by `n_Int`!
 * Only n_Test(NUMBER, COEFFS): no way to test a domain consistency... same for polys/rings?
