@@ -1,5 +1,5 @@
 # Ideas for Singular on top of _libpolys_:
-
+1. svn rebase!
 1. make script
 1. eliminate `mod2.h` (replace by `aux...h`)
 1. try _compiling_ a **.cc** with _all_ the _header_ `#include`s inside!
@@ -16,7 +16,8 @@
   1. `number n_IntDiv(number a, number b, const coeffs r)`
   1. `number n_ExactDiv(number a, number b, const coeffs r)`
 
-* Writing/reading/conversion-to-string OF polynomials/numbers is **very** inconsistent and misleading!
+* Writing/reading/conversion-to-string OF polynomials/numbers is **very** inconsistent and misleading:
+ `n_Write`/`p_Write` should take reporter as an argument (can be optionally = standard reporter)
 * number output (`n_Write`) _MUST NOT_ change a number!
 * same goes for the conversion to integer by `n_Int`!
 * Only n_Test(NUMBER, COEFFS): no way to test a domain consistency... same for polys/rings?
