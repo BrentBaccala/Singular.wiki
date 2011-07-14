@@ -8,6 +8,10 @@
 # Ideas for improving _libpolys_:
 
 * we have a lot of **easy** to-get-get-rid-of-warnings (in compile time): eliminate them.
+
+* create a single libpolys.a (and libpolys.so!?) 
+  out of all our libraries (libpolys/misc.a .... etc)
+
 * try to make use of **clang** and **Sun-Studio-compiler** for _libpolys_: don't work as of now :( 
 * no `n_InpAdd`/`n_InpDiv`: only `n_InpMult`!
 
@@ -16,7 +20,8 @@
   1. `number n_IntDiv(number a, number b, const coeffs r)`
   1. `number n_ExactDiv(number a, number b, const coeffs r)`
 
-* Writing/reading/conversion-to-string OF polynomials/numbers is **very** inconsistent and misleading:
+* Writing/reading/conversion-to-string OF polynomials/numbers is 
+  **very** inconsistent and misleading:
  `n_Write`/`p_Write` should take reporter as an argument (can be optionally = standard reporter)
 * number output (`n_Write`) _MUST NOT_ change a number!
 * same goes for the conversion to integer by `n_Int`!
