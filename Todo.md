@@ -3,7 +3,9 @@
 1. make script
 1. eliminate `mod2.h` (replace by `aux...h`)
 1. reintroduce currRing/rSetCurrRing()
-1. try _compiling_ a **.cc** with _all_ the _header_ `#include`s inside!
+1. try _compiling_ a **.cc** with _all_ the _headerh_ `#included inside! (mostly done)
+1. try _compiling_ a **.cc** with _all_ the _sources_ `#included inside! (mostly done)
+1. deal with structs.h!
 
 
 # Ideas for improving _libpolys_:
