@@ -7,6 +7,9 @@
 1. try _compiling_ a **.cc** with _all_ the _sources_ `#included inside! (mostly done)
 1. deal with structs.h!
 
+1. install `coeffs/mpr_complex.h` and `factory/templates/ftmpl_list.h`
+1. what about `longrat.h` `modulop.h` (i placed dummy including coeffs/number for now)
+1. deal with other dummy's (re-introduced stubs instead of correcting lots of code)
 
 # Ideas for improving _libpolys_:
 
