@@ -71,6 +71,58 @@
   * F4.h // uses tgb_internal
   * si_gmp.h // remove this!
 
+   * digitech.cc
+   * eigenval.cc
+   * f5c.cc
+   * F5cLists.cc
+   * f5data.cc
+   * f5gb.cc
+   * f5lists.cc
+   * fast_maps.cc
+   * fast_mult.cc
+   * febase.cc
+   * feread.cc
+   * fglmcomb.cc
+   * fglmgauss.cc
+   * fglmhom.cc
+   * fglmvec.cc
+   * fglmzero.cc
+   * gfan.cc
+   * GMPrat.cc
+   * gr_kstd2.cc
+   * hdegree.cc
+   * hilb.cc
+   * hutil.cc
+   * ideals.cc
+   * int64vec.cc
+   * khstd.cc
+   * kspoly.cc
+   * kstd1.cc
+   * kstd2.cc
+   * kstdfac.cc
+   * kutil.cc
+   * linearAlgebra.cc
+   * misc.cc
+   * multicnt.cc
+   * npolygon.cc
+   * ratgring.cc
+   * ringgb.cc
+   * semic.cc
+   * shiftgb.cc
+   * spectrum.cc
+   * splist.cc
+   * syz.cc
+   * syz0.cc
+   * syz1.cc
+   * syz2.cc
+   * syz3.cc
+   * tgb.cc
+   * tgbgauss.cc
+   * timer.cc
+   * units.cc
+   * walkMain.cc
+   * walkProc.cc
+   * walkSupport.cc
 
 
 # Ideas for improving _libpolys_:
