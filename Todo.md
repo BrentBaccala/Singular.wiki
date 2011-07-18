@@ -20,7 +20,8 @@
   * tgb_internal.h // uses kutil :(
   * F4.h // uses tgb_internal
   * si_gmp.h // remove this!
-1.  Coordinate work with other _active!_ people (please assign yourself) for working through files
+1. Find out all possible "HAVE_*" (which were not yet set) and define them in mod2.h for the time being!
+1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
 
@@ -30,7 +31,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 
   * digitech.cc
   * eigenval.cc
-  * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Cristian, these need HAVE_F5C...)
+  * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Christian, should we define HAVE_F5C in mod2.h?)
   * fast_maps.cc
   * fast_mult.cc
   * `febase.cc` / `febase.h` (Hans?)
@@ -43,7 +44,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * fglmzero.cc
   * ~~gfan.cc~~ (already fine)
   * ~~GMPrat.cc~~ (already fine)
-  * gr_kstd2.cc
+  * gr_kstd2.cc (Oleksandr)
   * hdegree.cc
   * hilb.cc
   * hutil.cc
@@ -78,11 +79,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * walkMain.cc
   * walkProc.cc
   * walkSupport.cc
-  * These are missing in makefile:
   * kInline.cc
   * kpolys.cc
   * ~~mmalloc.cc~~ (already fine)
-  * // tgb_obsolete.cc // ?
+  * `tgb_obsolete.cc` // remove it???
 
 # Ideas for improving _libpolys_:
 
