@@ -1,14 +1,54 @@
-# Ideas for Singular on top of _libpolys_:
+# Ideas for Singular on top of _libpolys_
+
+## Fix the compilation of _libkernel.a_ (`BASE/kernel`):
 1. svn rebase!
-1. make script
+1. make script (just `make` in `BASE/kernel`)
 1. eliminate `mod2.h` (replace by `aux...h`)
 1. reintroduce currRing/rSetCurrRing()
-1. try _compiling_ a **.cc** with _all_ the _headerh_ `#included inside! (mostly done)
-1. try _compiling_ a **.cc** with _all_ the _sources_ `#included inside! (mostly done)
+1. try _compiling_ a **test.cc** with _all_ the _headerh_ `#included inside (`make test.o` in `BASE/kernel`): 
+  * works except for `kutil.h`
+  * what is wrong with `kutil.h`? try to fix...
+1. try _compiling_ a **test.cc** with _all_ the _sources_ `#included inside (`make test.o` in `BASE/kernel`): 
+  * no missing headers now!
+  * complains about a lot of stuff... :(
 1. deal with structs.h!
 1. install `coeffs/mpr_complex.h` and `factory/templates/ftmpl_list.h`
 1. what about `longrat.h` `modulop.h` (i placed dummy including coeffs/number for now)
 1. deal with other dummy's (re-introduced stubs instead of correcting lots of code)
+1. Coordinate work with other _active!_ people (please assign yourself) for working through files: 
+  * structs.h
+  * dbm_sl.h
+  * eigenval.h
+  * fast_maps.h
+  * fegetopt.h
+  * fglm.h
+  * fglmgauss.h
+  * fglmvec.h
+  * gfan.h
+  * GMPrat.h
+  * hutil.h
+  * ideals.h
+  * idrec.h
+  * int64vec.h
+  * khstd.h
+  * kmatrix.h
+  * kstd1.h
+  * kstdfac.h
+  * mmalloc.h
+  * multicnt.h
+  * npolygon.h
+  * ratgring.h
+  * semic.h
+  * shiftgb.h
+  * spectrum.h
+  * splist.h
+  * stairc.h
+  * syz.h
+  * units.h
+  * walkMain.h
+  * walkProc.h
+  * walkSupport.h
+
 
 # Ideas for improving _libpolys_:
 
