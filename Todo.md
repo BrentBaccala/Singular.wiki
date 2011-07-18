@@ -124,6 +124,12 @@
    * walkProc.cc
    * walkSupport.cc
 
+   * F4.cc // missing in makefile
+   * F5cData.cc
+   * kInline.cc
+   * kpolys.cc
+   * mmalloc.cc
+   * // tgb_obsolete.cc // ?
 
 # Ideas for improving _libpolys_:
 
