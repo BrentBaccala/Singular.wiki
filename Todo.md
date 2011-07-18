@@ -30,11 +30,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 
   * digitech.cc
   * eigenval.cc
-  * f5c.cc
-  * F5cLists.cc
-  * f5data.cc
-  * f5gb.cc
-  * f5lists.cc
+  * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Cristian, these need HAVE_F5C...)
   * fast_maps.cc
   * fast_mult.cc
   * `febase.cc` / `febase.h` (Hans?)
@@ -82,8 +78,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * walkMain.cc
   * walkProc.cc
   * walkSupport.cc
-  * F4.cc // These are missing in makefile:
-  * F5cData.cc
+  * These are missing in makefile:
   * kInline.cc
   * kpolys.cc
   * ~~mmalloc.cc~~ (already fine)
