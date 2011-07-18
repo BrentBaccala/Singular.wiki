@@ -49,6 +49,29 @@
   * walkProc.h
   * walkSupport.h
 
+  * digitech.h // the rest (not in makefile)
+  * F5cData.h
+  * f5c.h
+  * F5cLists.h
+  * f5data.h
+  * f5gb.h
+  * f5lists.h
+  * fast_mult.h
+  * hutil.h
+  * linearAlgebra.h
+  * page.h
+  * ringgb.h
+  * run.h
+  * tgbgauss.h
+  * tgb.h
+  * timer.h
+
+  * kutil.h // problematic...!?
+  * tgb_internal.h // uses kutil :(
+  * F4.h // uses tgb_internal
+  * si_gmp.h // remove this!
+
+
 
 # Ideas for improving _libpolys_:
 
