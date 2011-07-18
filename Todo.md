@@ -148,6 +148,7 @@
 * number output (`n_Write`) _MUST NOT_ change a number!
 * same goes for the conversion to integer by `n_Int`!
 * Only n_Test(NUMBER, COEFFS): no way to test a domain consistency... same for polys/rings?
+* find some tool to check test coverage
 
 ### Errors in _libpolys_:
 
