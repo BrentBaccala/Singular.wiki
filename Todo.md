@@ -3,7 +3,7 @@
 ## Fix the compilation of _libkernel.a_ (`BASE/kernel`):
 1. ~~svn rebase!~~
 1. ~~make script (just `make` in `BASE/kernel`)~~ (Hans)
-1. ~~eliminate `mod2.h` (replace by `aux...h`)~~ (Hans, Oleksandr)
+1. ~~eliminate `mod2.h` (replace by `aux...h`)~~ (Hans)
 1. reintroduce currRing/rSetCurrRing()
 1. try _compiling_ a **test.cc** with _all_ the _headerh_ `#included inside (`make test.o` in `BASE/kernel`): 
   * works except for `kutil.h`
@@ -13,14 +13,14 @@
   * complains about a lot of stuff... :(
 1. deal with structs.h! (Hans)
 1. install `coeffs/mpr_complex.h` and `factory/templates/ftmpl_list.h`
-1. what about `longrat.h` `modulop.h` (i placed dummy including coeffs/number for now)
+1. what about `longrat.h` and `modulop.h` (i placed dummy including coeffs/number for now)
 1. deal with other dummy's (re-introduced stubs instead of correcting lots of code)
 1. Fix headers
   * kutil.h // problematic...!?
   * tgb_internal.h // uses kutil :(
   * F4.h // uses tgb_internal
   * si_gmp.h // remove this!
-1.  Coordinate work with other _active!_ people (please assign yourself) for working through files: 
+1.  Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
 
@@ -37,21 +37,22 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * f5lists.cc
   * fast_maps.cc
   * fast_mult.cc
-  * febase.cc
-  * feread.cc
+  * `febase.cc` / `febase.h` (Hans?)
+  * ~~feread.cc~~ (already fine)
+  * ~~fegetopt.*~~ (already fine)
   * fglmcomb.cc
   * fglmgauss.cc
-  * fglmhom.cc
+  * ~~fglmhom.cc~~ (already fine)
   * fglmvec.cc
   * fglmzero.cc
-  * gfan.cc
-  * GMPrat.cc
+  * ~~gfan.cc~~ (already fine)
+  * ~~GMPrat.cc~~ (already fine)
   * gr_kstd2.cc
   * hdegree.cc
   * hilb.cc
   * hutil.cc
   * ideals.cc
-  * int64vec.cc
+  * ~~int64vec.cc~~ (already fine)
   * khstd.cc
   * kspoly.cc
   * kstd1.cc
@@ -60,9 +61,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * kutil.cc
   * linearAlgebra.cc
   * misc.cc
-  * multicnt.cc
+  * ~~mmstd.*~~ (already fine)
+  * ~~multicnt.cc~~ (already fine)
   * npolygon.cc
-  * ratgring.cc
+  * ~~ratgring.cc~~
   * ringgb.cc
   * semic.cc
   * shiftgb.cc
@@ -80,11 +82,11 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * walkMain.cc
   * walkProc.cc
   * walkSupport.cc
-  * F4.cc // missing in makefile
+  * F4.cc // These are missing in makefile:
   * F5cData.cc
   * kInline.cc
   * kpolys.cc
-  * mmalloc.cc
+  * ~~mmalloc.cc~~ (already fine)
   * // tgb_obsolete.cc // ?
 
 # Ideas for improving _libpolys_:
