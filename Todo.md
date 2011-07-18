@@ -26,7 +26,7 @@
 
 Write your name next to a file if you are working on it. When you are done, use `~~` to put a strike through the file name.
 
-See [[porting_instructions]] for instructions on what needs to be done for each file.
+See [[Porting instructions]] for instructions on what needs to be done for each file.
 
   * digitech.cc
   * eigenval.cc
