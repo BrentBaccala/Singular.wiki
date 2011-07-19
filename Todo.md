@@ -30,7 +30,7 @@ Write your name next to a file if you are working on it. When you are done, use 
 
 See [[Porting instructions]] for instructions on what needs to be done for each file.
 
-  * digitech.cc
+  * ~~digitech.cc~~ (already fine?)
   * eigenval.cc
   * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Christian, should we define HAVE_F5C in mod2.h?)
   * fast_maps.cc
@@ -62,7 +62,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
   * ~~npolygon.cc~~ (Martin)
-  * ratgring.cc (Oleksandr)
+  * ~~ratgring.cc~~ (Oleksandr)
   * ringgb.cc
   * semic.cc
   * shiftgb.cc
