@@ -16,7 +16,7 @@
 1. what about `longrat.h` and `modulop.h` (i placed dummy including coeffs/number for now)
 1. deal with other dummy's (re-introduced stubs instead of correcting lots of code)
 1. Find out all possible "HAVE_*" (which were not yet set) and define them in mod2.h for the time being! (Hans?)
-1. **GMP**: ~~pass correct `GMP_CFLAGS/GMP_LIBS`: `GMPrat.h, misc.cc, si_gmp.h`~ + sort out `kernel/si_gmp.h`: **remove in faivour of `coeffs/si_gmp.h`** (or `factory/cf_gmp.h`, which are _private_ at the moment...)?! put a copy to `kernel/`...? (Oleksandr?)
+1. **GMP**: ~~pass correct `GMP_CFLAGS/GMP_LIBS`: `GMPrat.h, misc.cc, si_gmp.h`~ + sort out `kernel/si_gmp.h`: **removed in favour of `coeffs/si_gmp.h`** (or `factory/cf_gmp.h`, which are _private_ at the moment...)?! put a copy to `kernel/`...? (Oleksandr?)
 1. Fix headers
   * kutil.h // problematic...!?
   * tgb_internal.h // uses kutil :(
