@@ -19,8 +19,8 @@
   * kutil.h // problematic...!?
   * tgb_internal.h // uses kutil :(
   * F4.h // uses tgb_internal
-  * si_gmp.h // remove this!
 1. Find out all possible "HAVE_*" (which were not yet set) and define them in mod2.h for the time being!
+1. **GMP**: pass correct `GMP_CFLAGS/GMP_LIBS`: `GMPrat.h, misc.cc, si_gmp.h` + sort out `kernel/si_gmp.h`: remove in faivour of `coeffs/si_gmp.h` or `factory/cf_gmp.h` (which are _private_ at the moment...)?! put a copy to `kernel/`...?
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
@@ -42,14 +42,14 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~fglmhom.cc~~ (already fine)
   * fglmvec.cc
   * fglmzero.cc
-  * ~~gfan.cc~~ (already fine)
-  * ~~GMPrat.cc~~ (already fine)
+  * gfan.cc (HAVE_FANS!)
+  * ~~GMPrat.cc~~ (already fine?)
   * gr_kstd2.cc (Oleksandr)
   * hdegree.cc
   * hilb.cc
   * hutil.cc
   * ideals.cc
-  * ~~int64vec.cc~~ (already fine)
+  * ~~int64vec.cc~~ (relys on gmp...)
   * khstd.cc
   * kspoly.cc
   * kstd1.cc
@@ -61,7 +61,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
   * npolygon.cc
-  * ~~ratgring.cc~~
+  * ratgring.cc (Oleksandr)
   * ringgb.cc
   * semic.cc
   * shiftgb.cc
