@@ -31,7 +31,7 @@ Write your name next to a file if you are working on it. When you are done, use 
 See [[Porting instructions]] for instructions on what needs to be done for each file.
 
   * ~~digitech.cc~~ (already fine?)
-  * eigenval.cc
+  * ~~eigenval.cc~~ (already fine?)
   * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Christian, should we define HAVE_F5C in mod2.h?)
   * fast_maps.cc
   * fast_mult.cc
@@ -57,8 +57,8 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * kstd2.cc
   * kstdfac.cc
   * kutil.cc
-  * linearAlgebra.cc (Martin)
-  * misc.cc
+  * ~~linearAlgebra.cc~~ (Martin: mixed with/without `const ring R`, interface part (with lists) went to the `/Singular` directory)
+  * ~~misc.cc~~ (already fine?)
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
   * ~~npolygon.cc~~ (Martin)
