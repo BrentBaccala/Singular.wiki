@@ -15,12 +15,12 @@
 1. install `coeffs/mpr_complex.h` and `factory/templates/ftmpl_list.h`
 1. what about `longrat.h` and `modulop.h` (i placed dummy including coeffs/number for now)
 1. deal with other dummy's (re-introduced stubs instead of correcting lots of code)
+1. Find out all possible "HAVE_*" (which were not yet set) and define them in mod2.h for the time being! (Hans?)
+1. **GMP**: pass correct `GMP_CFLAGS/GMP_LIBS`: `GMPrat.h, misc.cc, si_gmp.h` + sort out `kernel/si_gmp.h`: remove in faivour of `coeffs/si_gmp.h` or `factory/cf_gmp.h` (which are _private_ at the moment...)?! put a copy to `kernel/`...? (Oleksandr?)
 1. Fix headers
   * kutil.h // problematic...!?
   * tgb_internal.h // uses kutil :(
   * F4.h // uses tgb_internal
-1. Find out all possible "HAVE_*" (which were not yet set) and define them in mod2.h for the time being!
-1. **GMP**: pass correct `GMP_CFLAGS/GMP_LIBS`: `GMPrat.h, misc.cc, si_gmp.h` + sort out `kernel/si_gmp.h`: remove in faivour of `coeffs/si_gmp.h` or `factory/cf_gmp.h` (which are _private_ at the moment...)?! put a copy to `kernel/`...?
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
@@ -35,15 +35,15 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * fast_maps.cc
   * fast_mult.cc
   * `febase.cc` / `febase.h` (Hans?)
-  * ~~feread.cc~~ (already fine)
+  * ~~feread.cc~~ (already fine/needs GMP)
   * ~~fegetopt.*~~ (already fine)
   * fglmcomb.cc
   * fglmgauss.cc
-  * ~~fglmhom.cc~~ (already fine)
+  * ~~fglmhom.cc~~ (obsolete?)
   * fglmvec.cc
   * fglmzero.cc
   * gfan.cc (HAVE_FANS!)
-  * ~~GMPrat.cc~~ (already fine?)
+  * ~~GMPrat.cc~~ (already fine/needs GMP)
   * gr_kstd2.cc (Oleksandr)
   * hdegree.cc
   * hilb.cc
