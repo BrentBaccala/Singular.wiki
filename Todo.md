@@ -60,7 +60,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * misc.cc
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
-  * npolygon.cc (Martin?)
+  * ~~npolygon.cc~~ (Martin)
   * ratgring.cc (Oleksandr)
   * ringgb.cc
   * semic.cc
