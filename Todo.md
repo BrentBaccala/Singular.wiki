@@ -66,8 +66,8 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ringgb.cc
   * semic.cc
   * shiftgb.cc
-  * ~~spectrum.cc~~ (Martin?)
-  * ~~splist.cc~~ (Martin?)
+  * ~~spectrum.cc~~ (Martin)
+  * ~~splist.cc~~ (Martin)
   * syz.cc (Oleksandr)
   * syz0.cc (Oleksandr)
   * syz1.cc (Oleksandr) 
