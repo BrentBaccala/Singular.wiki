@@ -21,6 +21,7 @@
   * kutil.h // problematic...!?
   * tgb_internal.h // uses kutil :(
   * F4.h // uses tgb_internal
+1. what about `currQuotient`? maybe we should document such stuff on [[Porting instructions]]?!
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
