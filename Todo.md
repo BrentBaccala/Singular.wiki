@@ -60,13 +60,13 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * misc.cc
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
-  * npolygon.cc
+  * npolygon.cc (Martin?)
   * ratgring.cc (Oleksandr)
   * ringgb.cc
   * semic.cc
   * shiftgb.cc
-  * spectrum.cc
-  * splist.cc
+  * spectrum.cc (Martin?)
+  * splist.cc (Martin?)
   * syz.cc
   * syz0.cc
   * syz1.cc
