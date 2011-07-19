@@ -49,7 +49,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * hilb.cc
   * hutil.cc
   * ideals.cc
-  * ~~int64vec.cc~~ (relys on gmp...)
+  * ~~int64vec.cc~~ (already fine/needs GMP)
   * khstd.cc
   * kspoly.cc
   * kstd1.cc
