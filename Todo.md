@@ -4,7 +4,7 @@
 1. ~~svn rebase!~~
 1. ~~make script (just `make` in `BASE/kernel`)~~ (Hans)
 1. ~~eliminate `mod2.h` (replace by `aux...h`)~~ (Hans)
-1. reintroduce ~~`currRing`,`rSetCurrRing` (in `polys/polys.h`)~~ and `rCurrRingAssure_*`?
+1. reintroduce ~~currRing,rSetCurrRing (in polys/polys.h)~~ and `rCurrRingAssure_*`?
 1. try _compiling_ a **test.cc** with _all_ the _headerh_ `#included inside (`make test.o` in `BASE/kernel`): 
   * works except for `kutil.h`
   * what is wrong with `kutil.h`? try to fix...
