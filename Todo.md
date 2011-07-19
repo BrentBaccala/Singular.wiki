@@ -32,7 +32,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 
   * ~~digitech.cc~~ (already fine?)
   * ~~eigenval.cc~~ (already fine?)
-  * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Christian, should we define HAVE_F5C in mod2.h?)
+  * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Christian? need HAVE_F5C)
   * fast_maps.cc
   * fast_mult.cc (Martin)
   * `febase.cc` / `febase.h` (Hans?)
@@ -43,14 +43,14 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~fglmhom.cc~~ (obsolete?)
   * fglmvec.cc
   * fglmzero.cc
-  * ~~gfan.cc~~ (already fine/HAVE_FANS!)
+  * gfan.cc (needs HAVE_FANS!)
   * ~~GMPrat.cc~~ (already fine/needs GMP)
   * gr_kstd2.cc (Oleksandr)
   * ~~hdegree.cc~~ (already fine?)
   * ~~hilb.cc~~ (already fine?)
   * hutil.cc
   * ideals.cc
-  * ~~int64vec.cc~~ (already fine/needs GMP)
+  * ~~int64vec.cc~~ (already fine)
   * khstd.cc
   * kspoly.cc
   * kstd1.cc
@@ -62,7 +62,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
   * ~~npolygon.cc~~ (Martin)
-  * ~~ratgring.cc~~ (Oleksandr)
+  * `ratgring.cc` (Oleksandr/needs HAVE_RATGRING)
   * ringgb.cc
   * semic.cc
   * shiftgb.cc
