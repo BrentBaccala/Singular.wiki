@@ -21,3 +21,4 @@ Run ``make <file_name>.o`` from the `kernel` directory to test that file.
  * Same as the previous.
  * Arithmetic is done with `p_*` functions, which take a ring as the last argument.
  * The use of the global variable `currRing` is discouraged.
+1. please use ring members (e.g. r->N) instead of (currRing specific) global variables (e.g. `pVariables`)
