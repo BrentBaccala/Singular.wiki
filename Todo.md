@@ -46,8 +46,8 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~gfan.cc~~ (already fine/HAVE_FANS!)
   * ~~GMPrat.cc~~ (already fine/needs GMP)
   * gr_kstd2.cc (Oleksandr)
-  * hdegree.cc
-  * hilb.cc
+  * ~~hdegree.cc~~ (already fine?)
+  * ~~hilb.cc~~ (already fine?)
   * hutil.cc
   * ideals.cc
   * ~~int64vec.cc~~ (already fine/needs GMP)
