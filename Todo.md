@@ -34,7 +34,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~eigenval.cc~~ (already fine?)
   * `f5c.cc`, `f5data.cc`, `f5gb.cc`, `f5lists.cc`, `F5cLists.cc`, `F4.cc`?, `F5cData.cc`? (Christian, should we define HAVE_F5C in mod2.h?)
   * fast_maps.cc
-  * fast_mult.cc
+  * fast_mult.cc (Martin)
   * `febase.cc` / `febase.h` (Hans?)
   * ~~feread.cc~~ (already fine/needs GMP)
   * ~~fegetopt.*~~ (already fine)
