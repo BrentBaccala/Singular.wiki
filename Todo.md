@@ -67,11 +67,11 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * shiftgb.cc
   * spectrum.cc (Martin?)
   * splist.cc (Martin?)
-  * syz.cc
-  * syz0.cc
-  * syz1.cc
-  * syz2.cc
-  * syz3.cc
+  * syz.cc (Oleksandr)
+  * syz0.cc (Oleksandr)
+  * syz1.cc (Oleksandr) 
+  * syz2.cc (Oleksandr)
+  * syz3.cc (Oleksandr)
   * tgb.cc
   * tgbgauss.cc
   * timer.cc
