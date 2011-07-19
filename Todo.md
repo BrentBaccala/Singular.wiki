@@ -43,7 +43,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~fglmhom.cc~~ (obsolete?)
   * fglmvec.cc
   * fglmzero.cc
-  * gfan.cc (HAVE_FANS!)
+  * ~~gfan.cc~~ (already fine/HAVE_FANS!)
   * ~~GMPrat.cc~~ (already fine/needs GMP)
   * gr_kstd2.cc (Oleksandr)
   * hdegree.cc
@@ -57,7 +57,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * kstd2.cc
   * kstdfac.cc
   * kutil.cc
-  * linearAlgebra.cc
+  * linearAlgebra.cc (Martin)
   * misc.cc
   * ~~mmstd.*~~ (already fine)
   * ~~multicnt.cc~~ (already fine)
