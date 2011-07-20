@@ -78,12 +78,12 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * tgb.cc
   * tgbgauss.cc
   * timer.cc
-  * units.cc(Burcin)
+  * units.cc (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]])
   * walkMain.cc
   * walkProc.cc
   * walkSupport.cc
   * kInline.cc
-  * kpolys.cc
+  * kpolys.cc (Burcin, [[patch here|http://github.com/burcin/singular/commit/5d61a85b725d9f73a736b3fb5b6d5b3fb2688da7]])
   * ~~mmalloc.cc~~ (already fine)
   * `tgb_obsolete.cc` // remove it???
 
