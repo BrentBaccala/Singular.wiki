@@ -77,7 +77,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * syz3.cc (Oleksandr)
   * tgb.cc
   * tgbgauss.cc
-  * timer.cc
+  * timer.cc (Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
   * units.cc (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]])
   * walkMain.cc
   * walkProc.cc
