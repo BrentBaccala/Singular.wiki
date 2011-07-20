@@ -37,9 +37,9 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~f5c.cc~~, ~~f5data.cc~~, ~~f5gb.cc~~, ~~f5lists.cc~~, ~~F5cLists.cc~~, `F4.cc`?, ~~F5cData.cc~~ (Christian)
   * fast_maps.cc
   * ~~fast_mult.cc~~ (Martin)
-  * `febase.cc` / `febase.h` (Hans?)
-  * ~~feread.cc~~ (already fine/needs GMP)
-  * ~~fegetopt.*~~ (already fine)
+  * ~~`febase.cc` / `febase.h`~~ (Hans)
+  * ~~feread.c~~ (Hans)
+  * ~~fegetopt.*~~ (Hans)
   * fglmcomb.cc
   * fglmgauss.cc
   * ~~fglmhom.cc~~ (obsolete?)
@@ -58,10 +58,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * kstd1.cc
   * kstd2.cc
   * kstdfac.cc
-  * kutil.cc (Martin)
+  * kutil.cc (mostly Martin, TODO: Non-Commutative: Oleksandr)
   * ~~linearAlgebra.cc~~ (Martin: mixed with/without `const ring R`, interface part (with lists) went to the `/Singular` directory)
   * ~~misc.cc~~ (already fine?)
-  * ~~mmstd.*~~ (already fine)
+  * ~~mmstd.c~~ (Hans)
   * ~~multicnt.cc~~ (already fine)
   * ~~npolygon.cc~~ (Martin)
   * `ratgring.cc` (Oleksandr/needs HAVE_RATGRING)
@@ -77,8 +77,8 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * syz3.cc (Oleksandr)
   * tgb.cc
   * tgbgauss.cc
-  * timer.cc (Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
-  * units.cc (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]])
+  * timer.cc (Hans!/Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
+  * units.cc (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]], )
   * walkMain.cc
   * walkProc.cc
   * walkSupport.cc
