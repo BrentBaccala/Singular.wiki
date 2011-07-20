@@ -66,7 +66,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~npolygon.cc~~ (Martin)
   * `ratgring.cc` (Oleksandr/needs HAVE_RATGRING)
   * ringgb.cc
-  * semic.cc
+  * semic.cc (Martin)
   * shiftgb.cc
   * ~~spectrum.cc~~ (Martin)
   * ~~splist.cc~~ (Martin)
