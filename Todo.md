@@ -66,10 +66,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~npolygon.cc~~ (Martin)
   * `ratgring.cc` (Oleksandr/needs HAVE_RATGRING)
   * ringgb.cc
-  * semic.cc (Martin)
+  * ~~semic.cc~~ (Martin, moved to /Singular)
   * shiftgb.cc
-  * ~~spectrum.cc~~ (Martin)
-  * ~~splist.cc~~ (Martin)
+  * ~~spectrum.cc~~ (Martin, moved to /Singular)
+  * ~~splist.cc~~ (Martin, moved to /Singular)
   * syz.cc (Oleksandr)
   * syz0.cc (Oleksandr)
   * syz1.cc (Oleksandr) 
