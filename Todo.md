@@ -58,7 +58,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * kstd1.cc
   * kstd2.cc
   * kstdfac.cc
-  * kutil.cc
+  * kutil.cc (Martin)
   * ~~linearAlgebra.cc~~ (Martin: mixed with/without `const ring R`, interface part (with lists) went to the `/Singular` directory)
   * ~~misc.cc~~ (already fine?)
   * ~~mmstd.*~~ (already fine)
