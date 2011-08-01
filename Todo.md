@@ -40,11 +40,11 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~`febase.cc` / `febase.h`~~ (Hans)
   * ~~feread.c~~ (Hans)
   * ~~fegetopt.*~~ (Hans)
-  * fglmcomb.cc
-  * fglmgauss.cc
+  * fglmcomb.cc (Burcin)
+  * fglmgauss.cc (Burcin)
   * ~~fglmhom.cc~~ (obsolete?)
-  * fglmvec.cc
-  * fglmzero.cc
+  * fglmvec.cc (Burcin)
+  * fglmzero.cc (Burcin)
   * gfan.cc (needs HAVE_FANS!)
   * ~~GMPrat.cc~~ (already fine/needs GMP)
   * gr_kstd2.cc (Oleksandr)
