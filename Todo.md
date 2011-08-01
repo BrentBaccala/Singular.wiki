@@ -24,6 +24,7 @@
 1. what about `currQuotient`? maybe we should document such stuff on [[Porting instructions]]?!
 1. `pFDeg`! (Hans?)
 1. `pInline1.h` and `pInline2.h` were forgotten in `ROOT!/polys` (Hans?)
+1. rename `./for_Hans_with_love.sh` into `autogen.sh` (or use the standard one if it supports multiple configure entries...?)
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
