@@ -99,10 +99,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * ~~claptmpl.cc~~ (no changes necessary)
 * ~~cntrlc.cc~~ (no changes necessary)
 * ~~denom_list.cc~~ (no changes necessary)
-* eigenval_ip.cc
+* ~~eigenval_ip.cc~~ (Burcin)
 * emacs.cc
 * extra.cc
-* fehelp.cc
+* ~~fehelp.cc~~ (Burcin)
 * ~~feOpt.cc~~ (Martin, Burcin)
 * fglm.cc
 * ~~gentable2.cc~~ (no changes necessary)
