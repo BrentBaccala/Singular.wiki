@@ -25,7 +25,7 @@
 1. `pFDeg`! (Hans?)
 1. `pInline1.h` and `pInline2.h` were forgotten in `ROOT!/polys` (Hans?)
 1. rename `./for_Hans_with_love.sh` into `autogen.sh` (or use the standard one if it supports multiple configure entries...?)
-1. Try to link an empty source against libkernel.a (+libpolys)
+1. linking of libkernel*.a: TODO: fix the linking (against libkernel.a and libpolys/*) problems: `make check`
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 1. `coeffs/longrat.h` needs to be public (Oleksandr says) since `Singular/subexpr.cc` uses it
 ## List of files to be fixed!
