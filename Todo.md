@@ -27,7 +27,7 @@
 1. rename `./for_Hans_with_love.sh` into `autogen.sh` (or use the standard one if it supports multiple configure entries...?)
 1. Try to link an empty source against libkernel.a (+libpolys)
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
-
+1. `coeffs/longrat.h` needs to be public (Oleksandr says) since `Singular/subexpr.cc` uses it
 ## List of files to be fixed!
 
 Write your name next to a file if you are working on it. When you are done, use `~~` to put a strike through the file name.
