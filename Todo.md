@@ -60,7 +60,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~multicnt.cc~~ (already fine)
   * ~~npolygon.cc~~ (Martin)
   * ~~ratgring.cc~~? (empty, Oleksandr/needs HAVE_RATGRING)
-  * ringgb.cc
+  * ~~ringgb.cc~~ (Martin)
   * ~~semic.cc~~ (Martin, moved to /Singular)
   * ~~shiftgb.cc~~ (already fine)
   * ~~spectrum.cc~~ (Martin, moved to /Singular)
