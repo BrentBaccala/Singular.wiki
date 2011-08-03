@@ -103,7 +103,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * emacs.cc
 * extra.cc
 * fehelp.cc
-* feOpt.cc
+* ~~feOpt.cc~~ (Martin, Burcin)
 * fglm.cc
 * ~~gentable2.cc~~ (no changes necessary)
 * ~~gentable.cc~~ (no changes necessary)
@@ -117,9 +117,9 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * iplib.cc
 * ipprint.cc
 * ipshell.cc
-* janet.cc
+* ~~janet.cc~~ (Martin)
 * libparse.cc
-* linearAlgebra_ip.cc
+* ~~linearAlgebra_ip.cc~~ (Burcin)
 * ~~lists.cc~~ (no changes necessary)
 * maps_ip.cc
 * Minor.cc
