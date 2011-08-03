@@ -91,14 +91,14 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 
 ##List of files to be fixed in Singular directory
 * attrib.cc
-* bbcone.cc
-* bbfan.cc
-* bigintm.cc
-* blackbox.cc
-* calcSVD.cc
+* bbcone.cc (needs HAVE_FAN)
+* bbfan.cc (needs HAVE_FAN)
+* ~~bigintm.cc~~ (empty)
+* ~~blackbox.cc~~ (no changes necessary)
+* calcSVD.cc (needs HAVE_SVD)
 * claptmpl.cc
 * cntrlc.cc
-* denom_list.cc
+* ~~denom_list.cc~~ (no changes necessary)
 * eigenval_ip.cc
 * emacs.cc
 * extra.cc
@@ -134,7 +134,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * mpsr_Put.cc
 * mpsr_PutPoly.cc
 * mpsr_sl.cc
-* mpsr_Timer.cc
+* ~~mpsr_Timer.cc~~ (no changes necessary)
 * mpsr_Tok.cc
 * ndbm.cc
 * newstruct.cc
