@@ -50,6 +50,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~hdegree.cc~~ 
   * ~~hilb.cc~~ 
   * ~~hutil.cc~~ (Hans)
+  * ~~ideals.cc~~ (Hans, Oleksandr)
   * ~~int64vec.cc~~
   * ~~khstd.cc~~ 
   * ~~kstd1.cc, kstd2.cc, kstdfac.cc~~
@@ -77,7 +78,6 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 
 Missing TODOs:
 
-  * ideals.cc (Hans)
   * `kInline.cc` -> `kInLine.h`(never used???)
 
 # Ideas for improving _libpolys_:
