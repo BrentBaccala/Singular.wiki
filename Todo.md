@@ -25,6 +25,7 @@
 1. `pFDeg`! (Hans?)
 1. `pInline1.h` and `pInline2.h` were forgotten in `ROOT!/polys` (Hans?)
 1. rename `./for_Hans_with_love.sh` into `autogen.sh` (or use the standard one if it supports multiple configure entries...?)
+1. Try to link an empty source against libkernel.a (+libpolys)
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
 
 ## List of files to be fixed!
@@ -73,10 +74,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * tgb.cc, tgbgauss.cc (Hans)
   * ~~tgb_obsolete.cc~~ (removed)
   * ~~timer.cc~~ (Hans!/Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
-  * ~~units.cc~~ (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]], )
+  * ~~units.cc~~ (Hans)
   * ~~walkMain.cc, walkProc.cc, walkSupport.cc~~
+  * ~~kpolys.cc~~ (Burcin)
   * kspoly.cc (Burcin)
-  * kpolys.cc (Burcin, [[patch here|http://github.com/burcin/singular/commit/5d61a85b725d9f73a736b3fb5b6d5b3fb2688da7]])
   * `kInline.cc` -> `kInLine.h`
   * ~~mmalloc.cc~~ (already fine)
 
