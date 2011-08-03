@@ -77,7 +77,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~units.cc~~ (Hans)
   * ~~walkMain.cc, walkProc.cc, walkSupport.cc~~
   * ~~kpolys.cc~~ (Burcin)
-  * kspoly.cc (Burcin)
+  * ~~kspoly.cc~~ (Burcin)
   * `kInline.cc` -> `kInLine.h`(never used???)
   * ~~mmalloc.cc~~ (already fine)
 
