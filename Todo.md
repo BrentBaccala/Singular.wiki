@@ -78,7 +78,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~walkMain.cc, walkProc.cc, walkSupport.cc~~
   * ~~kpolys.cc~~ (Burcin)
   * kspoly.cc (Burcin)
-  * `kInline.cc` -> `kInLine.h`
+  * `kInline.cc` -> `kInLine.h`(never used???)
   * ~~mmalloc.cc~~ (already fine)
 
 # Ideas for improving _libpolys_:
