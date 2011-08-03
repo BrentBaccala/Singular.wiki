@@ -90,14 +90,14 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * find some tool to check test coverage
 
 ##List of files to be fixed in Singular directory
-* attrib.cc
+* ~~attrib.cc~~  (no changes necessary)
 * bbcone.cc (needs HAVE_FAN)
 * bbfan.cc (needs HAVE_FAN)
 * ~~bigintm.cc~~ (empty)
 * ~~blackbox.cc~~ (no changes necessary)
 * calcSVD.cc (needs HAVE_SVD)
-* claptmpl.cc
-* cntrlc.cc
+* ~~claptmpl.cc~~ (no changes necessary)
+* ~~cntrlc.cc~~ (no changes necessary)
 * ~~denom_list.cc~~ (no changes necessary)
 * eigenval_ip.cc
 * emacs.cc
