@@ -103,7 +103,7 @@ Missing TODOs:
 * extra.cc
 * ~~fehelp.cc~~ (Burcin)
 * ~~feOpt.cc~~ (Martin, Burcin)
-* fglm.cc
+* ~~fglm.cc~~ (Burcin)
 * ~~gentable2.cc~~ (no changes necessary)
 * ~~gentable.cc~~ (no changes necessary)
 * gms.cc
