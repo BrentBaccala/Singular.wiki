@@ -153,6 +153,6 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * ~~subexpr.cc~~ (Burcin)
 * tesths.cc
 * utils.cc
-* walk.cc
+* walk.cc (fixed up to currRingHdl)
 * walk_ip.cc
 * wrapper.cc
