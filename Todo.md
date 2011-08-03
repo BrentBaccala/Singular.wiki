@@ -34,8 +34,8 @@ Write your name next to a file if you are working on it. When you are done, use 
 
 See [[Porting instructions]] for instructions on what needs to be done for each file.
 
-  * ~~digitech.cc~~ (already fine?)
-  * ~~eigenval.cc~~ (already fine?)
+  * ~~digitech.cc~~
+  * ~~eigenval.cc~~
   * ~~f5c.cc~~, ~~f5data.cc~~, ~~f5gb.cc~~, ~~f5lists.cc~~, ~~F5cLists.cc~~, `F4.cc`?, ~~F5cData.cc~~ (Christian, they are empty now)
   * ~~fast_maps.cc~~ (Hans)
   * ~~fast_mult.cc~~ (Martin)
@@ -43,43 +43,41 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~feread.c~~ (Hans)
   * ~~fegetopt.*~~ (Hans)
   * ~~fglmvec.cc, fglmzero.cc, fglmcomb.cc, fglmgauss.cc~~ (Hans)
-  * ~~fglmhom.cc~~ (empty)
+  * ~~fglmhom.cc~~ (empty, needs some HAVE_?)
   * ~~gfan.cc~~ (empty, needs HAVE_FANS!)
-  * ~~GMPrat.cc~~ (already fine/needs GMP)
-  * ~~gr_kstd2.cc~~ (Hans, fine?)
-  * ~~hdegree.cc~~ (already fine?)
-  * ~~hilb.cc~~ (already fine?)
+  * ~~GMPrat.cc~~ 
+  * ~~gr_kstd2.cc~~ (Hans)
+  * ~~hdegree.cc~~ 
+  * ~~hilb.cc~~ 
   * ~~hutil.cc~~ (Hans)
-  * ideals.cc (Hans)
-  * ~~int64vec.cc~~ (already fine)
+  * ~~int64vec.cc~~
   * ~~khstd.cc~~ 
   * ~~kstd1.cc, kstd2.cc, kstdfac.cc~~
   * ~~kutil.cc~~ (mostly Martin + Non-Commutative: Oleksandr)
   * ~~linearAlgebra.cc~~ (Martin: mixed with/without `const ring R`, interface part (with lists) went to the `/Singular` directory)
-  * ~~misc.cc~~ (already fine?)
+  * ~~misc.cc~~
   * ~~mmstd.c~~ (Hans)
-  * ~~multicnt.cc~~ (already fine)
+  * ~~multicnt.cc~~
   * ~~npolygon.cc~~ (Martin)
   * ~~ratgring.cc~~? (empty, Oleksandr/needs HAVE_RATGRING)
   * ~~ringgb.cc~~ (Martin)
   * ~~semic.cc~~ (Martin, moved to /Singular)
-  * ~~shiftgb.cc~~ (already fine)
+  * ~~shiftgb.cc~~
   * ~~spectrum.cc~~ (Martin, moved to /Singular)
   * ~~splist.cc~~ (Martin, moved to /Singular)
-  * syz.cc (Oleksandr)
-  * syz0.cc (Oleksandr)
-  * syz1.cc (Oleksandr) 
-  * syz2.cc (Oleksandr)
-  * syz3.cc (Oleksandr)
-  * tgb.cc, tgbgauss.cc (Hans)
+  * ~~syz.cc, syz0.cc, syz1.cc, syz2.cc, syz3.cc~~ (Oleksandr)
+  * ~~tgb.cc, tgbgauss.cc~~ (Hans)
   * ~~tgb_obsolete.cc~~ (removed)
   * ~~timer.cc~~ (Hans!/Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
   * ~~units.cc~~ (Hans)
   * ~~walkMain.cc, walkProc.cc, walkSupport.cc~~
   * ~~kpolys.cc~~ (Burcin)
   * ~~kspoly.cc~~ (Burcin)
+  * ~~mmalloc.cc~~
+
+Missing TODOs:
+  * ideals.cc (Hans)
   * `kInline.cc` -> `kInLine.h`(never used???)
-  * ~~mmalloc.cc~~ (already fine)
 
 # Ideas for improving _libpolys_:
 
