@@ -35,40 +35,34 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 
   * ~~digitech.cc~~ (already fine?)
   * ~~eigenval.cc~~ (already fine?)
-  * ~~f5c.cc~~, ~~f5data.cc~~, ~~f5gb.cc~~, ~~f5lists.cc~~, ~~F5cLists.cc~~, `F4.cc`?, ~~F5cData.cc~~ (Christian)
-  * fast_maps.cc
+  * ~~f5c.cc~~, ~~f5data.cc~~, ~~f5gb.cc~~, ~~f5lists.cc~~, ~~F5cLists.cc~~, `F4.cc`?, ~~F5cData.cc~~ (Christian, they are empty now)
+  * ~~fast_maps.cc~~ (Hans)
   * ~~fast_mult.cc~~ (Martin)
-  * ~~`febase.cc` / `febase.h`~~ (Hans)
+  * ~~febase.cc, febase.h~~ (Hans)
   * ~~feread.c~~ (Hans)
   * ~~fegetopt.*~~ (Hans)
-  * fglmcomb.cc (Burcin)
-  * fglmgauss.cc (Burcin)
-  * ~~fglmhom.cc~~ (obsolete?)
-  * fglmvec.cc (Burcin)
-  * fglmzero.cc (Burcin)
-  * gfan.cc (needs HAVE_FANS!)
+  * ~~fglmvec.cc, fglmzero.cc, fglmcomb.cc, fglmgauss.cc~~ (Hans)
+  * ~~fglmhom.cc~~ (empty)
+  * ~~gfan.cc~~ (empty, needs HAVE_FANS!)
   * ~~GMPrat.cc~~ (already fine/needs GMP)
-  * gr_kstd2.cc (Oleksandr)
+  * ~~gr_kstd2.cc~~ (Hans, fine?)
   * ~~hdegree.cc~~ (already fine?)
   * ~~hilb.cc~~ (already fine?)
-  * hutil.cc
-  * ideals.cc
+  * ~~hutil.cc~~ (Hans)
+  * ideals.cc (Hans)
   * ~~int64vec.cc~~ (already fine)
-  * khstd.cc
-  * kspoly.cc
-  * kstd1.cc
-  * kstd2.cc
-  * kstdfac.cc
-  * kutil.cc (mostly Martin, TODO: Non-Commutative: Oleksandr)
+  * ~~khstd.cc~~ 
+  * ~~kstd1.cc, kstd2.cc, kstdfac.cc~~
+  * ~~kutil.cc~~ (mostly Martin + Non-Commutative: Oleksandr)
   * ~~linearAlgebra.cc~~ (Martin: mixed with/without `const ring R`, interface part (with lists) went to the `/Singular` directory)
   * ~~misc.cc~~ (already fine?)
   * ~~mmstd.c~~ (Hans)
   * ~~multicnt.cc~~ (already fine)
   * ~~npolygon.cc~~ (Martin)
-  * `ratgring.cc` (Oleksandr/needs HAVE_RATGRING)
+  * ~~ratgring.cc~~? (empty, Oleksandr/needs HAVE_RATGRING)
   * ringgb.cc
   * ~~semic.cc~~ (Martin, moved to /Singular)
-  * shiftgb.cc
+  * ~~shiftgb.cc~~ (already fine)
   * ~~spectrum.cc~~ (Martin, moved to /Singular)
   * ~~splist.cc~~ (Martin, moved to /Singular)
   * syz.cc (Oleksandr)
@@ -76,17 +70,15 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * syz1.cc (Oleksandr) 
   * syz2.cc (Oleksandr)
   * syz3.cc (Oleksandr)
-  * tgb.cc
-  * tgbgauss.cc
-  * timer.cc (Hans!/Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
-  * units.cc (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]], )
-  * walkMain.cc
-  * walkProc.cc
-  * walkSupport.cc
-  * kInline.cc
+  * tgb.cc, tgbgauss.cc (Hans)
+  * ~~tgb_obsolete.cc~~ (removed)
+  * ~~timer.cc~~ (Hans!/Burcin, works with `HAVE_SYS_TIME_H`, `TIME_WITH_SYS_TIME`, `HAVE_GETTIMEOFDAY` on 64-bit current gentoo)
+  * ~~units.cc~~ (Burcin, [[patch here|https://github.com/burcin/singular/commit/d568bc7e8281eacba2ca4c09e6a4726ac4c46408]], )
+  * ~~walkMain.cc, walkProc.cc, walkSupport.cc~~
+  * kspoly.cc (Burcin)
   * kpolys.cc (Burcin, [[patch here|http://github.com/burcin/singular/commit/5d61a85b725d9f73a736b3fb5b6d5b3fb2688da7]])
+  * `kInline.cc` -> `kInLine.h`
   * ~~mmalloc.cc~~ (already fine)
-  * `tgb_obsolete.cc` // remove it???
 
 # Ideas for improving _libpolys_:
 
