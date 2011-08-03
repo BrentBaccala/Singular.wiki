@@ -105,8 +105,8 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * fehelp.cc
 * feOpt.cc
 * fglm.cc
-* gentable2.cc
-* gentable.cc
+* ~~gentable2.cc~~ (no changes necessary)
+* ~~gentable.cc~~ (no changes necessary)
 * gms.cc
 * grammar.cc
 * interpolation.cc
@@ -120,28 +120,28 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * janet.cc
 * libparse.cc
 * linearAlgebra_ip.cc
-* lists.cc
+* ~~lists.cc~~ (no changes necessary)
 * maps_ip.cc
 * Minor.cc
 * MinorInterface.cc
 * MinorProcessor.cc
-* minpoly.cc
+* ~~minpoly.cc~~ (no changes necessary)
 * misc_ip.cc
-* mpsr_Error.cc
-* mpsr_Get.cc
-* mpsr_GetMisc.cc
-* mpsr_GetPoly.cc
-* mpsr_Put.cc
-* mpsr_PutPoly.cc
-* mpsr_sl.cc
+* mpsr_Error.cc (needs HAVE_MPSR)
+* mpsr_Get.cc (needs HAVE_MPSR)
+* mpsr_GetMisc.cc (needs HAVE_MPSR)
+* mpsr_GetPoly.cc (needs HAVE_MPSR)
+* mpsr_Put.cc (needs HAVE_MPSR)
+* mpsr_PutPoly.cc (needs HAVE_MPSR)
+* mpsr_sl.cc (needs HAVE_MPSR)
 * ~~mpsr_Timer.cc~~ (no changes necessary)
-* mpsr_Tok.cc
+* mpsr_Tok.cc (needs HAVE_MPSR)
 * ndbm.cc
 * newstruct.cc
 * pcv.cc
 * pipeLink.cc
 * pyobject.cc
-* pyobject_setup.cc
+* ~~pyobject_setup.cc~~ (no changes necessary)
 * scanner.cc
 * sdb.cc
 * silink.cc
