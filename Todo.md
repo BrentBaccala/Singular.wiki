@@ -106,11 +106,11 @@ Missing TODOs:
 * ~~fglm.cc~~ (Burcin)
 * ~~gentable2.cc~~ (no changes necessary)
 * ~~gentable.cc~~ (no changes necessary)
-* gms.cc (Oleksandr)
+* ~~gms.cc~~ (Oleksandr)
 * grammar.cc (Hans)
 * ~~interpolation.cc~~ (Burcin)
 * iparith.cc
-* ipassign.cc
+* ipassign.cc (Burcin?)
 * ~~ipconv.cc~~ (Burcin)
 * ipid.cc
 * iplib.cc
