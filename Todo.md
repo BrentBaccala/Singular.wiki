@@ -113,7 +113,7 @@ Missing TODOs:
 * ipassign.cc
 * ~~ipconv.cc~~ (Burcin)
 * ~~ipid.cc~~ (Hans?)
-* iplib.cc
+* ~~iplib.cc~~ (Hans?)
 * ~~ipprint.cc~~ (Hans?)
 * ipshell.cc
 * ~~janet.cc~~ (Martin)
