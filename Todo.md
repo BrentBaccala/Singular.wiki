@@ -108,7 +108,7 @@ Missing TODOs:
 * ~~gentable.cc~~ (no changes necessary)
 * ~~gms.cc~~ (Oleksandr)
 * ~~grammar.cc~~ (Hans)
-* ~~interpolation.cc~~ (Burcin)
+* ~~interpolation.cc~~ (Burcin, uses coeffs/longrat.h!!!)
 * iparith.cc
 * ipassign.cc
 * ~~ipconv.cc~~ (Burcin)
@@ -123,7 +123,7 @@ Missing TODOs:
 * ~~maps_ip.cc~~
 * ~~Minor.cc, MinorInterface.cc, MinorProcessor.cc~~ (Burcin)
 * ~~minpoly.cc~~ (no changes necessary)
-* misc_ip.cc
+* misc_ip.cc (Oleksandr)
 * mpsr_Error.cc (needs HAVE_MPSR)
 * mpsr_Get.cc (needs HAVE_MPSR)
 * mpsr_GetMisc.cc (needs HAVE_MPSR)
