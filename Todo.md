@@ -107,12 +107,12 @@ Missing TODOs:
 * ~~gentable2.cc~~ (no changes necessary)
 * ~~gentable.cc~~ (no changes necessary)
 * ~~gms.cc~~ (Oleksandr)
-* grammar.cc (Hans)
+* ~~grammar.cc~~ (Hans)
 * ~~interpolation.cc~~ (Burcin)
 * iparith.cc
-* ipassign.cc (Burcin?)
+* ipassign.cc (Burcin, anyone else?)
 * ~~ipconv.cc~~ (Burcin)
-* ipid.cc
+* ~~ipid.cc~~ (Hans?)
 * iplib.cc
 * ~~ipprint.cc~~ (Hans?)
 * ipshell.cc
@@ -139,7 +139,7 @@ Missing TODOs:
 * ~~newstruct.cc~~ (Hans)
 * ~~pcv.cc~~ (Burcin)
 * ~~pipeLink.cc~~ (Hans?)
-* pyobject.cc
+* ~~pyobject.cc~~ (Oleksandr, makefile needs python-config for this!)
 * ~~pyobject_setup.cc~~ (no changes necessary)
 * ~~scanner.cc~~ (Hans?)
 * ~~sdb.cc~~ (Hans?)
