@@ -145,7 +145,7 @@ Missing TODOs:
 * ~~sing_dbm.cc, sing_win.cc~~ (empty)
 * ~~slInit_Dynamic.cc, slInit_Static.cc~~
 * ~~subexpr.cc~~ (Burcin)
-* tesths.cc
+* ~~tesths.cc~~
 * ~~utils.cc~~
 * ~~walk.cc~~ (Martin) (fixed up to currRingHdl)
 * ~~walk_ip.cc~~ (Burcin)
