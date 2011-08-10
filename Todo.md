@@ -110,7 +110,7 @@ Missing TODOs:
 * ~~grammar.cc~~ (Hans)
 * ~~interpolation.cc~~ (Burcin)
 * iparith.cc
-* ipassign.cc (Burcin, anyone else?)
+* ipassign.cc
 * ~~ipconv.cc~~ (Burcin)
 * ~~ipid.cc~~ (Hans?)
 * iplib.cc
@@ -121,9 +121,7 @@ Missing TODOs:
 * ~~linearAlgebra_ip.cc~~ (Burcin)
 * ~~lists.cc~~ (no changes necessary)
 * ~~maps_ip.cc~~
-* Minor.cc
-* MinorInterface.cc
-* MinorProcessor.cc
+* ~~Minor.cc, MinorInterface.cc, MinorProcessor.cc~~ (Burcin)
 * ~~minpoly.cc~~ (no changes necessary)
 * misc_ip.cc
 * mpsr_Error.cc (needs HAVE_MPSR)
