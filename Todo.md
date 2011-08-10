@@ -99,7 +99,7 @@ Missing TODOs:
 * ~~cntrlc.cc~~ (no changes necessary)
 * ~~denom_list.cc~~ (no changes necessary)
 * ~~eigenval_ip.cc~~ (Burcin)
-* emacs.cc
+* ~~emacs.cc~~ (removed by Hans)
 * extra.cc
 * ~~fehelp.cc~~ (Burcin)
 * ~~feOpt.cc~~ (Martin, Burcin)
