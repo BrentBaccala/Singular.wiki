@@ -106,18 +106,18 @@ Missing TODOs:
 * ~~fglm.cc~~ (Burcin)
 * ~~gentable2.cc~~ (no changes necessary)
 * ~~gentable.cc~~ (no changes necessary)
-* gms.cc
-* grammar.cc
-* interpolation.cc
+* gms.cc (Oleksandr)
+* grammar.cc (Hans)
+* ~~interpolation.cc~~ (Burcin)
 * iparith.cc
 * ipassign.cc
 * ~~ipconv.cc~~ (Burcin)
 * ipid.cc
 * iplib.cc
-* ipprint.cc
+* ~~ipprint.cc~~ (Hans?)
 * ipshell.cc
 * ~~janet.cc~~ (Martin)
-* libparse.cc
+* ~~libparse.cc~~ (Hans?)
 * ~~linearAlgebra_ip.cc~~ (Burcin)
 * ~~lists.cc~~ (no changes necessary)
 * maps_ip.cc
@@ -135,23 +135,20 @@ Missing TODOs:
 * mpsr_sl.cc (needs HAVE_MPSR)
 * ~~mpsr_Timer.cc~~ (no changes necessary)
 * mpsr_Tok.cc (needs HAVE_MPSR)
-* ndbm.cc
-* newstruct.cc
+* ~~ndbm.cc~~ (empty!?)
+* ~~newstruct.cc~~ (Hans)
 * pcv.cc
-* pipeLink.cc
+* ~~pipeLink.cc~~ (Hans?)
 * pyobject.cc
 * ~~pyobject_setup.cc~~ (no changes necessary)
-* scanner.cc
-* sdb.cc
-* silink.cc
-* sing_dbm.cc
-* sing_win.cc
-* slInit_Dynamic.cc
-* slInit_Static.cc
-* ssiLink.cc
+* ~~scanner.cc~~ (Hans?)
+* ~~sdb.cc~~ (Hans?)
+* silink.cc, ssiLink.cc (Hans?)
+* ~~sing_dbm.cc, sing_win.cc~~ (empty)
+* ~~slInit_Dynamic.cc, slInit_Static.cc~~
 * ~~subexpr.cc~~ (Burcin)
 * tesths.cc
-* utils.cc
+* ~~utils.cc~~
 * ~~walk.cc~~ (Martin) (fixed up to currRingHdl)
 * ~~walk_ip.cc~~ (Burcin)
-* wrapper.cc
+* ~~wrapper.cc~~ (Hans)
