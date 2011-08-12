@@ -27,7 +27,11 @@
 1. rename `./for_Hans_with_love.sh` into `autogen.sh` (or use the standard one if it supports multiple configure entries...?)
 1. linking of libkernel*.a: TODO: fix the linking (against libkernel.a and libpolys/*) problems: `make check`
 1. Coordinate work with other _active!_ people (please assign yourself) for working through files
-1. `coeffs/longrat.h` needs to be public (Oleksandr says) since `Singular/subexpr.cc` uses it
+1. `coeffs/longrat.h` should NOT to be public! (Hans says) => rewrite with the use of number and n_*
+1. a lot of code in p_polys.cc was commented out by Frank while switching to new alg./trans. extension fields :(
+1. Singular interpretor has to support new alg./trans. extension fields ...!
+
+
 ## List of files to be fixed!
 
 Write your name next to a file if you are working on it. When you are done, use `~~` to put a strike through the file name.
