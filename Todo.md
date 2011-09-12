@@ -141,6 +141,14 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * ~~walk_ip.cc~~ (Burcin)
 * ~~wrapper.cc~~ (Hans)
 
+### Singular TODOs
+* ~~qring/currQuotient~~ (O.)
+* ~~ring r; ring->cf set in rDefault~~ (O.)
+* ~~tests in kernel & Singular needed special linking options for using modules~~ (Burcin, O.)
+* parameter handling?
+* minpoly?
+
+
 ##List of files to be fixed in `numbers/` directory
 * ~~*.h~~ (Burcin)
 * ~~*.cc~~ (O.) 
