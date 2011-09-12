@@ -1,35 +1,25 @@
 # Ideas for Singular on top of _libpolys_
 
 ## Fix the compilation of _libkernel.a_ (`BASE/kernel`):
-1. ~~svn rebase!~~
+1. Coordinate work with other _active!_ people (please assign yourself) for working through files
+1. ~~svn rebase!~~ (Mohamed + Hans + Oleksandr)
 1. ~~make script (just `make` in `BASE/kernel`)~~ (Hans)
-1. ~~eliminate `mod2.h` (replace by `aux...h`)~~ (Hans)
-1. reintroduce ~~currRing,rSetCurrRing (in polys/polys.h)~~ and `rCurrRingAssure_*`?
-1. try _compiling_ a **test.cc** with _all_ the _headerh_ `#included inside (`make test.o` in `BASE/kernel`): 
-  * works except for `kutil.h`
-  * what is wrong with `kutil.h`? try to fix...
-1. try _compiling_ a **test.cc** with _all_ the _sources_ `#included inside (`make test.o` in `BASE/kernel`): 
-  * no missing headers now!
-  * complains about a lot of stuff... :(
-1. deal with structs.h! (Hans)
+1. ~~mod2.h is being crafted by hand + includes aux...h~~ (Hans)
+1. ~~reintroduce currRing,rSetCurrRing, currQuotient (in kernel/polys.h)~~
+1. ~~deal with structs.h!~~ (Hans)
 1. install `coeffs/mpr_complex.h` and `factory/templates/ftmpl_list.h`
 1. what about `longrat.h` and `modulop.h` (i placed dummy including coeffs/number for now)
 1. deal with other dummy's (re-introduced stubs instead of correcting lots of code)
 1. Find out all possible "HAVE_*" (which were not yet set) and define them in mod2.h for the time being! (Hans?)
 1. **GMP**: ~~pass correct `GMP_CFLAGS/GMP_LIBS`: `GMPrat.h, misc.cc, si_gmp.h`~ + sort out `kernel/si_gmp.h`: **removed in favour of `coeffs/si_gmp.h`** (or `factory/cf_gmp.h`, which are _private_ at the moment...)?! put a copy to `kernel/`...? (Oleksandr?)
-1. Fix headers
-  * kutil.h // problematic...!?
-  * tgb_internal.h // uses kutil :(
-  * F4.h // uses tgb_internal
-1. what about `currQuotient`? maybe we should document such stuff on [[Porting instructions]]?!
-1. `pFDeg`! (Hans?)
+1. documentation of some mixed stuff [[Porting instructions]]?!
+1. ~~p[FL]Deg -> p_[FL]Deg~~ (Hans?)
 1. `pInline1.h` and `pInline2.h` were forgotten in `ROOT!/polys` (Hans?)
 1. rename `./for_Hans_with_love.sh` into `autogen.sh` (or use the standard one if it supports multiple configure entries...?)
-1. linking of libkernel*.a: TODO: fix the linking (against libkernel.a and libpolys/*) problems: `make check`
-1. Coordinate work with other _active!_ people (please assign yourself) for working through files
+1. ~~linking of libkernel*.a + make check in kernel~~ (Oleksandr)
 1. `coeffs/longrat.h` should NOT to be public! (Hans says) => rewrite with the use of number and n_*
-1. a lot of code in p_polys.cc was commented out by Frank while switching to new alg./trans. extension fields :(
-1. Singular interpretor has to support new alg./trans. extension fields ...!
+1. TODO: a lot of code in p_polys.cc was commented out by Frank while switching to new alg./trans. extension fields :(
+1. TODO: Singular interpretor has to support new alg./trans. extension fields ...!
 
 
 ## List of files to be fixed!
@@ -79,16 +69,12 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
   * ~~kpolys.cc~~ (Burcin)
   * ~~kspoly.cc~~ (Burcin)
   * ~~mmalloc.cc~~
-
-Missing TODOs:
-
-  * `kInline.cc` -> `kInLine.h`(never used???)
+  * ~~kInline.cc -> kInLine.h~~
 
 # Ideas for improving _libpolys_:
 
 * we have a lot of **easy** to-get-get-rid-of-warnings (in compile time): eliminate them.
-* create a single libpolys.a (and libpolys.so!?) 
-  out of all our libraries (libpolys/misc.a .... etc)
+* create a single libpolys.a (and libpolys.so!?) out of all our libraries (libpolys/misc.a .... etc)
 * try to make use of **clang** and **Sun-Studio-compiler** for _libpolys_: don't work as of now :( 
 * find some tool to check test coverage
 
@@ -98,13 +84,13 @@ Missing TODOs:
 * bbfan.cc (needs HAVE_FAN)
 * ~~bigintm.cc~~ (empty)
 * ~~blackbox.cc~~ (no changes necessary)
-* calcSVD.cc (needs HAVE_SVD)
+* calcSVD.cc (needs HAVE_SVD) (Hans, O.)
 * ~~claptmpl.cc~~ (no changes necessary)
 * ~~cntrlc.cc~~ (no changes necessary)
 * ~~denom_list.cc~~ (no changes necessary)
 * ~~eigenval_ip.cc~~ (Burcin)
 * ~~emacs.cc~~ (removed by Hans)
-* extra.cc
+* ~~extra.cc~~ (O.)
 * ~~fehelp.cc~~ (Burcin)
 * ~~feOpt.cc~~ (Martin, Burcin)
 * ~~fglm.cc~~ (Burcin)
@@ -113,21 +99,21 @@ Missing TODOs:
 * ~~gms.cc~~ (Oleksandr)
 * ~~grammar.cc~~ (Hans)
 * ~~interpolation.cc~~ (Burcin, uses coeffs/longrat.h!!!)
-* iparith.cc
-* ipassign.cc
+* ~~iparith.cc~~ (Burcin, Hans, O.)
+* ~~ipassign.cc~~ (Burcin, Hans, O.)
 * ~~ipconv.cc~~ (Burcin)
 * ~~ipid.cc~~ (Hans?)
 * ~~iplib.cc~~ (Hans?)
 * ~~ipprint.cc~~ (Hans?)
-* ipshell.cc
+* ~~ipshell.cc~~ (Burcin, Hand, O.)
 * ~~janet.cc~~ (Martin)
 * ~~libparse.cc~~ (Hans?)
 * ~~linearAlgebra_ip.cc~~ (Burcin)
 * ~~lists.cc~~ (no changes necessary)
-* ~~maps_ip.cc~~
+* ~~maps_ip.cc~~ (Burcin, Hans, O.)
 * ~~Minor.cc, MinorInterface.cc, MinorProcessor.cc~~ (Burcin)
 * ~~minpoly.cc~~ (no changes necessary)
-* misc_ip.cc (Oleksandr)
+* ~~misc_ip.cc~~ (Oleksandr)
 * mpsr_Error.cc (needs HAVE_MPSR)
 * mpsr_Get.cc (needs HAVE_MPSR)
 * mpsr_GetMisc.cc (needs HAVE_MPSR)
@@ -145,12 +131,18 @@ Missing TODOs:
 * ~~pyobject_setup.cc~~ (no changes necessary)
 * ~~scanner.cc~~ (Hans?)
 * ~~sdb.cc~~ (Hans?)
-* silink.cc, ssiLink.cc (Hans?)
+* ~~silink.cc, ssiLink.cc~~ (Hans?)
 * ~~sing_dbm.cc, sing_win.cc~~ (empty)
 * ~~slInit_Dynamic.cc, slInit_Static.cc~~
 * ~~subexpr.cc~~ (Burcin)
-* ~~tesths.cc~~
-* ~~utils.cc~~
+* ~~tesths.cc~~ (Burcin, Hans, O.)
+* ~~utils.cc~~ (O.)
 * ~~walk.cc~~ (Martin) (fixed up to currRingHdl)
 * ~~walk_ip.cc~~ (Burcin)
 * ~~wrapper.cc~~ (Hans)
+
+##List of files to be fixed in `numbers/` directory
+* ~~*.h~~ (Burcin)
+* ~~*.cc~~ (O.) 
+* ~~Makefile.am + made libraries: libnumeric{.a,_g.a} out of this directory~~ (O.)
+
