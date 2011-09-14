@@ -142,7 +142,7 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * ~~wrapper.cc~~ (Hans)
 
 ### Singular TODOs
-* ~~qring/currQuotient~~ (O.)
+ ~~qring/currQuotient~~ (O.)
 * ~~ring r; ring->cf set in rDefault~~ (O.)
 * ~~tests in kernel & Singular needed special linking options for using modules~~ (Burcin, O.)
 * parameter handling?
@@ -153,4 +153,10 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * ~~*.h~~ (Burcin)
 * ~~*.cc~~ (O.) 
 * ~~Makefile.am + made libraries: libnumeric{.a,_g.a} out of this directory~~ (O.)
+* ~~declare a ring with params (rInit)~~ (Hans, O.)
+* ~~output the Frank's extension fields in the old Singular way (in order to avoid changing the testsuite result)~~ (O.)
+* ~~use ring names for building towers as in `ring NEW = OLD, (VARSTR), (ORDSTR);` where `OLD` is a ring or qring~~ (O.), BUT: interpreter should be tought more about this since there can be more valid symbol names than variables and the immediate parameters!
+* ~~minpoly = (number); seems to work now~~ (O.) BUT: `ring A = (2,a), x, dp; 1*a^2+1*a^1+1*a^0;` shows: `(a2)` :(
+
+
 
