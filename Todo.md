@@ -156,7 +156,8 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * ~~declare a ring with params (rInit)~~ (Hans, O.)
 * ~~output the Frank's extension fields in the old Singular way (in order to avoid changing the testsuite result)~~ (O.)
 * ~~use ring names for building towers as in `ring NEW = OLD, (VARSTR), (ORDSTR);` where `OLD` is a ring or qring~~ (O.), BUT: interpreter should be tought more about this since there can be more valid symbol names than variables and the immediate parameters!
-* ~~minpoly = (number); seems to work now~~ (O.) BUT: `ring A = (2,a), x, dp; 1*a^2+1*a^1+1*a^0;` shows: `(a2)` :(
+* ~~minpoly = (number); seems to work now~~ (O.) 
+* ~~a^0 was a in Frank's extensions :( ~~ (Hans)
 * TODO: add *KillChar to coefficient domains! esp. Frank's extensions (they should also --ref.count for ext.Ring)
 * why alg. extention use minideal instead of qideal??!?  
 
