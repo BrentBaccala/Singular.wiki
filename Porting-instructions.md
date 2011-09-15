@@ -1,14 +1,14 @@
-To create a test environment:
+To create a test (spielwiese) environment:
 
 1. get the sources with `git clone -b spielwiese git://git.berlios.de/singular <directory_name>`
 1. `cd <directory_name_from_above>`
 1. run `./for_Hans_with_love.sh` from the root directory
 1. run `./configure`
-1. build: `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
+1. `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
 
-Now one can test the build Singular:
+# How to test the built (spielwiese) Singular:
 
-1. `make -jN check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ (N as above)
+1. `make check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ 
 1. the test-suites from Tst/ can be run, for example, as follows:
   1. `cd Tst/`
   1. `ln -s ../Singular/LIB`
@@ -16,6 +16,17 @@ Now one can test the build Singular:
   1. `ln -s ../Singular/Singularg`
   1. `ln -s ../libpolys/polys/.libs MOD`
   1. after the above symbolic-linking one can simply run `./regress.cmd something.{lst,tst}`, where .lst files are just lists of tests, which are .tst files
+
+
+# How to build the legacy Singular:
+
+1. get the sources with `git clone -b trunk git://git.berlios.de/singular <directory_name>`
+1. `cd <directory_name_from_above>`
+1. run `./configure` from the root directory
+1. `make install` (or `make -jN install`, where N as above), and _yes_ it should really be `install`!
+1. everything will be put to the newly created directory "$Architecture-$OS/" (e.g. x86_64-Linux, ix86-Linux etc.)
+
+
 
 # What to look for?
 1. we would like to start with the very basic Singular functionality. 
