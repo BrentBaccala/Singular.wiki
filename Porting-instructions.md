@@ -21,7 +21,7 @@ Now one can test the build Singular:
 1. we would like to start with the very basic Singular functionality. 
 1. we are looking for broken features and need tests in order to check the correctness of our fixes
 1. beware that some tests in test-suite take way tooooo long! 
-1. furthermore, some features of the legacy Singular are commented out of switched off at the moment: we will try to get them back while testing them against the legacy Singular using existing code from test-suites or manual. 
+1. furthermore, some features of the legacy Singular are commented out or switched off at the moment: we will try to get them back while testing them against the legacy Singular using existing code from test-suites or manual. 
 1. In the very bad case of a feature without _any_ reflection in test-suites and manual - one will have to fix this!
 
 # What changed?
