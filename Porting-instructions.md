@@ -4,11 +4,24 @@ To create a test environment:
 1. `cd <directory_name_from_above>`
 1. run `./for_Hans_with_love.sh` from the root directory
 1. run `./configure`
-1. build libpolys: `make`
-1. test libpolys: `make check`
-1. `cd kernel`
+1. build: `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
 
-Run ``make <file_name>.o`` from the `kernel` directory to test that file.
+Now one can test the build Singular:
+
+1. `make -jN check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ (N as above)
+1. the test-suites from Tst/ can be run, for example, as follows:
+  1. `cd Tst/`
+  1. `ln -s ../Singular/LIB`
+  1. `ln -s ../Singular/Singular`
+  1. `ln -s ../Singular/Singularg`
+  1. `ln -s ../libpolys/polys/.libs MOD`
+  1. after the above symbolic-linking one can simply run `./regress.cmd something.{lst,tst}`, where .lst files are just lists of tests, which are .tst files
+
+# What to look for?
+1. some features of the legacy Singular are commented out of switched off at the moment: we will try to get them back while testing them against the legacy Singular using existing code from test-suites or manual. 
+In the very bad case of a feature without _any_ reflection in test-suites and manual - one will have have to write these! 
+1. need tests for broken features in order to check the correctness
+1. beware that some tests in test-suite take way tooooo long! 
 
 # What changed?
 
