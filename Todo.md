@@ -1,7 +1,11 @@
+# New instructions:
+
+1. please see [[New-TODOs]]
+1. Coordinate work with other _active_ people via the developers mailing list
+
 # Ideas for Singular on top of _libpolys_
 
-## Fix the compilation of _libkernel.a_ (`BASE/kernel`):
-1. Coordinate work with other _active!_ people (please assign yourself) for working through files
+## ~~Fix the compilation of libkernel.a~~:
 1. ~~svn rebase!~~ (Mohamed + Hans + Oleksandr)
 1. ~~make script (just `make` in `BASE/kernel`)~~ (Hans)
 1. ~~mod2.h is being crafted by hand + includes aux...h~~ (Hans)
@@ -149,10 +153,13 @@ See [[Porting instructions]] for instructions on what needs to be done for each 
 * minpoly?
 
 
-##List of files to be fixed in `numbers/` directory
+## ToBe fixed in `numbers/` directory:
+
 * ~~*.h~~ (Burcin)
 * ~~*.cc~~ (O.) 
 * ~~Makefile.am + made libraries: libnumeric{.a,_g.a} out of this directory~~ (O.)
+
+## Defects in the new Singular
 * ~~declare a ring with params (rInit)~~ (Hans, O.)
 * ~~output the Frank's extension fields in the old Singular way (in order to avoid changing the testsuite result)~~ (O.)
 * ~~use ring names for building towers as in `ring NEW = OLD, (VARSTR), (ORDSTR);` where `OLD` is a ring or qring~~ (O.), BUT: interpreter should be tought more about this since there can be more valid symbol names than variables and the immediate parameters!
