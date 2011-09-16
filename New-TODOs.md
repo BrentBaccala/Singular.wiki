@@ -1,4 +1,4 @@
-To create a test (spielwiese) environment:
+# Build the Spielwiese Singular as follows:
 
 1. get the sources with `git clone -b spielwiese git://git.berlios.de/singular <directory_name>`
 1. `cd <directory_name_from_above>`
@@ -6,7 +6,7 @@ To create a test (spielwiese) environment:
 1. run `./configure`
 1. `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
 
-# How to test the built (spielwiese) Singular:
+# Test the Spielwiese Singular as follows:
 
 1. `make check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ 
 1. the test-suites from Tst/ can be run, for example, as follows:
@@ -18,7 +18,7 @@ To create a test (spielwiese) environment:
   1. after the above symbolic-linking one can simply run `./regress.cmd something.{lst,tst}`, where .lst files are just lists of tests, which are .tst files
 
 
-# How to build the legacy Singular:
+# Build the legacy Singular as follows:
 
 1. get the sources with `git clone -b trunk git://git.berlios.de/singular <directory_name>`
 1. `cd <directory_name_from_above>`
@@ -27,8 +27,8 @@ To create a test (spielwiese) environment:
 1. everything will be put to the newly created directory "$Architecture-$OS/" (e.g. x86_64-Linux, ix86-Linux etc.)
 
 
-
 # What to look for?
+
 1. we would like to start with the very basic Singular functionality. 
 1. we are looking for broken features and need tests in order to check the correctness of our fixes
 1. beware that some tests in test-suite take way tooooo long! 
