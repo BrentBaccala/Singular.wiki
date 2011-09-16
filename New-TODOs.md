@@ -1,3 +1,4 @@
+
 # Build the Spielwiese Singular as follows:
 
 1. get the sources with `git clone -b spielwiese git://git.berlios.de/singular <directory_name>`
