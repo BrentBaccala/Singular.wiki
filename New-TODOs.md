@@ -8,8 +8,8 @@
 
 # Test the Spielwiese Singular as follows:
 
-1. `make check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ 
-1. the test-suites from Tst/ can be run, for example, as follows:
+* `make check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ 
+* the test-suites from Tst/ can be run, for example, as follows:
   1. `cd Tst/`
   1. `ln -s ../Singular/LIB`
   1. `ln -s ../Singular/Singular`
