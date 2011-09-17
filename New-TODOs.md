@@ -9,8 +9,9 @@
 
 ### Build problems within `Singular/` directory
 
-* NOTE: the directory has not been migrated to automake yet and contains only a very simple (static) makefile
-1. `make` process _may_ stop here, saying that `feOpt.inc` is missing - simply run the same make command again.
+* NOTE: the directory has not been migrated to automake yet and contains at the moment only a very simple _static_ makefile. 
+  
+  1. if `make` process stops here saying that `feOpt.inc` is missing - please, simply run the same make command _again_.
 
 # Test the Spielwiese Singular as follows:
 
