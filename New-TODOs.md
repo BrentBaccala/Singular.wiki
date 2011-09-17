@@ -6,6 +6,13 @@
 1. run `./configure`
 1. `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
 
+* NOTE: using `make install` is not recommended yet, but fill free to test it and fix or complain!
+
+### Build problems within `Singular/` directory
+
+* NOTE: the directory has not been migrated to automake yet and contains only a very simple (static) makefile
+1. `make` process _may_ stop here, saying that `feOpt.inc` is missing - simply run the same make command again.
+
 # Test the Spielwiese Singular as follows:
 
 * `make check` will build and run simple unit-tests in omalloc/, libpolys/, kernel/ and Singular/ 
