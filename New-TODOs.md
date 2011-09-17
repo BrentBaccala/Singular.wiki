@@ -5,8 +5,7 @@
 1. run `./for_Hans_with_love.sh` from the root directory
 1. run `./configure`
 1. `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
-
-* NOTE: using `make install` is not recommended yet, but fill free to test it and fix or complain!
+  * NOTE: using `make install` instead is **not** recommended yet, but fill free to test it.
 
 ### Build problems within `Singular/` directory
 
