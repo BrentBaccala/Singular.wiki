@@ -1,6 +1,6 @@
 # Build the Spielwiese Singular as follows:
 
-1. get the sources with `git clone -b spielwiese git://git.berlios.de/singular <directory_name>`
+1. get the sources with `git clone -b spielwiese git://github.com/Singular2/Sources.git <directory_name>`
 1. `cd <directory_name_from_above>`
 1. run `./for_Hans_with_love.sh` from the root directory
 1. run `./configure`
@@ -26,7 +26,7 @@
 
 # Build the legacy Singular as follows:
 
-1. get the sources with `git clone -b trunk git://git.berlios.de/singular <directory_name>`
+1. get the sources with `git clone -b trunk git://github.com/Singular2/Sources.git <directory_name>`
 1. `cd <directory_name_from_above>`
 1. run `./configure` from the root directory
 1. `make install` (or `make -jN install`, where N as above), and _yes_ it should really be `install`!
