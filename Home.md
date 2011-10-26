@@ -2,4 +2,5 @@ Welcome to the Singular wiki!
 
 These pages are oriented towards developers. See [the Singular web site](http://www.singular.uni-kl.de) for more information about Singular.
 
-[[How To Contribute]]
+* [[Development model]]
+* [[How To Contribute]]
