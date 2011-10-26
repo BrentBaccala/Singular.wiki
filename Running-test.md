@@ -1,0 +1,1 @@
+[These instructions](http://singular-team.blogspot.com/2011/03/testing-contributed-libraries.html) should be moved here and improved.
