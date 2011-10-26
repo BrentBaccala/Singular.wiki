@@ -1,17 +1,13 @@
 ## CONTRIBUTE
 
-If you'd like to hack on Singular2, start by forking the Sources repo on GitHub:
+If you'd like to hack on Singular, you can follow the [github sources]( http://help.github.com/fork-a-repo/) and start by forking the Sources repo on GitHub:
 
-http://github.com/Singular2/Sources
+http://github.com/Singular/Sources
 
-The best way to get your changes merged back into core is as follows:
+For help with this procedure and general questions about development please write libsingular-devel@googlegroups.com.
 
-1. Clone down your fork
-1. Create a thoughtfully named topic branch to contain your change
-1. Hack away
-1. Add tests and make sure everything still passes by running `make check`
-1. If you are adding new functionality, document it in the README
-1. Do not change any version number, We will do that on our end
-1. If necessary, rebase your commits into logical chunks, without errors
-1. Push the branch up to GitHub
-1. Send a pull request to the Singular2/Sources project.
+Before sending a pull request to merge your changes, make sure that
+
+ * any new functions are properly documented
+ * new functions are tested
+ * the Singular test suite passes without failure. [Instructions on running the test suite](running_test) is available on this wiki.
