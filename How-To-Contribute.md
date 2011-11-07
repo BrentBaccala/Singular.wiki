@@ -11,3 +11,6 @@ Before sending a pull request to merge your changes, make sure that
  * any new functions are properly documented
  * new functions are tested
  * the Singular test suite passes without failure. [Instructions on running the test suite](running_test) is available on this wiki.
+
+A copy of the repository is available at git://www.singular.uni-kl.de/Singular.git , a web interface
+at http://www.singular.uni-kl.de/git
