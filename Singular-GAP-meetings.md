@@ -3,7 +3,7 @@ libsingular, mostly as a preparation for the next week in
 Kaiserslautern.
 
 
-What works?
+### What works?
 
 * Compile libsigular and the GAP package, run GAP, load the package
 * The two memory management schemes coexist peacefully within the
@@ -23,7 +23,7 @@ What works?
 * Transform a singular polynomial to a string.
 
 
-What does not yet work?
+### What does not yet work?
 
 * Handling of errors occurring in the Singular interpreter
 * Writing to Singular variables from GAP
@@ -36,7 +36,7 @@ What does not yet work?
 * Lots more...
 
 
-Questions (to be discussed next week):
+### Questions (to be discussed next week):
 
 * How to handle errors occurring in the Singular interpreter?
 * What Singular data types are to be represented in GAP, for example,
@@ -47,7 +47,7 @@ Questions (to be discussed next week):
 * Do we have any performance issues?
 
 
-Future directions:
+### Future directions:
 
 * Provide everything Mohamed needs for homalg using the integrated
   libsingular.
@@ -57,7 +57,7 @@ Future directions:
 * Integration of the Singular objects in GAP's object zoo.
 
 
-What to do next week?
+### What to do next week?
 
 * Discuss the above questions and possibly others.
 * Discuss the future directions.
