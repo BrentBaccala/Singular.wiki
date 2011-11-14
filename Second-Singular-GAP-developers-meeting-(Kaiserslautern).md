@@ -1,6 +1,8 @@
-# The second Singular-GAP developers meeting
+# The second Singular-GAP developers meeting (14-18.11.2011, Kaiserslautern)
 
-## Participants:
+Welcome to the second Singular-GAP developers meeting.
+
+### Participants:
 
 * Mohamed Barakat (University of Kaiserslautern)
 * Reimer Behrends (University of St Andrews)
