@@ -106,4 +106,9 @@ libsingular.
 
 ## Sources
 
-ftp://ftp.gap-system.org/pub/gap/gap45/beta/gap4r5p2_2011_11_06-15_33.zip
+* hg clone ssh://hg@hg.gap-system.org/libsingular
+
+  For this to work please send Max N. your ssh-public key:
+  Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
+
+* ftp://ftp.gap-system.org/pub/gap/gap45/beta/gap4r5p2_2011_11_06-15_33.zip
