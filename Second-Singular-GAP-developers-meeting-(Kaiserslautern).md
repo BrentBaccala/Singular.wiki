@@ -4,13 +4,15 @@
 
 * Mohamed Barakat (University of Kaiserslautern)
 * Reimer Behrends (University of St Andrews)
+* Christian Eder (University of Kaiserslautern)
 * Max Horn (Braunschweig University)
 * Alexander Konovalov (University of St Andrews)
+* Martin Lee (University of Kaiserslautern)
 * Frank Lübeck (RWTH Aachen University)
 * Oleksandr Motsak (University of Kaiserslautern)
 * Max Neunhöffer (University of St Andrews)
 * Hans Schönemann (University of Kaiserslautern)
-
+* Andreas Steenpaß (University of Kaiserslautern)
 
 This is to describe the current state of affairs of the GAP package
 libsingular, mostly as a preparation for the next week in
