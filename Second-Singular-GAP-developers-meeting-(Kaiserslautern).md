@@ -2,6 +2,10 @@
 
 Welcome to the second Singular-GAP developers meeting.
 
+## Github wikis
+
+[How To Contribute]
+
 ## Participants:
 
 * Mohamed Barakat (University of Kaiserslautern)
@@ -85,3 +89,7 @@ Kaiserslautern.
 * Move on with the implementation.
 * Discuss libsingular with a view to the upcoming parallelized GAP
   (HPCGAP).
+
+## Sources
+
+ftp://ftp.gap-system.org/pub/gap/gap45/beta/gap4r5p2_2011_11_06-15_33.zip
