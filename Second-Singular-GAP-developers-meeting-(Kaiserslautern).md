@@ -4,10 +4,6 @@ Welcome to the second Singular-GAP developers meeting in Kaiserslautern.
 
 Starting from Tuesday we will meet in room number 419, building 48.
 
-## Github wikis
-
-Singular: [[How to contribute]]
-
 ## Participants:
 
 * Mohamed Barakat (University of Kaiserslautern)
@@ -111,3 +107,7 @@ libsingular.
   Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 
 * ftp://ftp.gap-system.org/pub/gap/gap45/beta/gap4r5p2_2011_11_06-15_33.zip
+
+## Further Github wikis
+
+Singular: [[How to contribute]]
