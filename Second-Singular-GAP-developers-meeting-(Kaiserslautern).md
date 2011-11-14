@@ -4,7 +4,7 @@ Welcome to the second Singular-GAP developers meeting.
 
 ## Github wikis
 
-[How To Contribute]
+[How-To-Contribute]
 
 ## Participants:
 
