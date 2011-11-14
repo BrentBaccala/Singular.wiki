@@ -1,3 +1,17 @@
+# Welcome to the second Singular-GAP meeting
+
+## Participants:
+
+* Mohamed Barakat (University of Kaiserslautern)
+* Reimer Behrends (University of St Andrews)
+* Max Horn (Braunschweig University)
+* Alexander Konovalov (University of St Andrews)
+* Frank Lübeck (RWTH Aachen University)
+* Oleksandr Motsak (University of Kaiserslautern)
+* Max Neunhöffer (University of St Andrews)
+* Hans Schönemann (University of Kaiserslautern)
+
+
 This is to describe the current state of affairs of the GAP package
 libsingular, mostly as a preparation for the next week in
 Kaiserslautern.
