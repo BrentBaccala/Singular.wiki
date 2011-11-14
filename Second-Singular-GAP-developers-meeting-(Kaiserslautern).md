@@ -106,8 +106,7 @@ libsingular.
 
 ## Sources
 
-* hg clone ssh://hg@hg.gap-system.org/libsingular
-
+* hg clone ssh://hg@hg.gap-system.org/libsingular <br>
   For this to work please send Max N. your ssh-public key:
   Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 
