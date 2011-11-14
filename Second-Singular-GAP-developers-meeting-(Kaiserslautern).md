@@ -4,7 +4,7 @@ Welcome to the second Singular-GAP developers meeting in Kaiserslautern.
 
 ## Github wikis
 
-[Singular: How to contribute](https://github.com/Singular/Sources/wiki/How-To-Contribute)
+Singular: [[How to contribute]]
 
 ## Participants:
 
