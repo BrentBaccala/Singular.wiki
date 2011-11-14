@@ -4,7 +4,7 @@ Welcome to the second Singular-GAP developers meeting.
 
 ## Github wikis
 
-[How-To-Contribute]
+[Singular: How to contribute](https://github.com/Singular/Sources/wiki/How-To-Contribute)
 
 ## Participants:
 
