@@ -2,7 +2,7 @@
 
 Welcome to the second Singular-GAP developers meeting.
 
-### Participants:
+## Participants:
 
 * Mohamed Barakat (University of Kaiserslautern)
 * Reimer Behrends (University of St Andrews)
@@ -15,6 +15,8 @@ Welcome to the second Singular-GAP developers meeting.
 * Max Neunhöffer (University of St Andrews)
 * Hans Schönemann (University of Kaiserslautern)
 * Andreas Steenpaß (University of Kaiserslautern)
+
+## Development
 
 This is to describe the current state of affairs of the GAP package
 libsingular, mostly as a preparation for the next week in
