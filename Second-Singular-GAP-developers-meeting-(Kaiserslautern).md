@@ -28,7 +28,7 @@ libsingular.
 
 ### What works?
 
-* Compile libsigular and the GAP package, run GAP, load the package.
+* Compile libsingular and the GAP package, run GAP, load the package.
 * The two memory management schemes coexist peacefully within the
   same process.
 * Call the Singular interpreter from GAP giving it a string to evaluate.
