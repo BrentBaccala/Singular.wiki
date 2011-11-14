@@ -2,6 +2,8 @@
 
 Welcome to the second Singular-GAP developers meeting in Kaiserslautern.
 
+Starting from Tuesday we will meet in room number 419, building 48.
+
 ## Github wikis
 
 Singular: [[How to contribute]]
@@ -80,7 +82,7 @@ libsingular.
 * Integration of the Singular objects in GAP's object zoo.
 
 
-### What to do next week?
+### What to do this week?
 
 * Discuss the above questions and possibly others.
 * Discuss the future directions.
@@ -88,6 +90,19 @@ libsingular.
 * Move on with the implementation.
 * Discuss libsingular with a view to the upcoming parallelized GAP
   (HPCGAP).
+
+## Program for the week:
+
+* Plan the future development
+  * give an overview of what already works (Max N.)
+  * discuss error handling in Singular (Max N. + Hans)
+  * homalg's external wish list (short) (Mohamed)
+  * homalg's internal wish list (long) (Mohamed)
+  * which Singular objects make sense in GAP, all?
+  * stress tests
+  * integration of Singular objects
+  * interpret Singular libraries in GAP (example: groebner)
+* Parallelization!!!
 
 ## Sources
 
