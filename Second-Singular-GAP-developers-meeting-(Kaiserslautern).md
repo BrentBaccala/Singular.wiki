@@ -23,13 +23,12 @@ Welcome to the second Singular-GAP developers meeting.
 ## Development
 
 This is to describe the current state of affairs of the GAP package
-libsingular, mostly as a preparation for the next week in
-Kaiserslautern.
+libsingular.
 
 
 ### What works?
 
-* Compile libsigular and the GAP package, run GAP, load the package
+* Compile libsigular and the GAP package, run GAP, load the package.
 * The two memory management schemes coexist peacefully within the
   same process.
 * Call the Singular interpreter from GAP giving it a string to evaluate.
