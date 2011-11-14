@@ -1,6 +1,6 @@
-# The second Singular-GAP developers meeting (14-18.11.2011, Kaiserslautern)
+# The second Singular-GAP developers meeting, 14-18.11.2011, Kaiserslautern
 
-Welcome to the second Singular-GAP developers meeting.
+Welcome to the second Singular-GAP developers meeting in Kaiserslautern.
 
 ## Github wikis
 
