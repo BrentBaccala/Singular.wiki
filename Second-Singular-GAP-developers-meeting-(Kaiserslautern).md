@@ -1,4 +1,4 @@
-# Welcome to the second Singular-GAP meeting
+# The second Singular-GAP developers meeting
 
 ## Participants:
 
