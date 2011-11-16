@@ -6,7 +6,7 @@ Starting from Tuesday we will meet in room number 419, building 48.
 
 ## Participants:
 
-* Mohamed Barakat (University of Kaiserslautern)
+* Mohamed Barakat (University of Kaiserslautern) -- Customer #1
 * Reimer Behrends (University of St Andrews)
 * Christian Eder (University of Kaiserslautern)
 * Max Horn (Braunschweig University)
