@@ -2,7 +2,7 @@
 
 1. get the sources with `git clone -b spielwiese git://github.com/Singular2/Sources.git <directory_name>`
 1. `cd <directory_name_from_above>`
-1. run `./autogen.sh` (`./for_Hans_with_love.sh`) from the root directory
+1. run `./autogen.sh` (formerly known as `./for_Hans_with_love.sh`) from the root directory
 1. run `./configure`
 1. `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
   * NOTE: using `make install` instead is **not** recommended yet, but fill free to test it.
