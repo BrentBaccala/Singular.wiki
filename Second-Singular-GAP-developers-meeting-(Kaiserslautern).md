@@ -71,7 +71,7 @@ libsingular.
 ### Future directions:
 
 * Provide everything Mohamed needs for homalg using the integrated
-  libsingular.
+  libsingular (update: as external rings -- works!).
 * Implement access to more of Singular's features.
 * Make sure that it is viable to implement higher level algorithms in
   the GAP language using libsingular objects.
@@ -92,13 +92,14 @@ libsingular.
 * Plan the future development
   * give an overview of what already works (Max N.)
   * discuss error handling in Singular (Max N. + Hans)
-  * homalg's external wish list (short) (Mohamed)
+  * homalg's external wish list (short) (Mohamed) -> works!
   * homalg's internal wish list (long) (Mohamed)
   * which Singular objects make sense in GAP, all?
   * stress tests
   * integration of Singular objects
   * interpret Singular libraries in GAP (example: groebner)
 * Parallelization!!!
+  * Reimer gave a wonderful talk. Thanks
 
 ## Sources
 
