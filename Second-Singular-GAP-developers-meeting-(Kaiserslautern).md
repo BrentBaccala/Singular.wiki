@@ -99,7 +99,7 @@ libsingular.
   * integration of Singular objects
   * interpret Singular libraries in GAP (example: groebner)
 * Parallelization!!!
-  * Reimer gave a wonderful talk. Thanks
+  * Reimer gave a wonderful [talk](http://www.symcomp.org/sciencehome-view/images/4/4a/SICSA2011_Behrends_HPC-GAP.pdf). Thanks Reimer.
 
 ## Sources
 
