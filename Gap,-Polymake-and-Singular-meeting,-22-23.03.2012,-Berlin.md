@@ -19,13 +19,17 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 ### current status
 
 * [polymake callable library](http://polymake.org/doku.php/reference/callable)
-* libsingular
+* [libsingular](https://github.com/Singular/Sources/blob/spielwiese/HOWTO-libsingular)
 * Singular <-> Polymake interface via polymake callable library and libsingular
 * [in Singular](https://github.com/Singular/Sources): classes cones, fans and polytopes as shared library provided by gfanlib (see gfanlib.so)
 * [in Singular](https://github.com/Singular/Sources): classes divisors, pdivisors as standard library using newstruct (see divisor.lib)
 
 
 ### goals of the meeting
+
+* create a new wrapper for gfanlib and polymake callable library for singular
+* make polymake graphs available for singular (for Hasse diagrams of the face poset of a cone/fan/polytope)
+* implement algorithm 2.1 of [Ilten, Kastner]
 
 ## References
 
@@ -34,4 +38,6 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 * [[Ilten, Süß] AG Codes from Polyhedral Divisors](http://arxiv.org/abs/0811.2696)
 * [Macaulay2 tutorial on divisors](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Macaulay2Doc/html/___Tutorial_co_sp__Divisors.html)
 * [Singular meeting](http://www.mathematik.uni-kl.de/~boehm/)
-* here should be preprint by lars
+* [documentation on cones, fans and polytopes in Singular](http://www.singular.uni-kl.de/Manual/latest/sing_70.htm#SEC110)
+* [documentation on using polymake functions in Singular](...)
+* [[Ilten, Kastner] Calculating Generators of Multigraded Algebras] (...)
