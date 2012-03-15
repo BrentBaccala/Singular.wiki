@@ -27,8 +27,9 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 
 ### goals of the meeting
 
-* create a new wrapper for gfanlib and polymake callable library for singular
-* make polymake graphs available for singular (for Hasse diagrams of the face poset of a cone/fan/polytope)
+* create a new wrapper for gfanlib and polymake callable library for Singular
+* make polymake graphs available for Singular (for Hasse diagrams of the face poset of a cone/fan/polytope)
+* documentation on shared libraries in Singular
 * implement algorithm 2.1 of [Ilten, Kastner]
 
 ## References
