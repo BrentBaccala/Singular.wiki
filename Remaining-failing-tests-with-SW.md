@@ -49,9 +49,7 @@
  * Old/std_test.tst
  * Old/weight2.tst
 
-## Technical/software errors: 
-
-### Segment faults 
+## Technical/software errors: Segment faults 
 
  * Manual/ParToVar.tst
  * Manual/Resolution_of_singularities.tst
@@ -66,14 +64,17 @@
  * Manual/size.tst
  * Manual/texring.tst
 
-### Interpreter errors or not (re-)implemented features:
+## Interpreter errors or not (re-)implemented features:
 
-#### ? coeff sum not yet implemented
+### `? coeff sum not yet implemented`
+
  * Manual/cantreetoMaple.tst
  * Manual/grobcov.tst
  * Manual/linear_relations.tst
  * Manual/paraPlaneCurve.tst
-#### ? // ** no square matrix
+
+### `? // ** no square matrix`
+
  * Manual/Gauss-Manin_connection_1.tst
  * Manual/endvfilt.tst
  * Manual/monodromy.tst
@@ -82,30 +83,42 @@
  * Manual/tmatrix.tst
  * Manual/vfilt.tst
  * Manual/vwfilt.tst
-#### ? ring with polynomial data must be the base ring or compatible
+
+### `? ring with polynomial data must be the base ring or compatible`
+
  * Manual/assPrimes.tst
  * Manual/jungfib.tst
  * Manual/jungnormal.tst
  * Manual/jungresolve.tst
  * Manual/primeClosure.tst
-#### ? `nothing` [ `int` failed
+
+### ? `nothing` [ `int` failed
+
  * Manual/testNCfac.tst
-#### ? `poly` = `ideal` is not supported
+
+### ? `poly` = `ideal` is not supported
+
  * Manual/cgsdr.tst
-#### ? no conversion from bigint to this field
+
+### ? no conversion from bigint to this field
+
  * New/bigints.tst
-#### ? wrong type declaration. type 'help poly;'
+
+### ? wrong type declaration. type 'help poly;'
+
  * ~~Manual/hilbertSeries.tst,Manual/normalI.tst,Manual/multiDegResolution.tst~~ (denominator/numerator, O.)
-#### ? cannot open `template.lib`
+
+### ? cannot open `template.lib`
+
  * ~~Manual/mdouble.tst,Manual/msum.tst,Manual/mtriple.tst~~ (need template.lib, O.)
-#### ? `f` is undefined in kill
+
+### ? `f` is undefined in kill
  * ~~Manual/molien.tst,Manual/primary_charp.tst,Manual/primary_charp_random.tst,Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.)
 
-### Strange errors:
+## Strange errors:
 
  * Manual/elimRing.tst
  * Manual/sysNewton.tst
-
 
 ### Non-zero exit status (Too long or recursion or memory corruption?)
 
