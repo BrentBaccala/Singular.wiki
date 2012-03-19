@@ -73,16 +73,8 @@
  * Manual/linear_relations.tst
  * Manual/paraPlaneCurve.tst
 
-### `? // ** no square matrix`
-
- * Manual/Gauss-Manin_connection_1.tst
- * Manual/endvfilt.tst
- * Manual/monodromy.tst
- * Manual/spectrum.tst
- * Manual/sppairs.tst
- * Manual/tmatrix.tst
- * Manual/vfilt.tst
- * Manual/vwfilt.tst
+### `? // ** no square matrix` before `? leaving linalg.lib::inverse`
+ * Manual/Gauss-Manin_connection_1.tst,Manual/endvfilt.tst, Manual/monodromy.tst,Manual/spectrum.tst, Manual/sppairs.tst,Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst
 
 ### `? ring with polynomial data must be the base ring or compatible`
 
