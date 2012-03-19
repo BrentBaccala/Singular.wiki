@@ -16,6 +16,7 @@
  * Manual/fitting.tst
  * Manual/flatteningStrat.tst
  * Manual/gauss_col.tst
+ * Manual/goodBasis.tst
  * Manual/groebner.tst
  * Manual/groebner_and_std.tst
  * Manual/intersectZ.tst
@@ -66,37 +67,39 @@
  * Manual/texring.tst
 
 ### Interpreter errors or not (re-)implemented features:
- 
- * Manual/Gauss-Manin_connection_1.tst
- * Manual/assPrimes.tst
+
+#### ? coeff sum not yet implemented
  * Manual/cantreetoMaple.tst
- * Manual/cgsdr.tst
- * Manual/endvfilt.tst
- * Manual/goodBasis.tst
  * Manual/grobcov.tst
- * Manual/hilbertSeries.tst
- * Manual/jungfib.tst
- * Manual/jungnormal.tst
- * Manual/jungresolve.tst
  * Manual/linear_relations.tst
- * ~~Manual/mdouble.tst,Manual/msum.tst,Manual/mtriple.tst~~ (need template.lib, O.)
- * Manual/molien.tst
- * Manual/monodromy.tst
- * Manual/multiDegResolution.tst
- * Manual/normalI.tst
  * Manual/paraPlaneCurve.tst
- * Manual/primary_charp.tst
- * Manual/primary_charp_random.tst
- * Manual/primeClosure.tst
- * Manual/reynolds_molien.tst
- * Manual/secondary_charp.tst
+#### ? // ** no square matrix
+ * Manual/Gauss-Manin_connection_1.tst
+ * Manual/endvfilt.tst
+ * Manual/monodromy.tst
  * Manual/spectrum.tst
  * Manual/sppairs.tst
- * Manual/testNCfac.tst
  * Manual/tmatrix.tst
  * Manual/vfilt.tst
  * Manual/vwfilt.tst
+#### ? ring with polynomial data must be the base ring or compatible
+ * Manual/assPrimes.tst
+ * Manual/jungfib.tst
+ * Manual/jungnormal.tst
+ * Manual/jungresolve.tst
+ * Manual/primeClosure.tst
+#### ? `nothing` [ `int` failed
+ * Manual/testNCfac.tst
+#### ? `poly` = `ideal` is not supported
+ * Manual/cgsdr.tst
+#### ? no conversion from bigint to this field
  * New/bigints.tst
+#### ? wrong type declaration. type 'help poly;'
+ * ~~Manual/hilbertSeries.tst,Manual/normalI.tst,Manual/multiDegResolution.tst~~ (denominator/numerator, O.)
+#### ? cannot open `template.lib`
+ * ~~Manual/mdouble.tst,Manual/msum.tst,Manual/mtriple.tst~~ (need template.lib, O.)
+#### ? `f` is undefined in kill
+ * ~~Manual/molien.tst,Manual/primary_charp.tst,Manual/primary_charp_random.tst,Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.)
 
 ### Strange errors:
 
