@@ -53,7 +53,7 @@
 ## Technical/software errors: Segment faults 
 
  * Manual/ParToVar.tst
- * Manual/Resolution_of_singularities.tst
+ * ~~Manual/Resolution_of_singularities.tst~~ (n_Int / ext. fields, O.)
  * Manual/closureFrac.tst
  * Manual/findifs_example.tst
  * Manual/fouriersystem.tst
