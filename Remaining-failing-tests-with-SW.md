@@ -1,6 +1,6 @@
 # Remaining failing tests with SW
 
-## Investigate: wrong mathematics (??!)
+## Wrong mathematics (??!)
 
  * Manual/AGcode_Omega.tst
  * Manual/CurveRes.tst
