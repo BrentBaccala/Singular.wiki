@@ -79,11 +79,9 @@
  * Manual/jungnormal.tst
  * Manual/jungresolve.tst
  * Manual/linear_relations.tst
- * Manual/mdouble.tst
+ * ~~ Manual/mdouble.tst, Manual/msum.tst, Manual/mtriple.tst ~~ (need template.lib, O.)
  * Manual/molien.tst
  * Manual/monodromy.tst
- * Manual/msum.tst
- * Manual/mtriple.tst
  * Manual/multiDegResolution.tst
  * Manual/normalI.tst
  * Manual/paraPlaneCurve.tst
