@@ -1,6 +1,6 @@
-Remaining failing tests with SW
+# Remaining failing tests with SW
 
-# Investigate: wrong math???? 
+## Investigate: wrong mathematics (??!)
 
  * Manual/AGcode_Omega.tst
  * Manual/CurveRes.tst
@@ -48,9 +48,9 @@ Remaining failing tests with SW
  * Old/std_test.tst
  * Old/weight2.tst
 
-# Preinvestigate software errors: 
+## Technical/software errors: 
 
-## Segment faults 
+### Segment faults 
 
  * Manual/ParToVar.tst
  * Manual/Resolution_of_singularities.tst
@@ -65,7 +65,7 @@ Remaining failing tests with SW
  * Manual/size.tst
  * Manual/texring.tst
 
-## Interpreter/LIB errors or not implemented features:
+### Interpreter errors or not (re-)implemented features:
  
  * Manual/Gauss-Manin_connection_1.tst
  * Manual/assPrimes.tst
@@ -100,21 +100,21 @@ Remaining failing tests with SW
  * Manual/vwfilt.tst
  * New/bigints.tst
 
-## Strange errors:
+### Strange errors:
 
  * Manual/elimRing.tst
  * Manual/sysNewton.tst
 
 
-## Non-zero exit status (Too long or recursion or memory corruption?)
+### Non-zero exit status (Too long or recursion or memory corruption?)
 
-### Exit Status = 35584: 
+#### Exit Status = 35584: 
 
  * Manual/buildtreetoMaple.tst
  * Manual/cgsdrold.tst
  * Manual/grobcovold.tst
 
-### Exit Status = 36352: 
+#### Exit Status = 36352: 
 
  * Manual/Gauss-Manin_connection.tst
  * Manual/bernstein.tst
