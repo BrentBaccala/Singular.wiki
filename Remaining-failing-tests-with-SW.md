@@ -46,7 +46,7 @@
  * Old/regul.tst
  * Old/res.tst
  * Old/res2.tst
- * Old/sre.tst
+ * Old/sre.tst (Hannes, https://github.com/Singular/Sources/issues/73)
  * Old/std_test.tst
  * Old/weight2.tst
 
