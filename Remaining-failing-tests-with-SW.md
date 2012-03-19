@@ -34,6 +34,7 @@
  * Manual/semiCMcod2.tst
  * Manual/stdhilb.tst
  * Manual/syz_BR_PLURAL_BR.tst
+ * Manual/testNCfac.tst - wrong result (?) of ncfactor.lib::facFirstWeyl
  * Manual/versal.tst
  * Old/agnes.tst
  * Old/algnorm.tst
@@ -83,10 +84,6 @@
  * Manual/jungnormal.tst
  * Manual/jungresolve.tst
  * Manual/primeClosure.tst
-
-### ? `nothing` [ `int` failed
-
- * Manual/testNCfac.tst
 
 ### ? `poly` = `ideal` is not supported
 
