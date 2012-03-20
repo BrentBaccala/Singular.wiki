@@ -72,8 +72,8 @@
 ### `? coeff sum not yet implemented`
 
  * Manual/cantreetoMaple.tst
- * Manual/grobcov.tst
- * Manual/linear_relations.tst
+ * ~~Manual/grobcov.tst~~
+ * ~~Manual/linear_relations.tst~~
  * Manual/paraPlaneCurve.tst
 
 ### `? // ** no square matrix` before `? leaving linalg.lib::inverse`
