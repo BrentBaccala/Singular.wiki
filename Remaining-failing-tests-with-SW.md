@@ -93,7 +93,7 @@
 
 ### ? no conversion from bigint to this field
 
- * New/bigints.tst (Martin Lee)
+ * ~~New/bigints.tst~~ (Martin Lee)
 
 ### ? wrong type declaration. type 'help poly;'
 
