@@ -1,5 +1,7 @@
 # Remaining failing tests with SW
 
+**Note: please check with the latest TC build whether a test has been already fixed and report the assigment resp. the fix. status here. **
+
 ## Wrong mathematics (??!)
 
  * Manual/AGcode_Omega.tst
