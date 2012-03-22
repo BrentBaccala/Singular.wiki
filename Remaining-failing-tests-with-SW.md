@@ -108,7 +108,7 @@
 
 ## Strange errors:
 
- * Manual/elimRing.tst
+ * ~~Manual/elimRing.tst~~
  * Manual/sysNewton.tst
 
 ### Non-zero exit status (Too long or recursion or memory corruption?)
