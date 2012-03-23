@@ -49,6 +49,8 @@
  * Old/std_test.tst
  * Old/weight2.tst
 
+ * Manual/primeClosure.tst
+
 ## Legacy Singular fails (on 64 bit vs 32 bit?): 
 
  * Manual/normalToricRingFromBinomials.tst
@@ -56,33 +58,23 @@
 ## Technical/software errors: Segment faults 
 
  * Manual/ParToVar.tst
- * ~~Manual/Resolution_of_singularities.tst~~ (n_Int / ext. fields, O.)
  * Manual/closureFrac.tst
  * Manual/findifs_example.tst
  * Manual/fouriersystem.tst
  * Manual/frwalk.tst
- * ~~Manual/intersectionDiv.tst~~ (alg.ext, O)
  * Manual/mp_res_mat.tst
- * Manual/qepcad.tst
- * Manual/qepcadsystem.tst
+ * Manual/qepcadsystem.tst, Manual/qepcad.tst
+ * ~~Manual/Resolution_of_singularities.tst~~ (n_Int / ext. fields, O.)
+ * ~~Manual/intersectionDiv.tst~~ (alg.ext, O)
  * ~~Manual/size.tst, Manual/texring.tst~~ (ederc)
 
+## Strange errors:
+
+ * ~~Manual/elimRing.tst~~ (?)
+ * Manual/sysNewton.tst: S(2)+sigma(1)*S(1) -->>> S(2)+sigma(1)*S(1)+0*sigma(2)??
+
+
 ## Interpreter errors or not (re-)implemented features:
-
-### `? coeff sum not yet implemented`
-
- * Manual/cantreetoMaple.tst
- * ~~Manual/grobcov.tst~~
- * ~~Manual/linear_relations.tst~~
- * Manual/paraPlaneCurve.tst
-
-### `? // ** no square matrix` before `? leaving linalg.lib::inverse`
- * ~~Manual/Gauss-Manin_connection_1.tst, Manual/endvfilt.tst, Manual/monodromy.tst, Manual/spectrum.tst,  Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst~~ (disabled have_eigenval, Martin)
-
-### `? ring with polynomial data must be the base ring or compatible`
-
- * ~~Manual/assPrimes.tst, Manual/jungfib.tst, Manual/jungnormal.tst, Manual/jungresolve.tst~~ (tensor product of rings, Matrin & O.)
- * Manual/primeClosure.tst
 
 ### ? `poly` = `ideal` is not supported
 
@@ -90,7 +82,20 @@
 
 ### ? no conversion from bigint to this field
 
- * ~~New/bigints.tst~~ (Martin Lee)
+ * ~~New/bigints.tst~~ (Martin Lee) + TODO: test result has to be updated since legacy Singular was wrong there!
+
+### `? coeff sum not yet implemented`
+
+ * ~~Manual/grobcov.tst, ~~Manual/linear_relations.tst~~
+
+### `? ring with polynomial data must be the base ring or compatible`
+
+ * ~~Manual/assPrimes.tst, Manual/jungfib.tst, Manual/jungnormal.tst, Manual/jungresolve.tst~~ (tensor product of rings, Matrin & O.)
+
+
+
+### `? // ** no square matrix` before `? leaving linalg.lib::inverse`
+ * ~~Manual/Gauss-Manin_connection_1.tst, Manual/endvfilt.tst, Manual/monodromy.tst, Manual/spectrum.tst,  Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst~~ (disabled have_eigenval, Martin)
 
 ### ? wrong type declaration. type 'help poly;'
 
@@ -103,23 +108,21 @@
 ### ? `f` is undefined in kill
  * ~~Manual/molien.tst,Manual/primary_charp.tst,Manual/primary_charp_random.tst,Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.)
 
-## Strange errors:
-
- * ~~Manual/elimRing.tst~~
- * Manual/sysNewton.tst
-
 ### Non-zero exit status (Too long or recursion or memory corruption?)
 
 #### Exit Status = 35584: 
 
+ * Manual/cantreetoMaple.tst
  * Manual/buildtreetoMaple.tst
  * Manual/cgsdrold.tst
  * Manual/grobcovold.tst
 
 #### Exit Status = 36352: 
 
- * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
- * Manual/realrad.tst
  * Old/longalg.tst
  * Old/zahlen0.tst
+ * Manual/paraPlaneCurve.tst
+ * Manual/realrad.tst
+ * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
+
 
