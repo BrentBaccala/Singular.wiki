@@ -14,19 +14,17 @@
  * Manual/cgs.tst
  * Manual/deform.tst
  * Manual/divideUnits.tst
- * Manual/facFirstWeyl.tst
  * Manual/fitting.tst
  * Manual/flatteningStrat.tst
  * Manual/gauss_col.tst
- * Manual/goodBasis.tst
+ * ~~Manual/goodBasis.tst~~ (???)
  * Manual/groebner.tst
  * Manual/groebner_and_std.tst
  * Manual/intersectZ.tst
  * Manual/leftInverse.tst
  * Manual/matrixT1.tst
  * Manual/minAssZ.tst
- * Manual/normalToricRingFromBinomials.tst
- * Manual/par2varRing.tst
+ * ~~Manual/par2varRing.tst~~ (O. + Martin)
  * Manual/primdecZ.tst
  * Manual/radicalZ.tst
  * Manual/realzero.tst
@@ -36,7 +34,7 @@
  * Manual/semiCMcod2.tst
  * Manual/stdhilb.tst
  * Manual/syz_BR_PLURAL_BR.tst
- * Manual/testNCfac.tst - wrong result (?) of ncfactor.lib::facFirstWeyl
+ * Manual/facFirstWeyl.tst, Manual/testNCfac.tst - wrong result (missing an item?) at ncfactor.lib::facFirstWeyl
  * Manual/versal.tst
  * Old/agnes.tst
  * Old/algnorm.tst
@@ -48,9 +46,13 @@
  * Old/regul.tst
  * Old/res.tst
  * Old/res2.tst
- * Old/sre.tst (Hannes, https://github.com/Singular/Sources/issues/73)
+ * ~~Old/sre.tst~~ ??? (Hannes, https://github.com/Singular/Sources/issues/73)
  * Old/std_test.tst
  * Old/weight2.tst
+
+## Legacy Singular fails (on 64 bit vs 32 bit?): 
+
+ * Manual/normalToricRingFromBinomials.tst
 
 ## Technical/software errors: Segment faults 
 
