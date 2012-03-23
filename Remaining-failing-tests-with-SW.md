@@ -18,13 +18,12 @@
  * Manual/flatteningStrat.tst
  * Manual/gauss_col.tst
  * ~~Manual/goodBasis.tst~~ (???)
- * Manual/groebner.tst
  * Manual/groebner_and_std.tst
  * Manual/intersectZ.tst
  * Manual/leftInverse.tst
  * Manual/matrixT1.tst
  * Manual/minAssZ.tst
- * ~~Manual/par2varRing.tst~~ (O. + Martin)
+ * ~~Manual/par2varRing.tst &=> Manual/groebner.tst~~ (poly Minpoly = minpoly; + map, Martin, O.)
  * Manual/primdecZ.tst
  * Manual/radicalZ.tst
  * Manual/realzero.tst
