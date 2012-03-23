@@ -60,12 +60,11 @@
  * Manual/findifs_example.tst
  * Manual/fouriersystem.tst
  * Manual/frwalk.tst
- * Manual/intersectionDiv.tst
+ * ~~Manual/intersectionDiv.tst~~ (alg.ext, O)
  * Manual/mp_res_mat.tst
  * Manual/qepcad.tst
  * Manual/qepcadsystem.tst
- * Manual/size.tst
- * Manual/texring.tst
+ * ~~Manual/size.tst, Manual/texring.tst~~ (ederc)
 
 ## Interpreter errors or not (re-)implemented features:
 
@@ -77,14 +76,11 @@
  * Manual/paraPlaneCurve.tst
 
 ### `? // ** no square matrix` before `? leaving linalg.lib::inverse`
- * Manual/Gauss-Manin_connection_1.tst,Manual/endvfilt.tst, Manual/monodromy.tst,Manual/spectrum.tst, Manual/sppairs.tst,Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst
+ * ~~Manual/Gauss-Manin_connection_1.tst, Manual/endvfilt.tst, Manual/monodromy.tst, Manual/spectrum.tst,  Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst~~ (disabled have_eigenval, Martin)
 
 ### `? ring with polynomial data must be the base ring or compatible`
 
- * Manual/assPrimes.tst
- * Manual/jungfib.tst
- * Manual/jungnormal.tst
- * Manual/jungresolve.tst
+ * ~~Manual/assPrimes.tst, Manual/jungfib.tst, Manual/jungnormal.tst, Manual/jungresolve.tst~~ (tensor product of rings, Matrin & O.)
  * Manual/primeClosure.tst
 
 ### ? `poly` = `ideal` is not supported
@@ -121,9 +117,7 @@
 
 #### Exit Status = 36352: 
 
- * Manual/Gauss-Manin_connection.tst
- * Manual/bernstein.tst
- * Manual/monodromyB.tst
+ * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
  * Manual/realrad.tst
  * Old/longalg.tst
  * Old/zahlen0.tst
