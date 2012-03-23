@@ -17,13 +17,11 @@
  * Manual/fitting.tst
  * Manual/flatteningStrat.tst
  * Manual/gauss_col.tst
- * ~~Manual/goodBasis.tst~~ (???)
  * Manual/groebner_and_std.tst
  * Manual/intersectZ.tst
  * Manual/leftInverse.tst
  * Manual/matrixT1.tst
  * Manual/minAssZ.tst
- * ~~Manual/par2varRing.tst &=> Manual/groebner.tst~~ (poly Minpoly = minpoly; + map, Martin, O.)
  * Manual/primdecZ.tst
  * Manual/radicalZ.tst
  * Manual/realzero.tst
@@ -45,11 +43,12 @@
  * Old/regul.tst
  * Old/res.tst
  * Old/res2.tst
- * ~~Old/sre.tst~~ ??? (Hannes, https://github.com/Singular/Sources/issues/73)
  * Old/std_test.tst
  * Old/weight2.tst
-
  * Manual/primeClosure.tst
+ * ~~Old/sre.tst~~ ??? (Hannes, https://github.com/Singular/Sources/issues/73)
+ * ~~Manual/goodBasis.tst~~ (???)
+ * ~~Manual/par2varRing.tst &=> Manual/groebner.tst~~ (poly Minpoly = minpoly; + map, Martin, O.)
 
 ## Legacy Singular fails (on 64 bit vs 32 bit?): 
 
@@ -70,15 +69,31 @@
 
 ## Strange errors:
 
- * ~~Manual/elimRing.tst~~ (?)
  * Manual/sysNewton.tst: S(2)+sigma(1)*S(1) -->>> S(2)+sigma(1)*S(1)+0*sigma(2)??
-
+ * ~~Manual/elimRing.tst~~ (?)
 
 ## Interpreter errors or not (re-)implemented features:
 
 ### ? `poly` = `ideal` is not supported
 
  * Manual/cgsdr.tst
+
+### Non-zero exit status (Too long or recursion or memory corruption?)
+
+#### Exit Status = 35584: 
+
+ * Manual/cantreetoMaple.tst
+ * Manual/buildtreetoMaple.tst
+ * Manual/cgsdrold.tst
+ * Manual/grobcovold.tst
+
+#### Exit Status = 36352: 
+
+ * Old/longalg.tst
+ * Old/zahlen0.tst
+ * Manual/paraPlaneCurve.tst
+ * Manual/realrad.tst
+ * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
 
 ### ? no conversion from bigint to this field
 
@@ -107,22 +122,3 @@
 
 ### ? `f` is undefined in kill
  * ~~Manual/molien.tst,Manual/primary_charp.tst,Manual/primary_charp_random.tst,Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.)
-
-### Non-zero exit status (Too long or recursion or memory corruption?)
-
-#### Exit Status = 35584: 
-
- * Manual/cantreetoMaple.tst
- * Manual/buildtreetoMaple.tst
- * Manual/cgsdrold.tst
- * Manual/grobcovold.tst
-
-#### Exit Status = 36352: 
-
- * Old/longalg.tst
- * Old/zahlen0.tst
- * Manual/paraPlaneCurve.tst
- * Manual/realrad.tst
- * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
-
-
