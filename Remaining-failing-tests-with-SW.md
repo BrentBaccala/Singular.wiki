@@ -1,7 +1,8 @@
-# Remaining failing tests with SW (as per recent TC / **64bit** (!) testing)
+# Remaining failing tests with SW
 
 **Note:** please check with the latest TC build whether a test has been already fixed and report the assigment resp. the fix. status here.
 
+**Note:**  the following is as per recent TC / **64bit** testing!
 
 ## Wrong mathematics (??!)
 
