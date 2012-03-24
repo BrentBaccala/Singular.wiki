@@ -67,6 +67,13 @@
  * ~~Manual/intersectionDiv.tst~~ (alg.ext, O)
  * ~~Manual/size.tst, Manual/texring.tst~~ (ederc)
 
+### Segment faults with Exit Status: 35584
+
+ * Manual/cantreetoMaple.tst
+ * Manual/buildtreetoMaple.tst
+ * Manual/cgsdrold.tst
+ * Manual/grobcovold.tst
+
 ## Strange errors:
 
  * Manual/sysNewton.tst: S(2)+sigma(1)*S(1) -->>> S(2)+sigma(1)*S(1)+0*sigma(2)??
@@ -78,21 +85,12 @@
 
  * Manual/cgsdr.tst
 
-### Non-zero exit status (Too long or recursion or memory corruption?)
+### Alarm: Too long or recursion or memory corruption, Exit Status: 36352)
 
-#### Exit Status = 35584: 
-
- * Manual/cantreetoMaple.tst
- * Manual/buildtreetoMaple.tst
- * Manual/cgsdrold.tst
- * Manual/grobcovold.tst
-
-#### Exit Status = 36352: 
-
- * Old/longalg.tst
- * Old/zahlen0.tst
  * Manual/paraPlaneCurve.tst
  * Manual/realrad.tst
+ * Old/longalg.tst
+ * Old/zahlen0.tst
  * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
 
 ### ? no conversion from bigint to this field
