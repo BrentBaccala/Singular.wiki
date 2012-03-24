@@ -83,7 +83,18 @@
 
 ### ? `poly` = `ideal` is not supported
 
- * Manual/cgsdr.tst
+ * Manual/cgsdr.tst:
+```
+    ? `poly` = `ideal` is not supported
+    ? expected `poly` = `poly`
+    ? expected `poly` = `matrix`
+    ? leaving grobcov.lib::RrepNN
+    skipping text from `;` error at token `)`
+    ? leaving grobcov.lib::splitR
+    ? leaving grobcov.lib::DiscussSPolys
+    ? leaving grobcov.lib::reccgsdr
+    ? leaving grobcov.lib::cgsdr
+```
 
 ### Alarm: Too long or recursion or memory corruption, Exit Status: 36352)
 
