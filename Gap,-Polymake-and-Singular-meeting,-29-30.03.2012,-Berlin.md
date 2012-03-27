@@ -24,7 +24,7 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 * Singular <-> Polymake interface via polymake callable library and libsingular
 * [in Singular](https://github.com/Singular/Sources): classes cones, fans and polytopes as shared library provided by gfanlib (see gfanlib.so)
 * [in Singular](https://github.com/Singular/Sources): classes divisors, pdivisors as standard library using newstruct (see divisor.lib)
-* [in Polymake](https://github.com/lkastner/polymake_algebra)
+* [in Polymake](https://github.com/lkastner/polymake_algebra): Ideals introduced as objects, desired properties.
 
 ### goals of the meeting
 
