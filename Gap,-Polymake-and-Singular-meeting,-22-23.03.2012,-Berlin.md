@@ -42,4 +42,4 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 * [Singular meeting](http://www.mathematik.uni-kl.de/~boehm/)
 * [documentation on cones, fans and polytopes in Singular](http://www.singular.uni-kl.de/Manual/latest/sing_70.htm#SEC110)
 * [documentation on using polymake functions in Singular](...)
-* [[Ilten, Kastner] Calculating Generators of Multigraded Algebras] (...)
+* [[Ilten, Kastner] Calculating Generators of Multigraded Algebras](http://arxiv.org/abs/1203.5382)
