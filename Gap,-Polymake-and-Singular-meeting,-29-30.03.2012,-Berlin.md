@@ -1,4 +1,4 @@
-# Gap, Polymake and Singular meeting, 22-23.03.2012, Berlin (under construction)
+# Gap, Polymake and Singular meeting, 29-30.03.2012, Berlin (under construction)
 
 Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 
