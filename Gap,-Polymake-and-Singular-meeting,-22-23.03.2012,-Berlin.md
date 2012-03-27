@@ -24,7 +24,7 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 * Singular <-> Polymake interface via polymake callable library and libsingular
 * [in Singular](https://github.com/Singular/Sources): classes cones, fans and polytopes as shared library provided by gfanlib (see gfanlib.so)
 * [in Singular](https://github.com/Singular/Sources): classes divisors, pdivisors as standard library using newstruct (see divisor.lib)
-
+* [in Polymake](https://github.com/lkastner/polymake_algebra)
 
 ### goals of the meeting
 
@@ -32,6 +32,7 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 * make polymake graphs available for Singular (for Hasse diagrams of the face poset of a cone/fan/polytope)
 * documentation on shared libraries in Singular
 * implement algorithm 2.1 of [Ilten, Kastner]
+* take a Polymake matrix and create the Singular ring with the monomial ordering associated to this matrix.
 
 ## References
 
