@@ -13,6 +13,7 @@ Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 * Benjamin Lorenz (Goethe Universität Frankfurt)
 * Hans Schönemann (Technische Universität Kaiserslautern)
 * Yue Ren (Technische Universität Kaiserslautern)
+* Anna-Lena Winz (Freie Universität Berlin)
 
 ## Development
 
