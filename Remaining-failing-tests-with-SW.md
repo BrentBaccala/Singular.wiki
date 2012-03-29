@@ -9,6 +9,18 @@
 **Note:** it seems that most of the problems are due to no normalization, mostly in case of a transcendental 
  field extension
 
+ * Old/algnorm.tst (solving this will probably have a lot of impact on most others, anyone?)
+ * Old/agnes.tst
+ * Old/err5.tst
+ * Old/h4.tst
+ * Old/moralex.tst
+ * Old/mre.tst
+ * Old/palg.tst
+ * Old/regul.tst
+ * Old/res.tst
+ * Old/res2.tst
+ * Old/std_test.tst
+ * Old/weight2.tst
  * Manual/AGcode_Omega.tst
  * Manual/CurveRes.tst
  * Manual/Deformations.tst
@@ -38,18 +50,6 @@
  * Manual/syz_BR_PLURAL_BR.tst
  * Manual/facFirstWeyl.tst, Manual/testNCfac.tst - wrong result (missing an item?) at ncfactor.lib::facFirstWeyl
  * Manual/versal.tst
- * Old/agnes.tst
- * Old/algnorm.tst
- * Old/err5.tst
- * Old/h4.tst
- * Old/moralex.tst
- * Old/mre.tst
- * Old/palg.tst
- * Old/regul.tst
- * Old/res.tst
- * Old/res2.tst
- * Old/std_test.tst
- * Old/weight2.tst
  * Manual/primeClosure.tst
  * ~~Old/sre.tst~~ ??? (Hannes, https://github.com/Singular/Sources/issues/73)
  * ~~Manual/goodBasis.tst~~ (???)
