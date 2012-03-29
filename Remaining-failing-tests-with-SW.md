@@ -6,6 +6,9 @@
 
 ## Wrong mathematics (??!)
 
+**Note:** it seems that most of the problems are due to no normalization, mostly in case of a transcendental 
+ field extension
+
  * Manual/AGcode_Omega.tst
  * Manual/CurveRes.tst
  * Manual/Deformations.tst
