@@ -120,7 +120,7 @@
 
 ### ? wrong type declaration. type 'help poly;'
 
- * ~~Manual/hilbertSeries.tst,Manual/normalI.tst,Manual/multiDegResolution.tst~~ (denominator/numerator, O.)
+ * ~~Manual/hilbertSeries.tst,Manual/normalI.tst,Manual/multiDegResolution.tst~~ (denominator/numerator, O. + Martin)
 
 ### ? cannot open `template.lib`
 
