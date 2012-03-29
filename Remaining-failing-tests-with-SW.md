@@ -9,25 +9,21 @@
 **Note:** it seems that most of the problems are due to no normalization, mostly in case of a transcendental 
  field extension
 
- * Old/algnorm.tst (solving this will probably have a lot of impact on most others, anyone?)
+ * Old/algnorm.tst (normalization!: solving this will probably have a lot of impact on most others, anyone?)
  * Old/agnes.tst
  * Old/err5.tst
  * Old/h4.tst
  * Old/moralex.tst
  * Old/mre.tst
- * Old/palg.tst
+ * Old/palg.tst (normalization!)
  * Old/regul.tst
- * Old/res.tst
+ * Old/res.tst, Old/weight2.tst, Manual/Groebner_basis_conversion.tst (different prot-output of std/res/...)
  * Old/res2.tst
  * Old/std_test.tst
- * Old/weight2.tst
  * Manual/AGcode_Omega.tst
  * Manual/CurveRes.tst
- * Manual/Deformations.tst
- * Manual/Groebner_basis_conversion.tst
- * Manual/Qso3Casimir.tst
+ * Manual/Deformations.tst, Manual/Qso3Casimir.tst, Manual/annfsParamBM.tst (-normalization!)
  * Manual/T_1.tst
- * Manual/annfsParamBM.tst
  * Manual/cgs.tst
  * Manual/deform.tst
  * Manual/divideUnits.tst
@@ -51,9 +47,16 @@
  * Manual/facFirstWeyl.tst, Manual/testNCfac.tst - wrong result (missing an item?) at ncfactor.lib::facFirstWeyl
  * Manual/versal.tst
  * Manual/primeClosure.tst
+
+ * Manual/findifs_example.tst
+ * Manual/grobcovold.tst (-normalization! + timing)
+ * Manual/buildtreetoMaple.tst, Manual/cgsdrold.tst, Manual/qepcad.tst, Manual/qepcadsystem.tst (-normalization!)
+ * Manual/fouriersystem.tst (-normalization!?)
+
  * ~~Old/sre.tst~~ ??? (Hannes, https://github.com/Singular/Sources/issues/73)
  * ~~Manual/goodBasis.tst~~ (???)
  * ~~Manual/par2varRing.tst &=> Manual/groebner.tst~~ (poly Minpoly = minpoly; + map, Martin, O.)
+ * ~~Manual/cantreetoMaple.tst, Manual/ParToVar.tst~~ (Martin + O.)
 
 ## Legacy Singular fails (on 64 bit vs 32 bit?): 
 
@@ -61,23 +64,12 @@
 
 ## Technical/software errors: Segment faults 
 
- * Manual/ParToVar.tst
- * Manual/closureFrac.tst
- * Manual/findifs_example.tst
- * Manual/fouriersystem.tst
- * Manual/frwalk.tst
  * Manual/mp_res_mat.tst
- * Manual/qepcadsystem.tst, Manual/qepcad.tst
+ * Manual/frwalk.tst
+ * Manual/closureFrac.tst
  * ~~Manual/Resolution_of_singularities.tst~~ (n_Int / ext. fields, O.)
  * ~~Manual/intersectionDiv.tst~~ (alg.ext, O)
  * ~~Manual/size.tst, Manual/texring.tst~~ (ederc)
-
-### Segment faults with Exit Status: 35584
-
- * Manual/cantreetoMaple.tst
- * Manual/buildtreetoMaple.tst
- * Manual/cgsdrold.tst
- * Manual/grobcovold.tst
 
 ## Strange errors:
 
@@ -101,7 +93,7 @@
     ? leaving grobcov.lib::cgsdr
 ```
 
-### Alarm: Too long or recursion or memory corruption, Exit Status: 36352)
+### Alarm: Too long or recursion or memory corruption (Exit Status: 36352)
 
  * Manual/paraPlaneCurve.tst
  * Manual/realrad.tst
