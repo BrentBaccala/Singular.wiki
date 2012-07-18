@@ -1,6 +1,6 @@
-* development done on personal forks
-* a few people with push access, who handle pull requests
-* main repository hosts only _official_ master and spielwiese branches
+* development done on personal (github) forks of the Sources repository
+* the main Sources repository hosts only _official_ master and spielwiese branches
+* there are a few people with push access to the Sources repository, who handle pull requests to master and spielwiese (Hans, Cristian, Oleksandr)
 * special repository for CI with TeamCity [(internal)](http://snork.mathematik.uni-kl.de:31111/): [Singular/spielwiese-ci](https://github.com/Singular/spielwiese-ci), see Oleksandr's [talk](http://www.mathematik.uni-kl.de/~motsak/talks/Software_development_CAS_Singular.pdf). The git commands for TC testing may look as follows: 
   * git remote add TC git@github.com:Singular/spielwiese-ci.git # initial setup
   * git push TC +HEAD:remote-run/your_TC_user_name/feature_name # testing with TC after a local commit  
