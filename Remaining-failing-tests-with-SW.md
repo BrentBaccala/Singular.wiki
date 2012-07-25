@@ -76,22 +76,9 @@
  * Manual/sysNewton.tst: S(2)+sigma(1)*S(1) -->>> S(2)+sigma(1)*S(1)+0*sigma(2)??
  * ~~Manual/elimRing.tst~~ (?)
 
-## Interpreter errors or not (re-)implemented features:
+## Interpreter errors or not (re-)implemented features: sqrfree syntax change
 
-### ? `poly` = `ideal` is not supported
-
- * Manual/cgsdr.tst:
-```
-    ? `poly` = `ideal` is not supported
-    ? expected `poly` = `poly`
-    ? expected `poly` = `matrix`
-    ? leaving grobcov.lib::RrepNN
-    skipping text from `;` error at token `)`
-    ? leaving grobcov.lib::splitR
-    ? leaving grobcov.lib::DiscussSPolys
-    ? leaving grobcov.lib::reccgsdr
-    ? leaving grobcov.lib::cgsdr
-```
+ * ~~Manual/cgsdr.tst:~~ (O.) *NOTE: WHY was it fixed in MASTER but not here!??*
 
 ### Alarm: Too long or recursion or memory corruption (Exit Status: 36352)
 
