@@ -66,7 +66,7 @@
 
  * Manual/mp_res_mat.tst
  * Manual/frwalk.tst
- * Manual/closureFrac.tst
+ * ~~Manual/closureFrac.tst~~ (O.)
  * ~~Manual/Resolution_of_singularities.tst~~ (n_Int / ext. fields, O.)
  * ~~Manual/intersectionDiv.tst~~ (alg.ext, O)
  * ~~Manual/size.tst, Manual/texring.tst~~ (ederc)
