@@ -11,21 +11,15 @@
 
  * Old/algnorm.tst (normalization!: solving this will probably have a lot of impact on most others, anyone?)
  * Old/agnes.tst
- * Old/err5.tst
  * Old/h4.tst
- * Old/moralex.tst
- * Old/mre.tst
  * Old/palg.tst (normalization!)
- * Old/regul.tst
  * Old/res.tst, Old/weight2.tst, Manual/Groebner_basis_conversion.tst (different prot-output of std/res/...)
  * Old/res2.tst
  * Old/std_test.tst
  * Manual/AGcode_Omega.tst
  * Manual/CurveRes.tst
- * Manual/Deformations.tst, Manual/Qso3Casimir.tst, Manual/annfsParamBM.tst (-normalization!)
- * Manual/T_1.tst
+ * Manual/Qso3Casimir.tst, Manual/annfsParamBM.tst (-normalization!)
  * Manual/cgs.tst
- * Manual/deform.tst
  * Manual/divideUnits.tst
  * Manual/fitting.tst
  * Manual/flatteningStrat.tst
@@ -33,7 +27,6 @@
  * Manual/groebner_and_std.tst
  * Manual/intersectZ.tst
  * Manual/leftInverse.tst
- * Manual/matrixT1.tst
  * Manual/minAssZ.tst
  * Manual/primdecZ.tst
  * Manual/radicalZ.tst
@@ -41,17 +34,17 @@
  * Manual/reduce_BR_PLURAL_BR.tst
  * Manual/rightInverse.tst
  * Manual/scheme.tst
- * Manual/semiCMcod2.tst
  * Manual/stdhilb.tst
  * Manual/syz_BR_PLURAL_BR.tst
  * Manual/facFirstWeyl.tst, Manual/testNCfac.tst - wrong result (missing an item?) at ncfactor.lib::facFirstWeyl
- * Manual/versal.tst
  * Manual/primeClosure.tst
 
  * Manual/findifs_example.tst
  * Manual/grobcovold.tst (-normalization! + timing)
  * Manual/buildtreetoMaple.tst, Manual/cgsdrold.tst, Manual/qepcad.tst, Manual/qepcadsystem.tst (-normalization!)
  * Manual/fouriersystem.tst (-normalization!?)
+
+ * ~~Manual/Deformations.tst, Manual/T_1.tst, Manual/deform.tst, Manual/matrixT1.tst, Manual/semiCMcod2.tst, Manual/versal.tst, Manual/primary_charp.tst, Manual/primary_charp_random.tst, Old/err5.tst, Old/moralex.tst, Old/mre.tst, Old/regul.tst~~ ??? (O.)
 
  * ~~Old/sre.tst~~ ??? (Hannes, https://github.com/Singular/Sources/issues/73)
  * ~~Manual/goodBasis.tst~~ (???)
@@ -114,4 +107,4 @@
  * ~~Manual/mdouble.tst,Manual/msum.tst,Manual/mtriple.tst~~ (need template.lib, O.)
 
 ### ? `f` is undefined in kill
- * ~~Manual/molien.tst,Manual/primary_charp.tst,Manual/primary_charp_random.tst,Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.)
+ * ~~Manual/molien.tst, Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.) ???
