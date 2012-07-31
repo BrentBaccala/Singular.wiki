@@ -11,6 +11,9 @@ Topics (parallelization):
 * new developments in Singular and GAP
 * Memory management
 * Signal handling
+* Thread safety for data structures and algorithms
+* Introduce TLS and move global variables into TLS (or eliminate them) 
+* Atomic operations
 * ...
 
 People (parallelization):
@@ -20,6 +23,7 @@ People (parallelization):
 * Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 * Hans Schönemann <hannes@mathematik.uni-kl.de>
 * Andreas Steenpaß <steenpass@mathematik.uni-kl.de>
+* Oleksandr Motsak <motsak@mathematik.uni-kl.de>
 
 #libsing (based on spielwiese):
 
@@ -37,6 +41,8 @@ People (libsing):
 * Oleksandr Motsak <motsak@mathematik.uni-kl.de>
 * Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 * Hans Schönemann <hannes@mathematik.uni-kl.de>
+
+Note that libsing mercurial repository was private and one needed to ask Max for any access.
 
 #lmonade:
 
