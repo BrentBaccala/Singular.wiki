@@ -48,6 +48,7 @@ Topics (lmonade):
 * Sebastian's GAP -> polymake interface
 * Benjamin's polymake -> Singular interface (stable?)
 * the newest version of Singular 3-1-5, Polymake 2.12, and GAP 4.5.5.
+* a virtual machine for Windows
 * **produce convincing showcases simultaneously using several systems in lmonade.**
 
 People (lmonade):
