@@ -23,7 +23,7 @@ People (parallelization):
 * Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 * Hans Schönemann <hannes@mathematik.uni-kl.de>
 * Andreas Steenpaß <steenpass@mathematik.uni-kl.de>
-* Oleksandr Motsak <motsak@mathematik.uni-kl.de>
+* Oleksandr Motsak <http://goo.gl/mcpzY>
 
 #libsing (based on spielwiese):
 
@@ -38,7 +38,7 @@ People (libsing):
 * Mohamed Barakat <barakat@mathematik.uni-kl.de>
 * Max Horn <mhorn@tu-bs.de>
 * Frank Lübeck <frank.luebeck@math.rwth-aachen.de>
-* Oleksandr Motsak <motsak@mathematik.uni-kl.de>
+* Oleksandr Motsak <http://goo.gl/mcpzY>
 * Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 * Hans Schönemann <hannes@mathematik.uni-kl.de>
 
