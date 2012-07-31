@@ -7,12 +7,13 @@ This meeting is a continuation of an ongoing effort to coordinate the rapid deve
 
 Coordinate the parallelization of GAP (http://www-circa.mcs.st-andrews.ac.uk/hpcgap.php) and Singular.
 
-Topics:
+Topics (parallelization):
 * new developments in Singular and GAP
 * Memory management
 * Signal handling
 * ...
 
+People (parallelization):
 * Reimer Behrends <rb@cs.st-andrews.ac.uk>
 * Christian Eder <ederc@mathematik.uni-kl.de>
 * Steve Linton <sal@cs.st-andrews.ac.uk>
@@ -24,11 +25,12 @@ Topics:
 
 Continue the development of the GAP-package libsing which links Singular as a library into GAP and rebase it on Singular-spielwiese.
 
-Topics:
+Topics (libsing):
 * wrap Singular's data structures available in GAP
 * automatic population of tables
 * ...
 
+People (libsing):
 * Mohamed Barakat <barakat@mathematik.uni-kl.de>
 * Max Horn <mhorn@tu-bs.de>
 * Frank Lübeck <frank.luebeck@math.rwth-aachen.de>
@@ -40,7 +42,7 @@ Topics:
 
 lmonade (http://www.lmona.de/) is a common distribution including Singular, Polymake, and GAP; the computer algebra systems involved in the DFG Special Priority Program 1489.
 
-Topics:
+Topics (lmonade):
 * include the GAP-package libsing
 * Yue's Singular -> polymake interface
 * Sebastian's GAP -> polymake interface
@@ -48,6 +50,7 @@ Topics:
 * the newest version of Singular 3-1-5, Polymake 2.12, and GAP 4.5.5.
 * produce convincing showcases simultaneously using several systems in lmonade.
 
+People (lmonade):
 * Volker Braun <vbraun.name@gmail.com>
 * Burcin Erocal <burcin@erocal.org>
 * Sebastian Gutsche <sebastian.gutsche@rwth-aachen.de>
