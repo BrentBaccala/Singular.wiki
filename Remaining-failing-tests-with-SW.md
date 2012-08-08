@@ -46,6 +46,9 @@
 
  * Manual/CurveRes.tst: missing leading term: "x(1)*x(2)"!? (not a normalization issue??!)
 
+ * *NEW BROKEN TESTS*: `Manual/imageLattice.tst, Manual/int_operations.tst, Manual/integralSection.tst
+Manual/preimageLattice.tst` due to Hans's commit 6993c8371c2a089de1e05f7e0a7e9ab0f8c76145: "fix: mod -> %, removed INTMOD_CMD (from master)" 
+
 
  * ~~Manual/Deformations.tst, Manual/T_1.tst, Manual/deform.tst, Manual/matrixT1.tst, Manual/semiCMcod2.tst, Manual/versal.tst, Manual/primary_charp.tst, Manual/primary_charp_random.tst, Old/err5.tst, Old/moralex.tst, Old/mre.tst, Old/regul.tst~~ ??? (O.)
 
