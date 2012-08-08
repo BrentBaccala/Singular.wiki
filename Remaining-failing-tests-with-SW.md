@@ -6,8 +6,6 @@
 
 ## Wrong mathematics (??!)
 
-
-
 **Note:** it seems that most of the problems are due to no normalization, mostly in case of a transcendental 
  field extension
 
@@ -113,3 +111,72 @@
 
 ### ? `f` is undefined in kill
  * ~~Manual/molien.tst, Manual/reynolds_molien.tst, Manual/secondary_charp.tst~~ (the map `f` was killed while setting `minpoly`, O.) ???
+
+
+## The rest of existing tests:
+
+*Note*: some of these tests are due to `minpoly`-related chage (missing objects after setting minpoly, e.g. `BuchDL/Ex_L6.tst`)
+
+### *Buch.lst*
+ * Buch/Example_1_9_31.tst (normalization over K(Q)?)
+ * Buch/Example_3_2_3.tst, Buch/Example_7_3_14.tst (missing terms in the output!?)
+ * Buch/Example_7_2_6.tst, Buch/Example_7_3_12.tst (different results...?)
+ * Buch/Proc_4_6.tst (cleardenom-issue!)
+
+### *BuchDL.lst*
+ * BuchDL/Ex_L6.tst (minpoly=...;!) *easy to approach*
+ * BuchDL/Sol_Exe_1.tst	(normalization/content/cleardenom?)	
+ * BuchDL/Ex_App.tst, BuchDL/Ex_L9.tst, BuchDL/Sol_Exe_5.tst (too slow)
+
+### *Plural.lst*
+ * Plural/Syz-qso3-q3.tst, Plural/doc-syz.tst (too slow)	
+ * Plural/dmod_lib.tst (different sorting of output elements)
+ * Plural/doc-std.tst (normalization/content/cleardenom?)	
+
+### *Short.lst*
+ * Short/Zdim_s.tst	
+ * Short/allres_s.tst	
+ * Short/brnoeth_s.tst	
+ * Short/bug_10.tst	
+ * Short/bug_15.tst	
+ * Short/bug_17.tst	
+ * Short/bug_31.tst	
+ * Short/bug_42.tst	
+ * Short/bug_46.tst	
+ * Short/bug_50.tst	
+ * Short/bug_51.tst	
+ * Short/bug_c_dp.tst	
+ * Short/bug_chinrem_mat.tst	
+ * Short/bug_sres.tst	
+ * Short/bug_tr224.tst	
+ * Short/bug_tr300.tst	
+ * Short/bug_tr357.tst	
+ * Short/cyc5_lp.tst	
+ * Short/decodegb.tst	
+ * Short/equising_s.tst	
+ * Short/finvar_s.tst	
+ * Short/finvarlb.tst	
+ * Short/gcd0_s.tst	
+ * Short/gcdp_s.tst	
+ * Short/hilb_weights.tst	
+ * Short/homolog_s.tst	
+ * Short/imap.tst	
+ * Short/modstd.tst	
+ * Short/ncfactor_example_all_procedures_s.tst	
+ * Short/ncfactor_inhomog_s.tst	
+ * Short/normal.tst	
+ * Short/polylib_s.tst	
+ * Short/primdec_s.tst	
+ * Short/primitiv_s.tst	
+ * Short/qhw_s.tst	
+ * Short/rInit.tst	
+ * Short/rcyclic_17_32003_lp.tst	
+ * Short/res_s.tst	
+ * Short/resultantp_s.tst	
+ * Short/ringlist-z.tst	
+ * Short/ringmaps.tst	
+ * Short/ringmod2m.tst	
+ * Short/ringz.tst	
+ * Short/solve_s.tst	
+ * Short/std_s.tst	
+ * Short/test_c_dp.tst
