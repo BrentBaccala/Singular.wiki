@@ -137,6 +137,8 @@ Manual/preimageLattice.tst~~ were broken by 6993c8371c2a089de1e05f7e0a7e9ab0f8c7
  * Plural/doc-std.tst (normalization/content/cleardenom?)	
 
 ### *Short.lst*
+ * Short/finvar_s.tst : easy printing error, e.g. 1*x or -1*x instead of x or -x...
+
  * Short/Zdim_s.tst	
  * Short/allres_s.tst	
  * Short/brnoeth_s.tst	
@@ -157,7 +159,6 @@ Manual/preimageLattice.tst~~ were broken by 6993c8371c2a089de1e05f7e0a7e9ab0f8c7
  * Short/cyc5_lp.tst	
  * Short/decodegb.tst	
  * Short/equising_s.tst	
- * Short/finvar_s.tst	
  * Short/finvarlb.tst	
  * Short/gcd0_s.tst	
  * Short/gcdp_s.tst	
