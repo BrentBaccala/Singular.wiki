@@ -124,11 +124,11 @@ Manual/preimageLattice.tst~~ were broken by 6993c8371c2a089de1e05f7e0a7e9ab0f8c7
  * Buch/Example_1_9_31.tst (normalization over K(Q)?)
  * Buch/Example_3_2_3.tst, Buch/Example_7_3_14.tst (missing terms in the output!?)
  * Buch/Example_7_2_6.tst, Buch/Example_7_3_12.tst (different results...?)
- * Buch/Proc_4_6.tst -- an issue in cleardenom over trans. field ext. Q(x) + wrong monomial output: "-1/5*g2"! Short test is as follows:
+ * Buch/Proc_4_6.tst -- an issue in cleardenom over trans. field ext. Q(x)! Short test is as follows:
 ```
 ring s=(0,x),(e,g),lp; // ring over a trans. field ext. of Q: Q(x)!
-poly p = 5*e-g2; simplify(p,1); 
-p; // e-1/5*g2 // NOTE: wrong monomial output: "-1/5*g2"!
+poly p = 5*e-g2; simplify(p,1); p = _;
+p; // e-1/5*g2
 cleardenom(p);// WRONG result: e-1/5*g2, CORRECT: 5*e-g2!
 ```
 
