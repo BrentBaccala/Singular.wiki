@@ -146,9 +146,20 @@ cleardenom(p);// WRONG result: e-1/5*g2, CORRECT: 5*e-g2!
  * Short/finvar_s.tst : easy printing error, e.g. 1*x or -1*x instead of x or -x...
 
  * Short/Zdim_s.tst : Segment fault (dim or std over arith. rings )
- * Short/allres_s.tst	
- * Short/brnoeth_s.tst	
- * Short/bug_10.tst	
+ * Short/allres_s.tst, Short/brnoeth_s.tst (too long)
+ * ~~Short/bug_10.tst~~ (O.) alg. ext of Q with non-irreducible minpoly, simple test is as follows:
+```
+ring S=(0,m),x,dp;minpoly=m7-1;S; // alg. ext. of Q with 'm' s.th. m7-1 == 0
+1/(m-1); // MUST produce 'zero divisor found - your minpoly is not irreducible'!
+```
+this is another Frank's bug, which is due to his assumption that minpoly is irreducible: 
+see 'libpolys/polys/ext_fields/algext.cc' 
+```
+/* the gcd must be 1 since naMinpoly is irreducible and a != NULL: */
+assume(naIsOne((number)theGcd, cf));
+```
+which is wrong here... 
+
  * Short/bug_15.tst	
  * Short/bug_17.tst	
  * Short/bug_31.tst	
