@@ -145,7 +145,7 @@ cleardenom(p);// WRONG result: e-1/5*g2, CORRECT: 5*e-g2!
 ### *Short.lst*
  * Short/finvar_s.tst : easy printing error, e.g. 1*x or -1*x instead of x or -x...
 
- * Short/Zdim_s.tst	
+ * Short/Zdim_s.tst : Segment fault (dim or std over arith. rings )
  * Short/allres_s.tst	
  * Short/brnoeth_s.tst	
  * Short/bug_10.tst	
