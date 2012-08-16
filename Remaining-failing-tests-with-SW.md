@@ -83,7 +83,33 @@ Manual/preimageLattice.tst~~ were broken by 6993c8371c2a089de1e05f7e0a7e9ab0f8c7
 
  * Manual/paraPlaneCurve.tst
  * Manual/realrad.tst
- * Old/longalg.tst
+ * Old/longalg.tst -- stuck in `std` in the following:
+```
+ring s2=(0,a),(x,y,z,w),dp; minpoly=8a4+1;
+> s2;
+//   characteristic : 0
+//   1 parameter    : a 
+//   minpoly        : (8a4+1)
+//   number of vars : 4
+//        block   1 : ordering dp
+//                  : names    x y z w
+//        block   2 : ordering C
+> ideal j0=(a2-1)*x2-z10-z20,(a+1)*xy3-z10-z30,y6-(a+1)*xy3w40;
+> option(prot);
+> ideal j = std(j0); // HERE: too long (even after all the protocol output, which was correct)!
+[65535:2]20(2)s30s40s41s42s44s51(3)52-82-s(2)s84(4)85-s92--95-125-s126135-
+product criterion:9 chain criterion:13
+> j;
+j[1]=72*x2y6+(144a3-144a+81)*x6+(216a-216)*x3y3+(-144a2+288a-144)*x4+(-128a3+128a2-128a+128)*xy3+(-256a3+256a2-256a+112)*x2
+j[2]=9*x2z10+(-16a2-16)*z10+(8a3+8a2+8a+8)*xy3-9*x2
+j[3]=16*y3z10+(16a-16)*xz10+(-8a-8)*xy6+(-16a3+16a2+7a-7)*x5+(-24a2+24)*x2y3
+j[4]=72*xy12+(144a3-144a+81)*x5y6+(216a-216)*x2y9+(-144a2+288a-144)*x3y6+(-128a3+128a2-128a+128)*y9+(-256a3+256a2-256a+112)*xy6
+j[5]=z20+z10+(-a2+1)*x2
+j[6]=9*xy3w40+(8a3-8a2+8a-8)*y6
+j[7]=729*x6w40+(-3456a3-3456a2-1512a-1512)*x3y3w40+(-1296a2-1296)*x4w40+(2944a3+2944a2+640a+640)*xy3w40+(2304a2+1008)*x2w40+(1472a3+1472a2+320a+320)*xy9
+j[8]=16*y9w40+(-16a+16)*xy6w40+8*y15+(16a3-16a+9)*x4y9+(24a-24)*xy12+(-16a2+32a-16)*x2y9
+j[9]=32*z10w40+(8a2+16a+8)*x2y6w40+(-23a2+5)*x6w40+(24a3+24a2-24a-24)*x3y3w40+(-16a-16)*xy3w40+(-16a2+16)*x2w40-16*y6z10
+```
  * Old/zahlen0.tst
  * ~~Manual/Gauss-Manin_connection.tst, Manual/bernstein.tst, Manual/monodromyB.tst~~ (minpoly?, algext?, rSum?)
 
