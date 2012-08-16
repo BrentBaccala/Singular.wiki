@@ -172,7 +172,7 @@ which is wrong here...
  * Short/bug_sres.tst	
  * Short/bug_tr224.tst	
  * Short/bug_tr300.tst	
- * Short/bug_tr357.tst	
+ * Short/bug_tr357.tst: would not handle `~` in library file names (easy?)
  * Short/cyc5_lp.tst	
  * Short/decodegb.tst	
  * Short/equising_s.tst	
