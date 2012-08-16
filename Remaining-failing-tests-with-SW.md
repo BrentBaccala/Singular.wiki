@@ -12,7 +12,7 @@
  * Old/algnorm.tst (normalization!: solving this will probably have a lot of impact on most others, anyone?)
  * Old/agnes.tst
  * Old/h4.tst
- * Old/palg.tst (normalization!)
+ * Old/palg.tst (alg. ext. of F_5 - wrong normalization after elim + std!)
  * Old/res.tst, Old/weight2.tst, Manual/Groebner_basis_conversion.tst (different prot-output of std/res/...)
  * Old/res2.tst
  * Old/std_test.tst
