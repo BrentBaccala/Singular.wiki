@@ -14,8 +14,8 @@ How to install libsing in GAP in Sage
   
 * Edit makesingular: It should be
   
-export CFLAGS="-O0 -g $CFLAGS"
-export CXXFLAGS="-O0 -g $CXXFLAGS"
+  export CFLAGS="-O0 -g $CFLAGS"
+  export CXXFLAGS="-O0 -g $CXXFLAGS"
   
 * Issue the commands
   
