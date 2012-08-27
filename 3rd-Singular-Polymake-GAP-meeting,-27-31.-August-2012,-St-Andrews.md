@@ -29,6 +29,12 @@ People (parallelization):
 
 Continue the development of the GAP-package libsing which links Singular as a library into GAP and rebase it on Singular-spielwiese.
 
+Structure: GAP-package libsing.so -> C -> C++ -> libsingular.so
+* call Singular interpreter (access objects in global variables, involves copying)
+* table-based access to Singular functions
+* low-level access
+* some constructors (GAP <-> Sing)
+
 Topics (libsing):
 * wrap Singular's data structures available in GAP
 * automatic population of tables
