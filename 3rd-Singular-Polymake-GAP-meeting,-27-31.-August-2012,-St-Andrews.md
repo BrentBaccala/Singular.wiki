@@ -72,3 +72,6 @@ People (lmonade):
 * Benjamin Lorenz <blorenz@math.uni-frankfurt.de>
 * Yue Ren <yue.ren.kl@googlemail.com>
 * Flavia Stan <flavia.stan@gmail.com>
+
+#Appendices:
+[GAP-libsing in Sage](GAP-libsing-in-Sage)
