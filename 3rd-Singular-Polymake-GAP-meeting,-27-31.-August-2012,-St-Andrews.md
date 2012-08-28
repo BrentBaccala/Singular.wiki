@@ -74,5 +74,5 @@ People (lmonade):
 * Flavia Stan <flavia.stan@gmail.com>
 
 #Appendices:
-[GAP-libsing in Sage](GAP-libsing-in-Sage)
-[GAP-libsing in Sage with patches](GAP-libsing-in-Sage-with-Patches)
+* [GAP-libsing in Sage](GAP-libsing-in-Sage)
+* [GAP-libsing in Sage with patches](GAP-libsing-in-Sage-with-Patches)
