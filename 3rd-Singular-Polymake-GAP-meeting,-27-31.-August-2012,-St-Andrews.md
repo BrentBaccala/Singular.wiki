@@ -75,3 +75,4 @@ People (lmonade):
 
 #Appendices:
 [GAP-libsing in Sage](GAP-libsing-in-Sage)
+[GAP-libsing in Sage with patches](GAP-libsing-in-Sage-with-Patches)
