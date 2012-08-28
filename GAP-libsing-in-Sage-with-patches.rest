@@ -8,8 +8,8 @@ How to install libsing in GAP in Sage
     sage -i http://www.stp.dias.ie/~vbraun/Sage/spkg/gap_packages-4.5.5.spkg
     sage -i http://www.stp.dias.ie/~vbraun/Sage/spkg/database_gap-4.5.5.spkg
 
-* Install a *modified version* of the Singular-3-1-5 spkg from `Sage trac
-  #13237 <http://trac.sagemath.org/sage_trac/ticket/13237>`_.
+* Install a *modified version* of the Singular-3-1-5 spkg from
+  `Sage trac #13237 <http://trac.sagemath.org/sage_trac/ticket/13237>`_.
   Here, you have to apply two patches to the Sage library. Then download the
   spkg, and open it::
 
@@ -29,14 +29,14 @@ How to install libsing in GAP in Sage
             sed -e "s:<kernel/:<singular/:" < $$file |sed -e "s:<Singular/:<singular/:"|sed -e "s:<omalloc/:<:"|sed -e "s:<factory/:<:" >${includedir}/singular/$$file ;\
             done
 
-   Pack the package again::
+  Pack the package again::
    
-     tar -cjf singular-3-1-5.p1.spkg singular-3-1-5.p0
+    tar -cjf singular-3-1-5.p1.spkg singular-3-1-5.p0
 
-   Install it and rebuild Sage::
+  Install it and rebuild Sage::
 
-     sage -i singular-3-1-5.p1.spkg
-     sage -b
+    sage -i singular-3-1-5.p1.spkg
+    sage -b
 
 * Open a Sage shell (``sage -sh``)
 
