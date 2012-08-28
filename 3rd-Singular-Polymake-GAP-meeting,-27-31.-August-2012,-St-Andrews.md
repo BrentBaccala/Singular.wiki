@@ -74,7 +74,9 @@ People (lmonade):
 * Flavia Stan <flavia.stan@gmail.com>
 
 #Talks:
-[Volker Braun: libGAP](http://www.stp.dias.ie/~vbraun/libgap/)
+* Oleksandr Motsak: [Spielwiese SINGULAR - cutting SINGULAR into pieces](http://www.singular.uni-kl.de/gap-meeting-2012/SW.Aug.12.motsak.2.pdf) ([version kept up to date](http://www.mathematik.uni-kl.de/~motsak/files/2012.Aug.Motsak_SW.pdf))
+* Burcin Erocal: [lmonade - a platform for development and distribution of mathematical software](http://www.singular.uni-kl.de/gap-meeting-2012/erocal-talk-20120828.pdf)
+* Volker Braun: [libGAP - GAP kernel as a C shared library](http://www.singular.uni-kl.de/gap-meeting-2012/libGAP.pdf)
 
 #Appendices:
 * [GAP-libsing in Sage](GAP-libsing-in-Sage)
