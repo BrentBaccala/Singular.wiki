@@ -73,6 +73,9 @@ People (lmonade):
 * Yue Ren <yue.ren.kl@googlemail.com>
 * Flavia Stan <flavia.stan@gmail.com>
 
+#Talks:
+[Volker Braun: libGAP](http://www.stp.dias.ie/~vbraun/libgap/)
+
 #Appendices:
 * [GAP-libsing in Sage](GAP-libsing-in-Sage)
 * [GAP-libsing in Sage with patches](GAP-libsing-in-Sage-with-Patches)
