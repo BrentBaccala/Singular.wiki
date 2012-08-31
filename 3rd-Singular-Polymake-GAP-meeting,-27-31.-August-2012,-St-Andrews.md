@@ -73,6 +73,17 @@ People (lmonade):
 * Yue Ren <yue.ren.kl@googlemail.com>
 * Flavia Stan <flavia.stan@gmail.com>
 
+#libGAP
+
+LibGAP is a project to build the GAP kernel as a C shared library. This then allows 3rd party code to use GAP from C code. It includes:
+* New (pure autotools) buildsystem for the GAP kernel.
+* Added hooks for input, output, and errors in the GAP kernel.
+* A Cython wrapper for use in Sage.
+A repository of the current status is here: https://bitbucket.org/vbraun/libgap
+
+People (libGAP):
+* Volker Braun <vbraun.name@gmail.com>
+
 #Talks:
 * Oleksandr Motsak: [Spielwiese SINGULAR - cutting SINGULAR into pieces](http://www.singular.uni-kl.de/gap-meeting-2012/SW.Aug.12.motsak.2.pdf) ([version kept up to date](http://www.mathematik.uni-kl.de/~motsak/files/2012.Aug.Motsak_SW.pdf))
 * Burcin Erocal: [lmonade - a platform for development and distribution of mathematical software](http://www.singular.uni-kl.de/gap-meeting-2012/erocal-talk-20120828.pdf)
