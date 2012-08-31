@@ -16,9 +16,9 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 - Regularity of semigroup algebras <br/>(Boehm, Eisenbud, Nitsche: Decomposition of semigroup algebras, http://arxiv.org/abs/1110.3653)
 - Ring theoretic properties of semigroup algebras <br/>(Boehm, Eisenbud, Nitsche: Decomposition of Monomial Algebras: Applications and Algorithms, http://arxiv.org/abs/1206.1735)
 
-- Deformation with constant Milnor number (H. Schönemann)
+- Deformations with constant Milnor number <br/>_People:_ H. Schönemann, J. Boehm
 
-- computation of Weyl Algebras of line bundles over toric varieties (Cuntz, Ren, Trautmann)
+- Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_References:_ http://arxiv.org/abs/1108.1886
 
 # Gap - Singular projects
 
