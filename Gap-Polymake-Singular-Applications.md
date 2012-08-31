@@ -27,5 +27,5 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 - Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ please drop some lines on the mathematical background here<br/>_Implementation:_ please write some short lines what is available, how it is implemented and what is planned<br/>
 <br/> _System:_ GAP interfacing to Singular <br/> _References:_ http://homalg.math.rwth-aachen.de/
 
-- Computation of cohomology rings<br/>_People: Probably a student could redo the sage implementation using GAP and Singular/Plural for the Groebner computations_ <br/>_Abstract:_ <br/> _References:_ Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577
+- Computation of cohomology rings<br/>_People:_ Probably a student could redo the sage implementation using GAP and Singular/Plural for the Groebner computations <br/>_Abstract:_ <br/> _References:_ Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577
 
