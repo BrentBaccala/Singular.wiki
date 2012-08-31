@@ -1,9 +1,8 @@
-Polymake - Singular projects
+# Polymake - Singular projects
 
 - Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines here <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos
 
-- Computation of GIT fans (S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
-[to come after Simon's invitation to Kaiserslautern]
+- Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_[to come after Simon's invitation to Kaiserslautern]<br/>_References_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 
 - Computation of Groebner fans <br/> (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563) <br/> currently Gfan computes the Groebner fan for polynomial ideals over rationals, data stored in gfanlib; 
 possible complete extention to gfanlib by Anders, 
@@ -17,13 +16,14 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 - Regularity of semigroup algebras <br/>(Boehm, Eisenbud, Nitsche: Decomposition of semigroup algebras, http://arxiv.org/abs/1110.3653)
 - Ring theoretic properties of semigroup algebras <br/>(Boehm, Eisenbud, Nitsche: Decomposition of Monomial Algebras: Applications and Algorithms, http://arxiv.org/abs/1206.1735)
 
+- Deformation with constant Milnor number (H. Schönemann)
 
-Gap - Singular projects
-
-- Computation of the cohomology rings (Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577)
-
-
-possible applications (not yet thought through)
-
-- deformation with constant Milnor number (H. Schönemann)
 - computation of Weyl Algebras of line bundles over toric varieties (Cuntz, Ren, Trautmann)
+
+# Gap - Singular projects
+
+- Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ Mohamed please drop some lines here
+  _References:_ http://homalg.math.rwth-aachen.de/
+
+- Computation of cohomology rings<br/>_People: Probably a student could redo the sage implementation using GAP and Singular/Plural for the Groebner computations_ <br/>_Abstract:_ <br/> _References:_ Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577
+
