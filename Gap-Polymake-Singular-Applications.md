@@ -1,5 +1,5 @@
-
-**Polymake - Singular projects **
+** **
+** Polymake - Singular projects **
 
 - Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines here <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos
 
