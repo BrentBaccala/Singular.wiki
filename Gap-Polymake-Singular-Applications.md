@@ -20,7 +20,7 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 
 - Deformations with constant Milnor number <br/>_People:_ H. Schönemann, J. Boehm
 
-- Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_Abstract:_<br/>References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
+- Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_Abstract:_<br/>_References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
 
 ##Gap - Singular projects
 
