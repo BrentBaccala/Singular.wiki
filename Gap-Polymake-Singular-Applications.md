@@ -2,7 +2,7 @@
 
 - Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines here <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos
 
-- Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_[to come after Simon's invitation to Kaiserslautern]<br/>_References_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
+- Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_ More to come after Simon's invitation to Kaiserslautern.  <br/> Implementation:  The plan is to convert Simon's implementation, which uses Maple/convex and Groebner bases in Maple to Singular+Polymake<br/>_Primary implementation language:_ Singular <br/>_References_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 
 - Computation of Groebner fans <br/> (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563) <br/> currently Gfan computes the Groebner fan for polynomial ideals over rationals, data stored in gfanlib; 
 possible complete extention to gfanlib by Anders, 
