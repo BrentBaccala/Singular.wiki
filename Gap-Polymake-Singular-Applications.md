@@ -1,8 +1,6 @@
 Polymake - Singular projects
 
-- Normalisation of monomial ideals (C. Eder, https://github.com/ederc/Sources/tree/int-clos)
-
-[Christian, please drop a couple of lines here]
+- Normalisation of monomial ideals <br/> (C. Eder, https://github.com/ederc/Sources/tree/int-clos) <br/> [Christian, please drop a couple of lines here]
 
 - Computation of GIT fans (S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 [to come after Simon's invitation to Kaiserslautern]
