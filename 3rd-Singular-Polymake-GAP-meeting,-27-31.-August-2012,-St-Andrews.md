@@ -84,11 +84,11 @@ A repository of the current status is here: https://bitbucket.org/vbraun/libgap
 People (libGAP):
 * Volker Braun <vbraun.name@gmail.com>
 
-#applications showing the interaction of Gap, Polymake and Singular
+#Mathematical applications for the interaction of Gap, Polymake and Singular
 
 (see https://github.com/Singular/Sources/wiki/Gap-Polymake-Singular-Applications)
 
-People (libGAP):
+People:
 * Janko Boehm
 * Yue Ren
 
