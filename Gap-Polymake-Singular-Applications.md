@@ -1,5 +1,4 @@
-#
-# Polymake - Singular projects 
+**Polymake - Singular projects **
 
 - Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines here <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos
 
@@ -21,7 +20,7 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 
 - Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_References:_ http://arxiv.org/abs/1108.1886
 
-# Gap - Singular projects
+**Gap - Singular projects**
 
 - Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ Mohamed please drop some lines here<br/>
   _References:_ http://homalg.math.rwth-aachen.de/
