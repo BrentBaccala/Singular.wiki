@@ -84,6 +84,15 @@ A repository of the current status is here: https://bitbucket.org/vbraun/libgap
 People (libGAP):
 * Volker Braun <vbraun.name@gmail.com>
 
+#applications showing the interaction of Gap, Polymake and Singular
+
+(see https://github.com/Singular/Sources/wiki/Gap-Polymake-Singular-Applications)
+
+People (libGAP):
+* Janko Boehm
+* Yue Ren
+
+
 #Talks:
 * Oleksandr Motsak: [Spielwiese SINGULAR - cutting SINGULAR into pieces](http://www.singular.uni-kl.de/gap-meeting-2012/SW.Aug.12.motsak.2.pdf) ([version kept up to date](http://www.mathematik.uni-kl.de/~motsak/files/2012.Aug.Motsak_SW.pdf))
 * Burcin Erocal: [lmonade - a platform for development and distribution of mathematical software](http://www.singular.uni-kl.de/gap-meeting-2012/erocal-talk-20120828.pdf)
