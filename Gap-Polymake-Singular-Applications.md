@@ -1,0 +1,7 @@
+- Normalisation of monomial ideals (C. Eder, https://github.com/ederc/Sources/tree/int-clos)
+- Computation of GIT fans (S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
+- Computation of Groebner fans (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563)
+- Computation of tropical varieties (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563)
+- Framework for polyhedral divisors
+- polyhedral divisors and algebraic torus actions
+- regularity of semigroup algebras
