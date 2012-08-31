@@ -4,9 +4,11 @@
 
 - Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_ More to come after Simon's invitation to Kaiserslautern.  <br/> _Implementation:_  The plan is to convert Simon's implementation, which uses Maple/convex and Groebner bases in Maple to Singular+Polymake<br/>_System:_ Singular with polymake.so<br/>_References:_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 
-- Computation of Groebner fans <br/> (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563) <br/> currently Gfan computes the Groebner fan for polynomial ideals over rationals, data stored in gfanlib; 
+- Computation of Groebner fans <br/>Abstract:  <br/> _Implementation: currently Gfan computes the Groebner fan for polynomial ideals over rationals, data stored in gfanlib; 
 possible complete extention to gfanlib by Anders, 
 reuse M. Monerjan's code for Groebner fan computation of polynomial ideal over more general ground fields.
+<br/> _System:_ Singular with polymake.so
+<br/> _References:_ Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563
 
 - Computation of tropical varieties <br/> (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563) <br/> currently Gfan computes the tropcial variety for polynomial ideals over rationals, data stored in gfanlib; 
 possible complete extention to gfanlib by Anders, direct implementation of the algorithm in Singular for more general polynomial rings (possibly over valued fields) 
@@ -18,12 +20,12 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 
 - Deformations with constant Milnor number <br/>_People:_ H. Schönemann, J. Boehm
 
-- Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_References:_ http://arxiv.org/abs/1108.1886
+- Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_Abstract:_<br/>References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
 
 ##Gap - Singular projects
 
-- Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ Mohamed please drop some lines here<br/>
-  _References:_ http://homalg.math.rwth-aachen.de/
+- Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ please drop some lines on the mathematical background here<br/>_Implementation:_ please write some short lines what is available, how it is implemented and what is planned<br/>
+<br/> _System:_ GAP interfacing to Singular <br/> _References:_ http://homalg.math.rwth-aachen.de/
 
 - Computation of cohomology rings<br/>_People: Probably a student could redo the sage implementation using GAP and Singular/Plural for the Groebner computations_ <br/>_Abstract:_ <br/> _References:_ Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577
 
