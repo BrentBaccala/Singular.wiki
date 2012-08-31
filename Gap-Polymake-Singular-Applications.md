@@ -22,7 +22,7 @@ possible complete extention to gfanlib by Anders, direct implementation of the a
 
 # Gap - Singular projects
 
-- Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ Mohamed please drop some lines here
+- Homalg project<br/>_People:_ Mohamed Barakat<br/>_Abstract:_ Mohamed please drop some lines here<br/>
   _References:_ http://homalg.math.rwth-aachen.de/
 
 - Computation of cohomology rings<br/>_People: Probably a student could redo the sage implementation using GAP and Singular/Plural for the Groebner computations_ <br/>_Abstract:_ <br/> _References:_ Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577
