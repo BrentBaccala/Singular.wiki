@@ -28,3 +28,9 @@ direct implementation of the algorithm in Singular for more general polynomial r
 Gap - Singular projects
 
 - Computation of the cohomology rings (Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577)
+
+
+possible applications (not yet thought through)
+
+- deformation with constant Milnor number (H. Schönemann)
+- computation of Weyl Algebras of line bundles over toric varieties (Cuntz, Ren, Trautmann)
