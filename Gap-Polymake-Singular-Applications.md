@@ -2,6 +2,8 @@
 - Computation of GIT fans (S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 - Computation of Groebner fans (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563)
 - Computation of tropical varieties (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563)
-- Framework for polyhedral divisors
-- polyhedral divisors and algebraic torus actions
-- regularity of semigroup algebras
+- Framework for polyhedral divisors (Altmann, Hausen: Polyhedral Divisors and Algebraic Torus Actions, http://arxiv.org/abs/math/0306285) 
+- Generators of multigraded algebras (Ilten, Kastner: Generators of multigraded algebras, http://arxiv.org/abs/1203.5382)
+- Regularity of semigroup algebras (Boehm, Eisenbud, Nitsche: Decomposition of semigroup algebras, http://arxiv.org/abs/1110.3653)
+- Ring theoretic properties of semigroup algebras (Boehm, Eisenbud, Nitsche: Decomposition of Monomial Algebras: Applications and Algorithms, http://arxiv.org/abs/1206.1735)
+- Computation of the cohomology rings (Green, King: The computation of the cohomology rings of all groups of order 128, http://arxiv.org/abs/1001.2577)
