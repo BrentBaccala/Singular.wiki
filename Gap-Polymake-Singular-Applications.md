@@ -1,6 +1,6 @@
 ##  Polymake - Singular projects
 
-- Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines here <br/> _Implementation:_ Available in Singular <br/> _System:_ Singular with polymake.so <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos
+- Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines on the theory here. <br/> _Implementation:_ Please comment on how Polymake is used and what is the benefit. <br/> _System:_ Singular with polymake.so <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos<br/> More references?
 
 - Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_ More to come after Simon's invitation to Kaiserslautern.  <br/> _Implementation:_  The plan is to convert Simon's implementation, which uses Maple/convex and Groebner bases in Maple to Singular+Polymake<br/>_System:_ Singular with polymake.so<br/>_References:_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 
