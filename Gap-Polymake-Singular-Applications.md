@@ -2,7 +2,7 @@
 
 - Normalization of monomial ideals <br/>_People:_ Christian Eder.  <br/>_Abstract:_ Christian, please drop a couple of lines on the theory here. <br/> _Implementation:_ Please comment on how Polymake is used and what is the benefit. <br/> _System:_ Singular with polymake.so <br/>_References:_ C. Eder, https://github.com/ederc/Sources/tree/int-clos<br/> More references?
 
-- Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_ More to come after Simon's invitation to Kaiserslautern.  <br/> _Implementation:_  The plan is to convert Simon's implementation, which uses Maple/convex and Groebner bases in Maple to Singular+Polymake<br/>_System:_ Singular with polymake.so<br/>_References:_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
+- Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_ Using Groebner bases and polyhedral techniques an algorithm is given to compute the GIT-fan of algebraic torus actions on affine varieties. Simon, please put some more lines on the mathematical background of the algorithm and possible future developments.<br/> _Implementation:_  The plan is to invite Simon to Kaiserslautern and to convert Simon's implementation, which uses Maple/convex and Groebner bases in Maple to Singular+Polymake. Simon, please put more some details. <br/>_System:_ Singular with polymake.so<br/>_References:_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 
 - Computation of Groebner fans <br/>_Abstract:_  <br/> _Implementation:_ currently Gfan computes the Groebner fan for polynomial ideals over rationals, data stored in gfanlib; 
 possible complete extention to gfanlib by Anders, 
