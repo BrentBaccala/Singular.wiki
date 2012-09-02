@@ -4,11 +4,9 @@
 
 - Computation of GIT fans <br/>_People:_ Simon Keicher (to be contacted), Janko Boehm, Yue Ren<br/>_Abstract:_ Using Groebner bases and polyhedral techniques an algorithm is given to compute the GIT-fan of algebraic torus actions on affine varieties. Simon, please put some more lines on the mathematical background of the algorithm and possible future developments.<br/> _Implementation:_  The plan is to invite Simon to Kaiserslautern and to convert Simon's implementation, which uses Maple/convex and Groebner bases in Maple to Singular+Polymake. Simon, please put more some details. <br/>_System:_ Singular with polymake.so<br/>_References:_ S. Keicher: Computing the GIT-fan, http://arxiv.org/abs/1205.4204)
 
-- Computation of Groebner fans <br/>_Abstract:_  <br/> _Implementation:_ currently Gfan computes the Groebner fan for polynomial ideals over rationals, data stored in gfanlib; 
-possible complete extention to gfanlib by Anders, 
-reuse M. Monerjan's code for Groebner fan computation of polynomial ideal over more general ground fields.
+- Computation of Groebner fans <br/>_Abstract:_  Bases on a definition of the Groebner fan that applies to both homogeneous and non-homogeneous ideals the Groebner fan can be computed by enumerating all reduced Groebner bases in a reverse search procedure. <br/> _Implementation:_ The goal is to provide a native Singular+Polymake implementation. <br/> For the moment, there is a new interface package gfaninterface.lib which calls Gfan to compute the Groebner fan for polynomial ideals over prime fields and stores the data in the fan/cone structure provided by gfanlib in Singular. <br/> possible complete extention to gfanlib by Anders, reuse M. Monerjan's code for Groebner fan computation of polynomial ideal over more general ground fields.
 <br/> _System:_ Singular with polymake.so
-<br/> _References:_ Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563
+<br/> _References:_ Fukuda, Jensen, Thomas: Computing Groebner Fans, http://arxiv.org/abs/math.AC/0509544 <br/>Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563
 
 - Computation of tropical varieties <br/> (Bogart, Jensen, Speyer, Sturmfels, Thomas: Computing Tropical Varieties, http://arxiv.org/abs/math/0507563) <br/> currently Gfan computes the tropcial variety for polynomial ideals over rationals, data stored in gfanlib; 
 possible complete extention to gfanlib by Anders, direct implementation of the algorithm in Singular for more general polynomial rings (possibly over valued fields) 
