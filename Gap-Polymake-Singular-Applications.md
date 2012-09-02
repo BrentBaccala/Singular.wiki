@@ -17,9 +17,9 @@
 - Regularity of semigroup algebras <br/>(Boehm, Eisenbud, Nitsche: Decomposition of semigroup algebras, http://arxiv.org/abs/1110.3653)
 - Ring theoretic properties of semigroup algebras <br/>(Boehm, Eisenbud, Nitsche: Decomposition of Monomial Algebras: Applications and Algorithms, http://arxiv.org/abs/1206.1735)
 
-- Deformations with constant Milnor number <br/>_People:_ H. Schönemann, J. Boehm
+- Deformations with constant Milnor number <br/>_People:_ Hans Schönemann, Janko Boehm<br/>_Abstract:_ Hans, please put some lines on the mathematical background here<br/>_Implemenation:_  Hans, please put some lines on the specific algorithm here.<br/>_System:_ Singular with polymake.so <br/>_References:_  
 
-- Computation of Weyl Algebras of line bundles over toric varieties<br/>_People:_ M. Cuntz, Y. Ren, G. Trautmann<br/>_Abstract:_<br/>_References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
+- Computation of Weyl Algebras of line bundles over toric varieties: <br/>_People:_ Michael Cuntz, Yue Ren, Guenther Trautmann<br/>_Abstract:_ Yue, please put some lines on the mathematical background here<br/>_Implementation:_ Yue, please put some lines on the specific algorithm here. <br/>_System:_ Singular with polymake.so <br/>_References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
 
 ##Gap - Singular projects
 
