@@ -1,4 +1,4 @@
-Welcome to the 3rd Singular-Polymake-GAP meeting (August 2012, St Andrews).
+Welcome to the 3rd Singular-Polymake-GAP meeting (27-31 August 2012, St Andrews).
 This meeting is a continuation of an ongoing effort to coordinate the rapid development of the three major computer algebra systems involved in the DFG Special Priority Program 1489 (http://www.computeralgebra.de/). During this meeting we will follow three goals.
 
 (To edit this wiki you need a github account)
