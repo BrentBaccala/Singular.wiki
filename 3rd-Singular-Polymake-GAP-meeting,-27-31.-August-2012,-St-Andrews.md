@@ -11,10 +11,14 @@ Topics (parallelization):
 * new developments in Singular and GAP
 * Memory management
 * Signal handling
-* Thread safety for data structures and algorithms
-* Introduce TLS and move global variables into TLS (or eliminate them) 
-* Atomic operations
-* ...
+* Thread safety for data structures and algorithms and multi-threaded parallelization:
+  * omalloc (todo by Christian)
+  * introduce TLS and move global variables into TLS (or eliminate them) 
+
+Status: Oleksandr made the example code by Reimer Behrends into a stand-alone library, see: [xthread](https://github.com/Singular/xthread)
+
+  
+
 
 People (parallelization):
 * Reimer Behrends <rb@cs.st-andrews.ac.uk>
@@ -25,9 +29,9 @@ People (parallelization):
 * Andreas Steenpaß <steenpass@mathematik.uni-kl.de>
 * Oleksandr Motsak <http://goo.gl/mcpzY>
 
-#libsing (based on spielwiese):
+#libsing ~~(based on spielwiese)~~:
 
-Continue the development of the GAP-package libsing which links Singular as a library into GAP and rebase it on Singular-spielwiese.
+Continue the development of the GAP-package libsing which links Singular as a library into GAP ~~and rebase it on Singular-spielwiese~~.
 
 Structure: GAP-package libsing.so -> C -> C++ -> libsingular.so
 * call Singular interpreter (access objects in global variables, involves copying)
@@ -48,7 +52,7 @@ People (libsing):
 * Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
 * Hans Schönemann <hannes@mathematik.uni-kl.de>
 
-Note that libsing mercurial repository was private and one needed to ask Max for any access.
+
 
 #lmonade:
 
