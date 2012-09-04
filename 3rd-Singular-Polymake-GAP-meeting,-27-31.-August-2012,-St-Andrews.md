@@ -16,7 +16,7 @@ Topics (parallelization):
   * factory (too difficult according to Hans!)
   * introduce TLS and move global variables into TLS (or eliminate them), e.g. due to ```xthread``` 
 
-Status: Oleksandr made the example code by Reimer Behrends into a new stand-alone library [xthread](https://github.com/Singular/xthread), which can now be extended for the purpose of Singular (and its interdependent libraries).
+Status: Oleksandr made the example code by Reimer Behrends into a new stand-alone (autotoolized) library [xthread](https://github.com/Singular/xthread), which can now be further extended for the purpose of Singular-spielwiese (and its interdependent libraries).
 
 People (parallelization):
 * Reimer Behrends <rb@cs.st-andrews.ac.uk>
@@ -53,12 +53,12 @@ People (libsing):
 
 #libsing (based on spielwiese):
 
-Adapt the GAP-package libsing (which links Singular as a library into GAP) on Singular-```spielwiese```.
+Continue the adaptation of the GAP-package libsing (which links Singular as a library into GAP) on Singular-```spielwiese```.
 
-People (libsing on spielwiese):
+People:
 * Oleksandr Motsak <http://goo.gl/mcpzY>
 
-Status: Oleksandr continued updating the mercurial branch ```spielwiese``` by merging the new developments in there. It is fully functional and seems to be equivalent to the default ```branch``` of libsing now.
+Status: Oleksandr continued updating the mercurial branch ```spielwiese``` by merging the new ```default''-developments in there. It is fully functional and seems to be equivalent to the default ```branch``` of libsing now.
 
 #lmonade:
 
