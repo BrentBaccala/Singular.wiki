@@ -27,9 +27,9 @@ People (parallelization):
 * Andreas Steenpaß <steenpass@mathematik.uni-kl.de>
 * Oleksandr Motsak <http://goo.gl/mcpzY>
 
-#libsing ~~(based on spielwiese)~~:
+#libsing:
 
-Continue the development of the GAP-package libsing which links Singular as a library into GAP ~~and rebase it on Singular-spielwiese~~.
+Continue the development of the GAP-package libsing which links Singular as a library into GAP.
 
 Structure: GAP-package libsing.so -> C -> C++ -> libsingular.so
 * call Singular interpreter (access objects in global variables, involves copying)
