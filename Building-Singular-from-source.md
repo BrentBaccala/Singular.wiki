@@ -1,4 +1,4 @@
-# Build the Spielwiese Singular as follows:
+# Build the development branch of Singular as follows:
 
 1. get the sources with `git clone -b spielwiese git://github.com/Singular/Sources.git <directory_name>`
 1. `cd <directory_name_from_above>`
