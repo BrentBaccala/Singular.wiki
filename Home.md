@@ -5,6 +5,12 @@ These pages are oriented towards developers. See [the Singular web site](http://
 * [[Development model]]
 * [[How To Contribute]]
 
+
+# Development notes
+* [[Building Singular from source]]
+* [[Remaining failing tests with SW]]
+* [Oleksandr's talk from the second Singular-GAP meeting](http://www.singular.uni-kl.de/gap-meeting-2012/SW.Aug.12.motsak.2.pdf)
+
 # Events
 
 * [[Second Singular GAP developers meeting (Kaiserslautern)]]
