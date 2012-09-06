@@ -18,3 +18,12 @@
   1. `int    ndParDeg(number, const coeffs) { return 0; }` ~~
 * (Done by Frank) search for above and switch to the new interface
 * (Done by Frank) Ring-interface is scarcely documented: add more doxygen there
+
+
+# What to look for?
+
+1. we would like to start with the very basic Singular functionality, e.g. Tst/Old/*.tst
+1. we are looking for broken features and need tests in order to check the correctness of our fixes
+1. beware that some tests in test-suite take way tooooo long! 
+1. furthermore, some features of the legacy Singular are commented out or switched off at the moment: we will try to get them back while testing them against the legacy Singular using existing code from test-suites or manual. 
+1. in the very bad case of a feature without _any_ reflection in test-suites and manual - the guilty party will have to fix this!
