@@ -23,7 +23,7 @@
 
 - Deformations with constant Milnor number <br/>_People:_ Hans Schönemann, Janko Boehm<br/>_Abstract:_ Hans, please put some lines on the mathematical background here<br/>_Implementation:_  Hans, please put some lines on the specific algorithm here.<br/>_System:_ Singular with polymake.so <br/>_References:_  
 
-- Computation of Weyl Algebras of line bundles over toric varieties: <br/>_People:_ Michael Cuntz, Yue Ren, Guenther Trautmann<br/>_Abstract:_ Yue, please put some lines on the mathematical background here<br/>_Implementation:_ Yue, please put some lines on the specific algorithm here. <br/>_System:_ Singular with polymake.so <br/>_References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
+- Computation of Weyl Algebras of line bundles over toric varieties: <br/>_People:_ Michael Cuntz, Yue Ren, Guenther Trautmann<br/>_Abstract:_ The Nichols algebras of finite dimension over abelian groups in the complex numbers were classified by Istvan Heckenberger in the years 2004–2005 by classifying arithmetic root systems and generalized Dynkin diagrams. In more general fields, the symmetry group of the root system is replaced by a Weyl-groupoid instead. While finite Weyl-groupoid have been completely classified in a series of papers by M. Cuntz and I. Heckenberger, it is not clear whether each groupoid does arise from a Nichols algebra. Understanding the Weyl-groupoid in terms of toric geometry might give hints on such a way back.<br/>_Implementation:_ [algorithms to come] <br/>_System:_ Singular with polymake.so <br/>_References:_ Cunz, Ren, Trautmann: Strongly symmetric smooth toric varieties, http://arxiv.org/abs/1108.1886
 
 ##Gap - Singular projects
 
