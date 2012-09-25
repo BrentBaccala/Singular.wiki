@@ -73,6 +73,8 @@ Topics (lmonade):
 * a virtual machine for Windows
 * **produce convincing showcases simultaneously using several systems in lmonade.**
 
+[Status report](http://wiki.lmona.de/events/Singular-Polymake-GAP_meeting_Aug2012) is available on the lmonade wiki.
+
 People (lmonade):
 * Volker Braun <vbraun.name@gmail.com>
 * Burcin Erocal <burcin@erocal.org>
