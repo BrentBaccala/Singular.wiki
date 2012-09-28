@@ -19,4 +19,5 @@ Small steps (plan):
   1. Guard shared ones with locks if they are not readonly vars.
   1. The rest should be put into LIBTLS Structure for that lib. - but first we simply assume that we have "__thread" and mark them with this directive, maybe using a conditionaly defined macro __THREAD?
   1. Each lib should provide its own Init/Done_lib global functions that are supposed to know about corresponding functions for underlying libraries, and should call them in correct order: easy with the left libraries(?)
+  1. Each library should have its own TLS macro and access thread local variables via: TLS().variable
 
