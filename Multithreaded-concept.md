@@ -1,4 +1,4 @@
-Multi-library concept:
+# Multithreaded concept for our multi-library SW setting:
 
 * Some of our libraries need their own TLS
 * xthread should provide the basic support for C++: 
