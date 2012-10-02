@@ -3,12 +3,12 @@
 Consider the "include" diagram for SW: 
 ![Includes](http://www.mathematik.uni-kl.de/~motsak/dox/singular.png)
 
-* Some of our libraries need their own TLS
-* xthread should provide the basic support for C++: 
-  * Common TLS Structure that accommodates places for all of our libs: void* lib_tls[MAXLIBID] = 0,0,0...0;
-  * Common TLS macros for getting at it
-  * new_thread, which should take Init and Done as well as run function pointers for setting up TLS for all the needed Libs: in their dependency order!
-  * LIBIDs as #define's
+* Some of the libraries + Singular may need their own TLS
+* New auxiliary library [xthread](http://github.com/Singular/xthread) will provide the basic TLS support for C++ libraries: 
+  * Common TLS Structure that accommodates placeholders for all of our libs: e.g. `void* common_tls[MAXLIBID] = 0,0,0...0;`
+  * Common means for accessing it: `static inline void* TLS(const unsigned int LIBID){ return TLS().common_tls[LIBID]; }`
+  * new_thread, which should take Init and Done as well as Run function pointers for setting up TLS for all the needed Libs: in their dependency order!
+  * LIBIDs definitions for each library
 
 
 Small steps (plan): 
@@ -23,4 +23,3 @@ Small steps (plan):
   1. The rest should be put into LIBTLS Structure for that lib. - but first we simply assume that we have "__thread" and mark them with this directive, maybe using a conditionaly defined macro __THREAD, depending on HAVE_THREADS. Examples: currRing, options (value/test)...
   1. Each lib should provide its own Init/Done_lib global functions that are supposed to know about corresponding functions for underlying libraries, and should call them in correct order: easy with the left libraries(?)
   1. Each library should have its own TLS macro and access thread local variables via: TLS().variable
-
