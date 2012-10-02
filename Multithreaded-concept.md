@@ -1,5 +1,8 @@
 # Multithreaded concept for our multi-library SW setting:
 
+Consider the "include" diagram for SW: 
+![Includes](http://www.mathematik.uni-kl.de/~motsak/dox/singular.png)
+
 * Some of our libraries need their own TLS
 * xthread should provide the basic support for C++: 
   * Common TLS Structure that accommodates places for all of our libs: void* lib_tls[MAXLIBID] = 0,0,0...0;
