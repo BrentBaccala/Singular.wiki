@@ -27,4 +27,4 @@ Small steps (plan):
 
 
 Note: for multi-threaded programming it would probably be best to use some commonly used framework. Consider using: 
-[Threading Building Blocks](http://en.wikipedia.org/wiki/Intel_Threading_Building_Blocks) or [Parallel Building Blocks](http://en.wikipedia.org/wiki/Intel_Parallel_Building_Blocks) from Intel.
+[Threading Building Blocks](http://en.wikipedia.org/wiki/Intel_Threading_Building_Blocks) (or [Parallel Building Blocks](http://en.wikipedia.org/wiki/Intel_Parallel_Building_Blocks)) from Intel.
