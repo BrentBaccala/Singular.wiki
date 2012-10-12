@@ -24,3 +24,7 @@ Small steps (plan):
   1. The rest should be put into a LIBTLS Structure for that lib. - but first we simply assume that we have "__thread" and mark them with this directive, maybe using a conditionaly defined macro __THREAD, depending on HAVE_THREADS. Examples: currRing, options (value/test)...
   1. Each lib should provide its own Init/Done_lib global functions that are supposed to know about corresponding functions for underlying libraries, and should call them in correct order: easy with the left libraries(?)
   1. Each library should have its own LIBID and TLS macro and access thread local variables via: TLS().variable
+
+
+Note: for multi-threaded programming it would probably be best to use some commonly used framework. Consider using: 
+[Threading Building Blocks](http://en.wikipedia.org/wiki/Intel_Threading_Building_Blocks)
