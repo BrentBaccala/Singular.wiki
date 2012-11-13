@@ -3,13 +3,13 @@
 Consider the "include" diagram for SW: 
 ![Includes](http://www.mathematik.uni-kl.de/~motsak/dox/singular.png)
 
-* Some of the libraries + Singular may need their own TLS
+* Some of the libraries + Singular may need their own TLS (but try to avoid the need of TLS)
 * New auxiliary library [xthread](http://github.com/Singular/xthread) will provide the basic TLS support for C++ libraries: 
   * Common TLS Structure that accommodates placeholders for all of our libs: e.g. `void* common_tls[MAXLIBID] = 0,0,0...0;`
   * Common means for accessing it: `static inline void* TLS(const unsigned int LIBID){ return TLS().common_tls[LIBID]; }`
   * new_thread, which should take Init and Done as well as Run function pointers for setting up TLS for all the needed Libs: in their dependency order!
   * LIBIDs definitions for each library
-
+  * basis should be libatomic)ops (http://www.hpl.hp.com/research/linux/atomic_ops/index.php4)
 
 Small steps (plan): 
 * Start with SW
