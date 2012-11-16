@@ -30,3 +30,5 @@ Note: for multi-threaded programming it would probably be best to use some commo
 [Threading Building Blocks](http://en.wikipedia.org/wiki/Intel_Threading_Building_Blocks) (or [Parallel Building Blocks](http://en.wikipedia.org/wiki/Intel_Parallel_Building_Blocks)) from Intel or switching to C++11 (cf. [Threads and Shared Variables in C++11](http://channel9.msdn.com/Events/GoingNative/GoingNative-2012/Threads-and-Shared-Variables-in-C-11)).
 
 Note: [Why avoid locks?](http://erdani.com/publications/cuj-2004-10.pdf)
+
+Note: as the number of processing units (CPUs, Cores, Hyperthreads etc...) increases it makes more sense to deal with (asynchronous) tasks or jobs to be done (see [http://www.stdthread.co.uk/doc/headers/future.html](C++11::thread::async)) rather than with individual threads... 
