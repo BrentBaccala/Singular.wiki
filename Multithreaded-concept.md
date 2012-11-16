@@ -27,7 +27,7 @@ Small steps (plan):
 
 
 Note: for multi-threaded programming it would probably be best to use some commonly used framework. Consider using: 
-[Threading Building Blocks](http://en.wikipedia.org/wiki/Intel_Threading_Building_Blocks) (or [Parallel Building Blocks](http://en.wikipedia.org/wiki/Intel_Parallel_Building_Blocks)) from Intel or switching to C++11 (cf. [Threads and Shared Variables in C++11](http://channel9.msdn.com/Events/GoingNative/GoingNative-2012/Threads-and-Shared-Variables-in-C-11)).
+[Threading Building Blocks](http://en.wikipedia.org/wiki/Intel_Threading_Building_Blocks) (or [Parallel Building Blocks](http://en.wikipedia.org/wiki/Intel_Parallel_Building_Blocks)) from Intel or switching to C++11 (cf. [Threads and Shared Variables in C++11](http://channel9.msdn.com/Events/GoingNative/GoingNative-2012/Threads-and-Shared-Variables-in-C-11) and [multi-threading in C++11](http://www.devx.com/SpecialReports/Article/38883) ).
 
 Note: [Why avoid locks?](http://erdani.com/publications/cuj-2004-10.pdf)
 
