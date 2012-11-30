@@ -4,6 +4,13 @@ Welcome to the second Singular-GAP developers meeting in Kaiserslautern.
 
 Starting from Tuesday we will meet in room number 419, building 48.
 
+##### Sponsored by:
+
+[![DFG](http://www.mathematik.uni-kl.de/~motsak/dfg_logos/dfg.gif)](http://www.dfg.de/index.jsp)
+
+[SPP-1489: Algorithmic and experimental methods in algebra, geometry and number
+theory](http://www.computeralgebra.de/)
+
 ## Participants:
 
 * Mohamed Barakat (University of Kaiserslautern) -- Customer #1

@@ -2,6 +2,14 @@
 
 Welcome to the Gap, Polymake and Singular coding sprint in Berlin
 
+##### Sponsored by:
+
+[![DFG](http://www.mathematik.uni-kl.de/~motsak/dfg_logos/dfg.gif)](http://www.dfg.de/index.jsp)
+
+[SPP-1489: Algorithmic and experimental methods in algebra, geometry and number
+theory](http://www.computeralgebra.de/)
+
+
 ## Participants:
 
 * Klaus Altmann (Freie Universität Berlin)
