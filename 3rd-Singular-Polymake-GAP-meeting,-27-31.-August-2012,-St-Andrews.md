@@ -3,6 +3,7 @@ This meeting is a continuation of an ongoing effort to coordinate the rapid deve
 
 ##### Sponsored by:
 [![DFG](http://www.mathematik.uni-kl.de/~motsak/dfg_logos/dfg.gif)](http://www.dfg.de/index.jsp)
+
 [SPP-1489: Algorithmic and experimental methods in algebra, geometry and number
 theory](http://www.computeralgebra.de/)
 
