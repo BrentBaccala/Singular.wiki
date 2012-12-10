@@ -11,14 +11,13 @@
 
 ### Normalization (i.e. during clearing content and/or denominators)
 
-* Manual/canonize.tst, Manual/divideUnits.tst, Manual/errormap.tst, Manual/findifs_example.tst, Manual/modS.tst, Manual/qslimgb.tst, Manual/visualize.tst: different -normalization (TODO for O: check vs. modified ```master''' & regenerate tests) 
+ * Manual/canonize.tst, Manual/divideUnits.tst, Manual/errormap.tst, Manual/findifs_example.tst, Manual/modS.tst, Manual/qslimgb.tst, Manual/visualize.tst: different -normalization (TODO for O: check vs. modified ```master''' & regenerate tests) 
  * Manual/Qso3Casimir.tst, Manual/annfsParamBM.tst (-normalization!)
- * Old/algnorm.tst (normalization!: solving this will probably have a lot of impact on most others, anyone?)
- * Old/palg.tst (alg. ext. of F_5 - wrong normalization after elim + std!)
-
  * Manual/grobcovold.tst (-normalization! + timing)
  * Manual/buildtreetoMaple.tst, Manual/cgsdrold.tst, Manual/qepcad.tst, Manual/qepcadsystem.tst (-normalization!)
  * Manual/fouriersystem.tst (-normalization!?)
+ * Old/algnorm.tst (normalization!: solving this will probably have a lot of impact on most others, anyone?)
+ * Old/palg.tst (alg. ext. of F_5 - wrong normalization after elim + std!)
 
 ### Misc:
 
