@@ -9,15 +9,27 @@
 **Note:** it seems that most of the problems are due to no normalization, mostly in case of a transcendental 
  field extension
 
+### Normalization (i.e. during clearing content and/or denominators)
+
+* Manual/canonize.tst, Manual/divideUnits.tst, Manual/errormap.tst, Manual/findifs_example.tst, Manual/modS.tst, Manual/qslimgb.tst, Manual/visualize.tst: different -normalization (TODO for O: check vs. modified ```master''' & regenerate tests) 
+ * Manual/Qso3Casimir.tst, Manual/annfsParamBM.tst (-normalization!)
  * Old/algnorm.tst (normalization!: solving this will probably have a lot of impact on most others, anyone?)
- * Old/agnes.tst
- * Old/h4.tst (different tail terms in the result of `std` over F_{32003})
  * Old/palg.tst (alg. ext. of F_5 - wrong normalization after elim + std!)
+
+ * Manual/grobcovold.tst (-normalization! + timing)
+ * Manual/buildtreetoMaple.tst, Manual/cgsdrold.tst, Manual/qepcad.tst, Manual/qepcadsystem.tst (-normalization!)
+ * Manual/fouriersystem.tst (-normalization!?)
+
+### Misc:
+
+ * Old/h4.tst (different tail terms in the result of `std` over F_{32003})
+
  * Old/res.tst, Old/weight2.tst, Manual/Groebner_basis_conversion.tst (different prot-output of std/res/...)
+
+ * Old/agnes.tst
  * Old/res2.tst
  * Old/std_test.tst
  * Manual/AGcode_Omega.tst
- * Manual/Qso3Casimir.tst, Manual/annfsParamBM.tst (-normalization!)
  * Manual/cgs.tst
  * Manual/divideUnits.tst
  * Manual/fitting.tst
@@ -38,10 +50,6 @@
  * Manual/primeClosure.tst: different result only on 64 bit builds, fine on 32 bit (assigned to Janko long time ago)
  * Manual/facFirstWeyl.tst, Manual/testNCfac.tst - wrong result (missing an item?) at ncfactor.lib::facFirstWeyl
  * Manual/findifs_example.tst
- * Manual/grobcovold.tst (-normalization! + timing)
- * Manual/buildtreetoMaple.tst, Manual/cgsdrold.tst, Manual/qepcad.tst, Manual/qepcadsystem.tst (-normalization!)
- * Manual/fouriersystem.tst (-normalization!?)
-
 
  * Manual/CurveRes.tst: missing leading term: "x(1)*x(2)"!? (not a normalization issue??!)
 
