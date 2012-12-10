@@ -35,9 +35,8 @@
  * Manual/scheme.tst
  * Manual/stdhilb.tst
  * Manual/syz_BR_PLURAL_BR.tst
+ * Manual/primeClosure.tst: different result only on 64 bit builds, fine on 32 bit (assigned to Janko long time ago)
  * Manual/facFirstWeyl.tst, Manual/testNCfac.tst - wrong result (missing an item?) at ncfactor.lib::facFirstWeyl
- * Manual/primeClosure.tst
-
  * Manual/findifs_example.tst
  * Manual/grobcovold.tst (-normalization! + timing)
  * Manual/buildtreetoMaple.tst, Manual/cgsdrold.tst, Manual/qepcad.tst, Manual/qepcadsystem.tst (-normalization!)
