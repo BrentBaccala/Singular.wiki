@@ -65,7 +65,7 @@ Manual/preimageLattice.tst~~ were broken by 6993c8371c2a089de1e05f7e0a7e9ab0f8c7
 
 ## Legacy Singular fails (on 64 bit vs 32 bit?): 
 
- * Manual/normalToricRingFromBinomials.tst
+ * Manual/normalToricRingFromBinomials.tst (randomly fails/passes on master branch / snork 64bit!!!)
 
 ## Technical/software errors: Segment faults 
 
