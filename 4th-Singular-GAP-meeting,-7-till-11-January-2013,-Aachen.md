@@ -31,3 +31,4 @@ Status: Oleksandr continued updating the mercurial branch ```spielwiese``` by me
 
 #Appendices:
 * [Download GAP 4.5.7](http://www.gap-system.org/Releases/4.5.7.html)
+* Using git to access a mercurial repository: Download [git-remote-hg](https://github.com/felipec/git/blob/fc/remote/hg/contrib/remote-helpers/git-remote-hg) and copy this python script somewhere into your path (make sure to chmod a+x). Then you can clone a hg repository like this: ```git clone hg::ssh://hg@hg.gap-system.org/libsingular```
