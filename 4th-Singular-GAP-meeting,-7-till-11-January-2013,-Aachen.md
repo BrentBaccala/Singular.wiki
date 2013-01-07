@@ -27,7 +27,7 @@ Continue the adaptation of the GAP-package libsing (which links Singular as a li
 People:
 * Oleksandr Motsak <http://goo.gl/mcpzY>
 
-Status: Oleksandr continued updating the mercurial branch ```spielwiese``` by merging the new ```default''-developments in there. It is fully functional and seems to be equivalent to the default ```branch``` of libsing now.
+Status: Oleksandr continued updating the mercurial branch ```spielwiese``` by merging the new ```default```-developments in there. It is fully functional and seems to be equivalent to the default ```branch``` of libsing now.
 
 #Appendices:
 * [Download GAP 4.5.7](http://www.gap-system.org/Releases/4.5.7.html)
