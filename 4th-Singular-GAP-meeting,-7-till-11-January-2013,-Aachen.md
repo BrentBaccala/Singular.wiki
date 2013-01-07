@@ -14,7 +14,7 @@ Continue the development of the GAP-package libsing which links Singular as a li
 
 People (libsing):
 * Mohamed Barakat <barakat@mathematik.uni-kl.de>
-* Max Horn <mhorn@tu-bs.de>
+* Max Horn < Max.Horn@math.uni-giessen.de >
 * Frank Lübeck <frank.luebeck@math.rwth-aachen.de>
 * Oleksandr Motsak <http://goo.gl/mcpzY>
 * Max Neunhöffer <neunhoef@mcs.st-and.ac.uk>
