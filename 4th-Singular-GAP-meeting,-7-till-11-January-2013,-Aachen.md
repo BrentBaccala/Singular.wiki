@@ -40,4 +40,4 @@ Status: Oleksandr continued updating the mercurial branch ```spielwiese``` by me
 hg clone ssh://hg@hg.gap-system.org/libsing
 git clone hg::libsing libsing.git
 ```
-This way, to push you first ```git push``, then cd to the libsing dir, verify that the push result looks good, and only then ```hg push```. Similar for pulling.
+This way, to push you first ```git push```, then cd to the libsing dir, verify that the push result looks good, and only then ```hg push```. Similar for pulling.
