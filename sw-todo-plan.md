@@ -92,6 +92,8 @@ Example tests:
 
 # Currently failing tests (69):
 
+ * see also [[Remaining failing tests with SW]] for an older list for additional details
+
 ## 'New' probably due to missing commits (see above):
 
  1. Manual/CornacchiaModified.tst
