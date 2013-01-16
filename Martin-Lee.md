@@ -1,8 +1,8 @@
 # 'Missing' (?) commits for Author: 'Martin Lee' 
 <table>
-<tr><td>2011-11-18 17:41:42 +0100</td><td>added heuristic for sparse lifting and updated tests</td><td>d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb</td></tr>
-<tr><td>2011-11-24 14:35:53 +0100</td><td>replacing MP_INT by mpz_t</td><td>27ab3a89e2a32d8da556af585282aac8b60c2f31</td></tr>
-<tr><td>2011-11-24 14:36:22 +0100</td><td>replacing MP_INT by mpz_t (kernel part)</td><td>379e1bd1ab181435ee0bda4082a0cbdcb0d6c621</td></tr>
+<tr><td>2011-11-18 17:41:42 +0100</td><td>added heuristic for sparse lifting and updated tests</td><td>#d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb</td></tr>
+<tr><td>2011-11-24 14:35:53 +0100</td><td>replacing MP_INT by mpz_t</td><td>[27ab3a89e2a32d8da556af585282aac8b60c2f31]</td></tr>
+<tr><td>2011-11-24 14:36:22 +0100</td><td>replacing MP_INT by mpz_t (kernel part)</td><td>[[379e1bd1ab181435ee0bda4082a0cbdcb0d6c621]]</td></tr>
 <tr><td>2011-11-29 14:33:18 +0100</td><td>modified some helper functions and removed unneccessary inclusion of config.h</td><td>f2f04c7f967963369124ed7f5ee6a04647c3950e</td></tr>
 <tr><td>2011-11-29 14:36:04 +0100</td><td>add: code for sparse heuristic lifting a la Lucks/Wang moved: code for other sparse heuristic to facSparseHensel rm: unused function leadingCoeffReconstruction from facFqFactorize.cc</td><td>01811dc6a2e701e17db1e51ac015111d1b1abb91</td></tr>
 <tr><td>2011-12-06 12:02:30 +0100</td><td>chg: sqrfree command now returns also multiplicities by default</td><td>fb4cc20aa8cfa50d21d8a72d909a1832295eaf79</td></tr>
