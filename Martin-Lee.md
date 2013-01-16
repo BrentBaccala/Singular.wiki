@@ -1,4 +1,9 @@
 # 'Missing' (?) commits for Author: 'Martin Lee' 
+d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
+#d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
+[d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb]
+[[d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb]]
+
 <table>
 <tr><td>2011-11-18 17:41:42 +0100</td><td>added heuristic for sparse lifting and updated tests</td><td>#d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb</td></tr>
 <tr><td>2011-11-24 14:35:53 +0100</td><td>replacing MP_INT by mpz_t</td><td>[27ab3a89e2a32d8da556af585282aac8b60c2f31]</td></tr>
