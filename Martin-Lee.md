@@ -1,7 +1,8 @@
 # 'Missing' (?) commits for Author: 'Martin Lee' 
-SHA: Singular/Sources@d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
-SHA: @d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
-SHA: d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
+
+* SHA: Singular/Sources@d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
+* User@SHA ref: Singular@d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
+* SHA: d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb
 
 <table>
 <tr><td>2011-11-18 17:41:42 +0100</td><td>added heuristic for sparse lifting and updated tests</td><td>Singular/Sources@d8fe6652dbf070ea3eede8ae5b29b8c1a4899feb</td></tr>
