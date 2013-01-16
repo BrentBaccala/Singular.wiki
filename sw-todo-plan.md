@@ -1,54 +1,189 @@
-Commits:
-  - many tests fail due to missing commits from master (see [[cherry]])!!!
+# Missing (?) Commits:
+
+ * many tests fail due to missing commits from master (see [[cherry]])!!!
+ 
     * either go through commits (a lot of commits)
     * or for each fail search missing stuff (dengerous!!!)
     
-  = Examples of known failing tests and possibly missing commits:
-  
-  
-  
+ * Examples of known issues which are probably due to missing commits:
+ 
+    * O: "chinrem/extgcd"? Short/paraplan_s.tst, Manual/rationalPointConic.tst: probably due to missing Hans's commits from master: 10912c588c406e6aab9dd2342c3d0c200096cb22 and 4b8a660ce83e9c109ec9eae1f413ab721fea2fd4 (see also paraplanecurves.lib::squareRoot)
+    * O: '// ** SOME_VARIABLE_NAME is already global': e.g. Manual/texmap.tst, Manual/texobj.tst (missing Interpreter update?)
+    * mlee: "primeFactorization"? 125f6587 f25cc9241 ?
+    
+    
     
 
+# Bugs:
+
+## Differences in GB-engine:
+
+ * possibly different degree functions and/or
+ * possibly different option selected
+
+Example tests: 
+
+ 1. Old/res.tst 
+ 1. Old/res2.tst
+ 1. Old/std_test.tst 
+ 1. Old/weight2.tst
+ 1. Old/Zahlen0.tst(also (tranzedental extensions below))
+ 1. Old/Example_3_2_3.tst
+
+## Maps between different rings
+
+ * imap/fetch
+ * map
+ 
+## stuff modifying the ring structure
+ * Groebner walk: currently completely broken 
+   1. Short/frwalk.tst
+ * ringsum 
+   1. Short/ring*.tst
+ * ring.lib
+ * ringlist
+ * introducing a new type for "coeff" ?
+ 
+## integer as coeff
+ * ringtype versus cf->type
+ 
+ 1. minAssZ, ringz, ...
+ 
+## tranzedental extensions (*)
+
+ * what is the "normal form"
+ * when to normalize
+ * general tests
+ 
+ 1. Old/agnes.tst
+ 1. Old/algnorm.tst,...
+ 
+## integer linear algebra
+
+ * qhweight/weights: overflow checks and/or use bigintmat
+ 
+ 1. Short/qhw_s.tst
+ 
+# General
+
+## update libraries
+
+ * ~~needs to be ported from master~~ (Done by O. not easy...)
+ 
+## loading modules/libs
+
+ * needs to be ported from master
+ * needs discussions about standard paths
+ 
+## parallel.lib/signal handling/ssi-links
+
+ * needs to be ported from master
+ 
+## modstd.lib.loc (?),normal.lib,modnormal.lib
+
+ * needs to be based on waitfirst/waitall/parallel.lib (?!)
+ 
+ 
+## Adapt Sage/lmonade (TODO: Burcin?)
+
+ * create a SW package 
+ * use SW (libSingular +....) instead of late libsingular in cython library layer (?)
 
 
-Bugs:
-Differences in GB-engine:
-  - possibly different degree functions
-  and/or
-  - possibly different option selected
-  (Tst/Old/res.tst,Tst/Old/res2.tst, Tst/Old/std_test.tst,
-  Tst/Old/weight2.tst, Tst/Old/Zahlen0.tst(also (*))
-  Tst/Old/Example_3_2_3.tst,
-Maps between different rings
-  - imap/fetch
-  - map
-stuff modifying the ring structure
-  - Groebner walk: currently completely broken (Tst/Short/frwalk.tst)
-  - ringsum (Tst/Short/ring*)
-  - ring.lib
-  - ringlist
-  - introducing a new type for "coeff" ?
-integer as coeff
-  - ringtype versus cf->type
-  (minAssZ, ringz, ...)
-tranzedental extensions (*)
-  - what is the "normal form"
-  - when to normalize
-  - general tests
-  (Tst/Old/agnes.tst, Tst/Old/algnorm.tst,...)
-integer linear algebra
-  - qhweight/weights: overflow checks and/or use bigintmat
-  (Tst/Short/qhw_s.tst)
---------------------------------------------------------
-General
-update libraries
-  - needs to be ported from master, should be easy
-loading modules/libs
-  - needs to be ported from master
-  - needs discussions about standard paths
-parallel.lib/signal handling/ssi-links
-  - needs to be ported from master
-modstd.lib.loc,normal.lib,modnormal.lib
-  - needs to be based on waitfirst/waitall/parallel.lib
+# Currently failing tests (69):
 
+## 'New' probably due to missing commits (see above):
 
+ 1. Manual/CornacchiaModified.tst
+ 1. Manual/Dynamic_modules.tst
+ 1. Manual/KSconvert.tst
+ 1. Manual/Loading_a_library.tst
+ 1. Manual/Miscellaneous_oddities_4.tst
+ 1. Manual/Schoof.tst
+ 1. Manual/Tracing_of_procedures.tst
+ 1. Manual/allprint.tst
+ 1. Manual/bigint_operations.tst
+ 1. Manual/chineseRem.tst
+ 1. Manual/closureFrac.tst
+ 1. Manual/coeffmod.tst
+ 1. Manual/exportto.tst
+ 1. Manual/facFirstShift.tst
+ 1. Manual/facSubWeyl.tst
+ 1. Manual/importfrom.tst
+ 1. Manual/listvar.tst
+ 1. Manual/load.tst
+ 1. Manual/morsesplit.tst
+ 1. Manual/package_declarations.tst
+ 1. Manual/powerpolyX.tst
+ 1. Manual/primefactors.tst
+ 1. Manual/rationalPointConic.tst
+ 1. Manual/texmap.tst
+ 1. Manual/texobj.tst
+ 1. Old/m24si.tst
+ 1. Short/alias.tst
+ 1. Short/bug_tr300.tst
+ 1. Short/bug_tr329.tst
+ 1. Short/bug_tr357.tst
+ 1. Short/ncfactor_example2_7FromMaster_s.tst
+ 1. Short/ncfactor_koepfShift_s.tst
+ 1. Short/ncfactor_koepf_s.tst
+ 1. Short/ncfactor_tsai_s.tst
+ 1. Short/paraplan_s.tst
+ 1. Short/primefactors.tst
+
+ 
+## the rest: 
+
+ 1. Buch/Example_1_9_31.tst
+ 1. BuchDL/Ex_L6.tst
+ 1. BuchDL/Ex_L9.tst
+ 1. Manual/AGcode_Omega.tst
+ 1. Manual/frwalk.tst
+ 1. Manual/intersectZ.tst
+ 1. Manual/minAssZ.tst
+ 1. Manual/multiDegBasis.tst
+ 1. Manual/paraPlaneCurve.tst
+ 1. Manual/primdecZ.tst
+ 1. Manual/primeClosure.tst
+ 1. Manual/radicalZ.tst
+ 1. Manual/syz_BR_PLURAL_BR.tst
+ 1. Manual/testNCfac.tst
+ 1. New/bigints.tst
+ 1. Old/agnes.tst
+ 1. Old/algnorm.tst
+ 1. Old/longalg.tst
+ 1. Old/palg.tst
+ 1. Old/weight2.tst
+ 1. Old/zahlen0.tst
+ 1. Plural/Syz-qso3-q3.tst
+ 1. Plural/doc-std.tst
+ 1. Plural/doc-syz.tst
+ 1. Short/brnoeth_s.tst
+ 1. Short/equising_s.tst
+ 1. Short/gcdp_s.tst
+ 1. Short/imap.tst
+ 1. Short/ncfactor_example_all_procedures_s.tst
+ 1. Short/ncfactor_inhomog_s.tst
+ 1. Short/rInit.tst
+ 1. Short/ringmod2m.tst
+ 1. Short/ringz.tst
+ 
+## There are some tests failing randomly already in master:
+
+ 1. Manual/normalToricRingFromBinomials.tst
+ 
+## Some tests may fail together with normaliz 2.8:
+
+ 1. Manual/diagInvariants.tst
+ 1. Manual/ehrhartRing.tst
+ 1. Manual/exportNuminvs.tst 
+ 1. Manual/finiteDiagInvariants.tst
+ 1. Manual/intclMonIdeal.tst
+ 1. Manual/intclToricRing.tst
+ 1. Manual/intersectionValRingIdeals.tst
+ 1. Manual/intersectionValRings.tst
+ 1. Manual/normalToricRing.tst
+ 1. Manual/normaliz.tst
+ 1. Manual/readNmzData.tst
+ 1. Manual/showNuminvs.tst
+ 1. Manual/torusInvariants.tst

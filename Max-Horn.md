@@ -1,5 +1,7 @@
 # 'Missing' (?) commits for Author: 'Max Horn' 
 
+TODO: O.
+
 * 2013-01-08 23:28:56 +0100, <a href="https://github.com/Singular/Sources/commit/84c108f09fcbf21365c23ab235639653f74867e3}Replace --no-{rtti,exceptions} by -fno-{rtti,exceptions">84c108f09fcbf21365c23ab235639653f74867e3}Replace --no-{rtti,exceptions} by -fno-{rtti,exceptions</a>: 
 * 2013-01-08 23:50:39 +0100, <a href="https://github.com/Singular/Sources/commit/039a51b3aa3c77c2b7bae73d24de8521df45aed2">039a51b3aa3c77c2b7bae73d24de8521df45aed2</a>: Silence some warnings about statements without effect
 * 2013-01-08 23:52:40 +0100, <a href="https://github.com/Singular/Sources/commit/e81516f702778f7c02045f90e5fe70a7add4e092">e81516f702778f7c02045f90e5fe70a7add4e092</a>: Fix spelling: "MacOS X" -> "Mac OS X"
