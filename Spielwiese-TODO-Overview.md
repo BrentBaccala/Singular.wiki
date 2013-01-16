@@ -8,8 +8,12 @@
  * Examples of known issues which are probably due to missing commits:
  
     * O: "chinrem/extgcd"? Short/paraplan_s.tst, Manual/rationalPointConic.tst: probably due to missing Hans's commits from master: 10912c588c406e6aab9dd2342c3d0c200096cb22 and 4b8a660ce83e9c109ec9eae1f413ab721fea2fd4 (see also paraplanecurves.lib::squareRoot)
-    * O: '// ** SOME_VARIABLE_NAME is already global': e.g. Manual/texmap.tst, Manual/texobj.tst (missing Interpreter update?)
-    * mlee: "primeFactorization"? 125f6587 f25cc9241 ?
+    * O: missing Interpreter update: '// ** SOME_VARIABLE_NAME is already global': see Manual/{allprint.tst,texobj.tst,closureFrac.tst,KSconvert.tst,texmap.tst,morsesplit.tst}
+    * O: missing Interpreter update: different indentation output during package/variables listing (e.g. Manual/{Dynamic_modules,Loading_a_library,Miscellaneous_oddities_4,exportto,importfrom,listvar,load,package_declarations}.tst)
+    * mlee: "primeFactorization"? 125f6587 f25cc9241 see: Short/bug_tr357.tst?
+    * Manual/testNCfac.tst ?
+    * Old/m24si.tst (*dump* output difference, also links?)
+    * Alias: Short/alias.tst
     
     
     
@@ -22,13 +26,10 @@
  * possibly different option selected
 
 Example tests: 
-
- 1. Old/res.tst 
- 1. Old/res2.tst
- 1. Old/std_test.tst 
+ 1. Manual/Tracing_of_procedures.tst (!)
  1. Old/weight2.tst
- 1. Old/Zahlen0.tst(also (tranzedental extensions below))
- 1. Old/Example_3_2_3.tst
+ 
+ 1. ~~Old/res.tst, Old/res2.tst, Old/std_test.tst, Old/Example_3_2_3.tst~~ (fixed already) 
 
 ## Maps between different rings
 
@@ -36,8 +37,10 @@ Example tests:
  * map
  
 ## stuff modifying the ring structure
+
  * Groebner walk: currently completely broken 
-   1. Short/frwalk.tst
+   1. Manual/frwalk.tst
+
  * ringsum 
    1. Short/ring*.tst
  * ring.lib
@@ -49,20 +52,29 @@ Example tests:
  
  1. minAssZ, ringz, ...
  
-## tranzedental extensions (*)
+## tranzedental/algebraic extensions
 
  * what is the "normal form"
  * when to normalize
  * general tests
  
+see also: [[Remaining failing tests with SW]]
+ 
  1. Old/agnes.tst
  1. Old/algnorm.tst,...
+ 1. Old/Zahlen0.tst
  
 ## integer linear algebra
 
  * qhweight/weights: overflow checks and/or use bigintmat
  
  1. Short/qhw_s.tst
+ 
+ 
+## Check Python-related stuff (TODO: A.Dreyer?)
+ 1. pyobject*
+ 1. polybori*
+ 
  
 # General
 
@@ -139,7 +151,7 @@ Example tests:
  
 
  1. Buch/Example_1_9_31.tst
- 1. BuchDL/Ex_L6.tst
+ 1. BuchDL/Ex_L6.tst (update the test for SW and regenerate. easy todo!)
  1. BuchDL/Ex_L9.tst
  1. Manual/AGcode_Omega.tst
  1. Manual/frwalk.tst
@@ -175,6 +187,13 @@ Example tests:
 ## There are some tests failing randomly already in master:
 
  1. Manual/normalToricRingFromBinomials.tst
+ 1. Manual/primeClosure.tst (TODO: Janko???)
+ 
+### Or on 32 bit machine 
+ 1. Eliminations (order of output elements)
+ 
+#### On flammo:
+ 1. wrong instructions 'random mod'? see issue #? 
  
 ## Some tests may fail together with normaliz 2.8:
 
