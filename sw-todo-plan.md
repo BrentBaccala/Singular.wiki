@@ -92,7 +92,6 @@ Example tests:
 
 # Currently failing tests (69):
 
- * see also [[Remaining failing tests with SW]] for an older list for additional details
 
 ## 'New' probably due to missing commits (see above):
 
@@ -135,6 +134,9 @@ Example tests:
 
  
 ## the rest: 
+
+ * see also [[Remaining failing tests with SW]] for an older list (with additional details?)
+ 
 
  1. Buch/Example_1_9_31.tst
  1. BuchDL/Ex_L6.tst
