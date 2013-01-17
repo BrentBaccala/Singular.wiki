@@ -1,12 +1,12 @@
 # 'Missing' (?) commits for Author: 'Andreas Steenpass' 
 
-* 2012-01-09 11:53:54 +0100, <a href="https://github.com/Singular/Sources/commit/2144d30ba54d607307c3c7e5735a1e905e4c38b8">2144d30ba54d607307c3c7e5735a1e905e4c38b8</a>: fix bug in symodstd.lib
-* 2012-05-23 16:44:02 +0200, <a href="https://github.com/Singular/Sources/commit/2bdcaee13422a7ec7d950e5652db9d46e1f104ba">2bdcaee13422a7ec7d950e5652db9d46e1f104ba</a>: fix: recursive close() for ssi forks
-* 2012-06-11 09:39:45 +0200, <a href="https://github.com/Singular/Sources/commit/4e67745913f08cbbd8f2e217de73364dd020d361}fix: Singular/minpoly.{cc|h">4e67745913f08cbbd8f2e217de73364dd020d361}fix: Singular/minpoly.{cc|h</a>: 
-* 2012-06-26 12:10:15 +0200, <a href="https://github.com/Singular/Sources/commit/e18c9a7777b6003b3c7a2d2dd4acf85ec71473c1">e18c9a7777b6003b3c7a2d2dd4acf85ec71473c1</a>: chg: do not sleep when closing ssi:connect links
-* 2012-07-02 11:34:43 +0200, <a href="https://github.com/Singular/Sources/commit/af5fc0de846dd195539bf0614e89c4c8728dfbc8">af5fc0de846dd195539bf0614e89c4c8728dfbc8</a>: chg: set buffer size for input/output to 4096 bytes
-* 2013-01-09 12:27:34 +0100, <a href="https://github.com/Singular/Sources/commit/46a6eac554c61c2c723f4937120b4b3940dfc71c">46a6eac554c61c2c723f4937120b4b3940dfc71c</a>: fix: heuristically choose correct function for minors
-* 2013-01-09 12:39:10 +0100, <a href="https://github.com/Singular/Sources/commit/34c1d5fd95e78a8c16a3bc7fb321ab838592bce8">34c1d5fd95e78a8c16a3bc7fb321ab838592bce8</a>: add: idKeepFirstK() in ideals.cc
-* 2013-01-09 15:25:33 +0100, <a href="https://github.com/Singular/Sources/commit/4eee19657b60c369343966c3dd5fbe1975c7995f">4eee19657b60c369343966c3dd5fbe1975c7995f</a>: chg: rewrite idDelEquals based on qsort()
-* 2013-01-09 16:12:24 +0100, <a href="https://github.com/Singular/Sources/commit/9c5d677ded9bb8484acf3db0febca77542b07452">9c5d677ded9bb8484acf3db0febca77542b07452</a>: chg: incorporate some suggestions by Hans
+ 1. 2012-01-09 11:53:54 +0100, <a href="https://github.com/Singular/Sources/commit/2144d30ba54d607307c3c7e5735a1e905e4c38b8">2144d30ba54d607307c3c7e5735a1e905e4c38b8</a>: fix bug in symodstd.lib
+ 1. 2012-05-23 16:44:02 +0200, <a href="https://github.com/Singular/Sources/commit/2bdcaee13422a7ec7d950e5652db9d46e1f104ba">2bdcaee13422a7ec7d950e5652db9d46e1f104ba</a>: fix: recursive close() for ssi forks
+ 1. 2012-06-11 09:39:45 +0200, <a href="https://github.com/Singular/Sources/commit/4e67745913f08cbbd8f2e217de73364dd020d361}fix: Singular/minpoly.{cc|h">4e67745913f08cbbd8f2e217de73364dd020d361}fix: Singular/minpoly.{cc|h</a>: 
+ 1. 2012-06-26 12:10:15 +0200, <a href="https://github.com/Singular/Sources/commit/e18c9a7777b6003b3c7a2d2dd4acf85ec71473c1">e18c9a7777b6003b3c7a2d2dd4acf85ec71473c1</a>: chg: do not sleep when closing ssi:connect links
+ 1. 2012-07-02 11:34:43 +0200, <a href="https://github.com/Singular/Sources/commit/af5fc0de846dd195539bf0614e89c4c8728dfbc8">af5fc0de846dd195539bf0614e89c4c8728dfbc8</a>: chg: set buffer size for input/output to 4096 bytes
+ 1. 2013-01-09 12:27:34 +0100, <a href="https://github.com/Singular/Sources/commit/46a6eac554c61c2c723f4937120b4b3940dfc71c">46a6eac554c61c2c723f4937120b4b3940dfc71c</a>: fix: heuristically choose correct function for minors
+ 1. 2013-01-09 12:39:10 +0100, <a href="https://github.com/Singular/Sources/commit/34c1d5fd95e78a8c16a3bc7fb321ab838592bce8">34c1d5fd95e78a8c16a3bc7fb321ab838592bce8</a>: add: idKeepFirstK() in ideals.cc
+ 1. 2013-01-09 15:25:33 +0100, <a href="https://github.com/Singular/Sources/commit/4eee19657b60c369343966c3dd5fbe1975c7995f">4eee19657b60c369343966c3dd5fbe1975c7995f</a>: chg: rewrite idDelEquals based on qsort()
+ 1. 2013-01-09 16:12:24 +0100, <a href="https://github.com/Singular/Sources/commit/9c5d677ded9bb8484acf3db0febca77542b07452">9c5d677ded9bb8484acf3db0febca77542b07452</a>: chg: incorporate some suggestions by Hans
 
