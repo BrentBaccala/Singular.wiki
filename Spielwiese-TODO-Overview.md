@@ -1,4 +1,3 @@
-
 ## Missing (?) Commits:
 
  * many tests fail due to missing commits from master (see [[cherry]])!!!
@@ -17,6 +16,10 @@
    1. mlee: ebf3a465 "primeFactorization"?  see: Manual/primefactors.tst
    1. mlee: f25cc9241 seems to affect option handling
    1. mlee: 125f6587 see Short/bug_tr300.tst
+   1. the following bug has been fixed in master but not in SW:
+> ring r = integer,(x),dp;
+> ideal i=0;
+> qring q=i; // segfault !
 
 # Bugs:
 
