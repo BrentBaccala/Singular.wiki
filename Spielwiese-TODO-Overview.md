@@ -1,5 +1,4 @@
 
-
 ## Missing (?) Commits:
 
  * many tests fail due to missing commits from master (see [[cherry]])!!!
@@ -49,7 +48,7 @@ Example tests:
  * introducing a new type for "coeff" ?
  
 ## integer as coeff
- * ringtype versus cf->type
+ * ringtype versus cf->type (mlee: currently looking at it)
  
  1. minAssZ, ringz, ...
  
