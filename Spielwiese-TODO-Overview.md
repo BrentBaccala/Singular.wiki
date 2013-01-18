@@ -66,9 +66,9 @@ see also: [[Remaining failing tests with SW]]
  
 ## integer linear algebra
 
- * qhweight/weights: overflow checks and/or use bigintmat
+ * qhweight/weights: overflow checks and/or use bigintmat 
  
- 1. Short/qhw_s.tst
+ 1. Short/qhw_s.tst (mlee: seems to fail only on 32-bit now)
  
  
 ## Check Python-related stuff (TODO: A.Dreyer?)
