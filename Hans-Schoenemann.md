@@ -3,7 +3,7 @@
  1. 2011-11-10 13:18:42 +0100, <a href="https://github.com/Singular/Sources/commit/77206088d3a3bf8ed8f5d8e5682f4a190358ca16">77206088d3a3bf8ed8f5d8e5682f4a190358ca16</a>: fix: tr #385 - does not apply: different implementation
  1. 2011-11-10 13:25:15 +0100, <a href="https://github.com/Singular/Sources/commit/0014bf5042c6ba1ffb6123fe48e10ba694162223">0014bf5042c6ba1ffb6123fe48e10ba694162223</a>: fix: tr. #386 - random.lib: fixed
  1. 2011-11-11 17:52:53 +0100, <a href="https://github.com/Singular/Sources/commit/f25cc9241493b00a88c07421a8bfc53f652c7dca">f25cc9241493b00a88c07421a8bfc53f652c7dca</a>: fix #383 - primdec.lib: fixed
- 1. 2011-11-14 11:51:29 +0100, <a href="https://github.com/Singular/Sources/commit/9593693f5997e5b2642c1277fdae5c3122869274">9593693f5997e5b2642c1277fdae5c3122869274</a>: fix: warning for option chnges does not work for libsingular
+ 1. 2011-11-14 11:51:29 +0100, <a href="https://github.com/Singular/Sources/commit/9593693f5997e5b2642c1277fdae5c3122869274">9593693f5997e5b2642c1277fdae5c3122869274</a>: fix: warning for option chnges does not work for libsingular - done
  1. 2011-11-16 16:00:01 +0100, <a href="https://github.com/Singular/Sources/commit/16c0f1a4e0499b92676824701f060e32572f7aa4">16c0f1a4e0499b92676824701f060e32572f7aa4</a>: add: names(int level) added
  1. 2011-11-16 17:44:47 +0100, <a href="https://github.com/Singular/Sources/commit/b040f30972935394427879f96e75b0b4e747dfab">b040f30972935394427879f96e75b0b4e747dfab</a>: add: option(noredefine) also for export
  1. 2011-11-17 16:10:14 +0100, <a href="https://github.com/Singular/Sources/commit/6ec9b20597da0d88d70490d331055cf323e684a8">6ec9b20597da0d88d70490d331055cf323e684a8</a>: add: add lists.h to libsingular.h
