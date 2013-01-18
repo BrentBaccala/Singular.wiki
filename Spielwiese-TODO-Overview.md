@@ -48,7 +48,7 @@ Example tests:
  * introducing a new type for "coeff" ?
  
 ## integer as coeff
- * ringtype versus cf->type (mlee: currently looking at it)
+ * ~~ringtype versus cf->type~~ mlee: got rid of ringtype
  
  1. minAssZ, ringz, ...
  
