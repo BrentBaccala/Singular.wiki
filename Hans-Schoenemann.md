@@ -7,7 +7,7 @@
  1. 2011-11-16 16:00:01 +0100, <a href="https://github.com/Singular/Sources/commit/16c0f1a4e0499b92676824701f060e32572f7aa4">16c0f1a4e0499b92676824701f060e32572f7aa4</a>: add: names(int level) added
  1. 2011-11-16 17:44:47 +0100, <a href="https://github.com/Singular/Sources/commit/b040f30972935394427879f96e75b0b4e747dfab">b040f30972935394427879f96e75b0b4e747dfab</a>: add: option(noredefine) also for export - done
  1. 2011-11-17 16:10:14 +0100, <a href="https://github.com/Singular/Sources/commit/6ec9b20597da0d88d70490d331055cf323e684a8">6ec9b20597da0d88d70490d331055cf323e684a8</a>: add: add lists.h to libsingular.h
- 1. 2011-11-18 14:34:35 +0100, <a href="https://github.com/Singular/Sources/commit/c72e4e8867fdf449e670e87dc658c3721387870e">c72e4e8867fdf449e670e87dc658c3721387870e</a>: fix: use currRing instead of currRingHdl, if possible
+ 1. 2011-11-18 14:34:35 +0100, <a href="https://github.com/Singular/Sources/commit/c72e4e8867fdf449e670e87dc658c3721387870e">c72e4e8867fdf449e670e87dc658c3721387870e</a>: fix: use currRing instead of currRingHdl, if possible - fixed
  1. 2011-11-23 17:39:55 +0100, <a href="https://github.com/Singular/Sources/commit/de0e726a83edcc28132208a44698da3b8efe6f56">de0e726a83edcc28132208a44698da3b8efe6f56</a>: add: simple semaphores for testing with fork
  1. 2011-11-25 14:36:47 +0100, <a href="https://github.com/Singular/Sources/commit/4439a4f9539d1ad4cd0a008ccfce4b8b4a0146f1">4439a4f9539d1ad4cd0a008ccfce4b8b4a0146f1</a>: port: solaris does not like local structs
  1. 2011-11-28 11:07:35 +0100, <a href="https://github.com/Singular/Sources/commit/cc36533a6fa77c56d775732a97dc571a6d69db94">cc36533a6fa77c56d775732a97dc571a6d69db94</a>: changed: tst for lib modstd.lib
