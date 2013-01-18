@@ -1,6 +1,6 @@
 # 'Missing' (?) commits for Author: 'Hans Schoenemann' 
 
- 1. 2011-11-10 13:18:42 +0100, <a href="https://github.com/Singular/Sources/commit/77206088d3a3bf8ed8f5d8e5682f4a190358ca16">77206088d3a3bf8ed8f5d8e5682f4a190358ca16</a>: fix: tr #385
+ 1. 2011-11-10 13:18:42 +0100, <a href="https://github.com/Singular/Sources/commit/77206088d3a3bf8ed8f5d8e5682f4a190358ca16">77206088d3a3bf8ed8f5d8e5682f4a190358ca16</a>: fix: tr #385 - does not apply: different implementation
  1. 2011-11-10 13:25:15 +0100, <a href="https://github.com/Singular/Sources/commit/0014bf5042c6ba1ffb6123fe48e10ba694162223">0014bf5042c6ba1ffb6123fe48e10ba694162223</a>: fix: tr. #386
  1. 2011-11-11 17:52:53 +0100, <a href="https://github.com/Singular/Sources/commit/f25cc9241493b00a88c07421a8bfc53f652c7dca">f25cc9241493b00a88c07421a8bfc53f652c7dca</a>: fix #383
  1. 2011-11-14 11:51:29 +0100, <a href="https://github.com/Singular/Sources/commit/9593693f5997e5b2642c1277fdae5c3122869274">9593693f5997e5b2642c1277fdae5c3122869274</a>: fix: warning for option chnges does not work for libsingular
