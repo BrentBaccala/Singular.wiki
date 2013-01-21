@@ -1,7 +1,6 @@
 ## Missing (?) Commits:
 
  * many tests fail due to missing commits from master (see [[cherry]])!!!
- 
     * either go through commits (a lot of commits)
     * or for each fail search missing stuff (dengerous!!!)
  * Examples of known issues which are probably due to missing commits:
@@ -20,7 +19,6 @@
 # Bugs:
 
 ## Differences in GB-engine:
-
  * possibly different degree functions and/or
  * possibly different option selected
 
@@ -31,15 +29,12 @@ Example tests:
  1. ~~Old/res.tst, Old/res2.tst, Old/std_test.tst, Old/Example_3_2_3.tst~~ (fixed already) 
 
 ## Maps between different rings
-
  * imap/fetch
  * map
  
 ## stuff modifying the ring structure
-
  * Groebner walk: currently completely broken 
    1. Manual/frwalk.tst
-
  * ringsum 
    1. Short/ring*.tst
  * ring.lib
@@ -47,8 +42,7 @@ Example tests:
  * introducing a new type for "coeff" ?
  
 ## integer as coeff
- * ~~ringtype versus cf->type~~ mlee: got rid of ringtype
- 
+ * ~~ringtype versus cf->type~~ mlee: got rid of ringtype 
  1. minAssZ, ringz, ...
  
 ## tranzedental/algebraic extensions
@@ -192,8 +186,8 @@ see also: [[Remaining failing tests with SW]]
  1. Eliminations (order of output elements)
  
 #### On flammo:
- 1. wrong instructions 'random mod'? see issue #? 
- 
+ 1. wrong instructions 'random mod'? see issue #236 (Manual/Cornacchia.tst Manual/CornacchiaModified.tst Manual/ShanksMestre.tst Manual/ellipticAllPoints.tst Manual/ellipticRandomCurve.tst Manual/ellipticRandomPoint.tst Manual/factorLenstraECM.tst Manual/rootsModp.tst Manual/squareRoot.tst)
+
 ## Some tests may fail together with normaliz 2.8:
 
  1. Manual/diagInvariants.tst
