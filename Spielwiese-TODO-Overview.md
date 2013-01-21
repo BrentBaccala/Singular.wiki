@@ -184,9 +184,11 @@ see also: [[Remaining failing tests with SW]]
  
 ### Or on 32 bit machine 
  1. Eliminations (order of output elements)
+    * Manual/Elimination.tst, Old/m8ex.tst 
  
 #### On flammo:
- 1. wrong instructions 'random mod'? see issue (https://github.com/Singular/Sources/pull/236) (Manual/Cornacchia.tst Manual/CornacchiaModified.tst Manual/ShanksMestre.tst Manual/ellipticAllPoints.tst Manual/ellipticRandomCurve.tst Manual/ellipticRandomPoint.tst Manual/factorLenstraECM.tst Manual/rootsModp.tst Manual/squareRoot.tst)
+ 1. wrong instructions 'random mod'? see the comments to (https://github.com/Singular/Sources/pull/236)
+    * (Manual/Cornacchia.tst Manual/CornacchiaModified.tst Manual/ShanksMestre.tst Manual/ellipticAllPoints.tst Manual/ellipticRandomCurve.tst Manual/ellipticRandomPoint.tst Manual/factorLenstraECM.tst Manual/rootsModp.tst Manual/squareRoot.tst)
 
 ## Some tests may fail together with normaliz 2.8:
 
