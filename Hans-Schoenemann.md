@@ -23,7 +23,7 @@
  1. 2011-12-07 17:22:26 +0100, <a href="https://github.com/Singular/Sources/commit/96ff550ada6ec4b8ec134c67511912ef7e5ad936">96ff550ada6ec4b8ec134c67511912ef7e5ad936</a>: add: test for tr. #387
  1. 2011-12-12 10:07:12 +0100, <a href="https://github.com/Singular/Sources/commit/5924b013a7e2bb9ebb1c3b31ca270ce2804e86a5">5924b013a7e2bb9ebb1c3b31ca270ce2804e86a5</a>: fix from tr. 395 (jdemeyer) - does not apply: makefile
  1. 2011-12-12 11:34:12 +0100, <a href="https://github.com/Singular/Sources/commit/3b874705bcab3d77d6874baed2065f3d67ce5e4f">3b874705bcab3d77d6874baed2065f3d67ce5e4f</a>: chg: change omAlloc policy: OM_DEFAULT_PAGES_PER_REGION to 512 (2 MB) - done
- 1. 2011-12-12 17:19:51 +0100, <a href="https://github.com/Singular/Sources/commit/25fa73f907f14b4e91fa8b165d93272f8955e72f">25fa73f907f14b4e91fa8b165d93272f8955e72f</a>: fix: better debug messges for option(warn)
+ 1. 2011-12-12 17:19:51 +0100, <a href="https://github.com/Singular/Sources/commit/25fa73f907f14b4e91fa8b165d93272f8955e72f">25fa73f907f14b4e91fa8b165d93272f8955e72f</a>: fix: better debug messges for option(warn) - fixed
  1. 2011-12-14 15:41:25 +0100, <a href="https://github.com/Singular/Sources/commit/ab1d58cf9712b2f7472f3e68c3bdba5d6dce9eb8">ab1d58cf9712b2f7472f3e68c3bdba5d6dce9eb8</a>: add: more debug messages for kDebugPrint
  1. 2011-12-14 15:57:00 +0100, <a href="https://github.com/Singular/Sources/commit/6c5e841008e970f782fd241f256a7e6ff8dada9b">6c5e841008e970f782fd241f256a7e6ff8dada9b</a>: fix: more fixes for kDebugPrint
  1. 2011-12-14 16:06:33 +0100, <a href="https://github.com/Singular/Sources/commit/619857208583893749792f2edf77b40de036076c">619857208583893749792f2edf77b40de036076c</a>: fix: more fixes for kDebugPrint
