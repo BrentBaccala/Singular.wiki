@@ -5,7 +5,6 @@
     * either go through commits (a lot of commits)
     * or for each fail search missing stuff (dengerous!!!)
  * Examples of known issues which are probably due to missing commits:
- 
    1. Manual/testNCfac.tst ?
    1. O: dump/read/write* output difference: Old/m24si.tst 
    1. missing aliases? Short/alias.tst
