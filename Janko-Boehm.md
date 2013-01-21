@@ -1,14 +1,7 @@
 # 'Missing' (?) commits for Author: 'Janko Boehm' 
+
  1. 2012-02-24 17:29:22 +0100,<a href="https://github.com/Singular/Sources/commit/109f7cf47030b9dfc0b51ffe797592f098f07acb">109f7cf</a>:'new: divisors.lib'(Singular/LIB/divisors.lib)
-
- 1. 2012-03-12 13:16:28 +0100,<a href="https://github.com/Singular/Sources/commit/7a55de47bf3d923754631bbac9ac5b2797555fdb">7a55de4</a>:'new: print routine for divisors and overload for +'(Singular/LIB/divisors.lib)
-
- 1. 2012-03-06 17:46:26 +0100,<a href="https://github.com/Singular/Sources/commit/a797d21c42cefbd64098faf7612c8ef4df56b7a5">a797d21</a>:'chg: revised version of divisor.lib fix: transferring cones/polytopes between singular and polymake new: more caching of results in gfan::ZCones'(Singular/LIB/divisors.lib callgfanlib/bbcone.cc callpolymake/polymake.cc gfanlib/gfanlib_polyhedralfan.cpp gfanlib/gfanlib_zcone.cpp)
-
- 1. 2012-03-05 15:27:45 +0100,<a href="https://github.com/Singular/Sources/commit/c89f9bc0ba2401d2919d4e5e44d4ddce99301189">c89f9bc</a>:'fix: visual, ZCone2PMCone'(callpolymake/polymake.cc)
-
  1. 2012-02-24 17:46:21 +0100,<a href="https://github.com/Singular/Sources/commit/ef8628503a95ebd3d5fcf0959c38392e955c5616">ef86285</a>:'minor changes'(Singular/LIB/divisors.lib)
-
    * 2012-10-04 20:00:57 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/f7a3f2c3bd5758d1e77832d52f4959f79e8c7768">f7a3f2c</a> (libpolys/polys/monomials/p_polys.cc libpolys/polys/monomials/p_polys.h) : Minor changes to p_Lcm for (module) monomials
    * 2012-05-23 17:42:26 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/5998134399af73455bd45b86419f1c2d580ea52d">5998134</a> (Singular/attrib.cc Singular/attrib.h libpolys/polys/monomials/p_polys.cc libpolys/polys/monomials/p_polys.h libpolys/polys/monomials/ring.cc libpolys/polys/simpleideals.cc libpolys/polys/simpleideals.h) : minor changes/improvements
    * 2012-03-16 21:31:18 +0100,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/da5d77927205b9034ed31fba754cd3988b932fd5">da5d779</a> (Singular/iparith.cc libpolys/coeffs/coeffs.h libpolys/coeffs/ffields.cc libpolys/coeffs/numbers.cc libpolys/polys/OBSOLETE_pInitContent.cc libpolys/polys/coeffrings.h libpolys/polys/ext_fields/algext.cc libpolys/polys/ext_fields/transext.cc) : minor changes to ParDeg
@@ -28,4 +21,7 @@
    * 2010-05-05 16:42:53 +0200,Martin Lee,<a href="https://github.com/Singular/Sources/commit/d0a51ee4394b5f223004bd691b3fd91403cea0a1">d0a51ee</a> (coeffs/coeffs.h coeffs/ffields.cc) : more changes to ffields.cc and coeffs.h
    * 2010-04-29 17:03:48 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/8ea2cce76d812f0c4a33b09daee53209b4038399">8ea2cce</a> (.gitignore coeffs/shortfl.cc) : Minor changes
    * 2010-04-29 13:41:58 +0200,Frank Seelisch,<a href="https://github.com/Singular/Sources/commit/14b11bba0b33b67ddc0e94233db4a7517190715e">14b11bb</a> (coeffs/numbers.cc coeffs/rmodulo2m.cc coeffs/rmodulo2m.h coeffs/rmodulon.cc coeffs/rmodulon.h) : more changes for Z/n and Z/2^m
+ 1. 2012-03-05 15:27:45 +0100,<a href="https://github.com/Singular/Sources/commit/c89f9bc0ba2401d2919d4e5e44d4ddce99301189">c89f9bc</a>:'fix: visual, ZCone2PMCone'(callpolymake/polymake.cc)
+ 1. 2012-03-06 17:46:26 +0100,<a href="https://github.com/Singular/Sources/commit/a797d21c42cefbd64098faf7612c8ef4df56b7a5">a797d21</a>:'chg: revised version of divisor.lib fix: transferring cones/polytopes between singular and polymake new: more caching of results in gfan::ZCones'(Singular/LIB/divisors.lib callgfanlib/bbcone.cc callpolymake/polymake.cc gfanlib/gfanlib_polyhedralfan.cpp gfanlib/gfanlib_zcone.cpp)
+ 1. 2012-03-12 13:16:28 +0100,<a href="https://github.com/Singular/Sources/commit/7a55de47bf3d923754631bbac9ac5b2797555fdb">7a55de4</a>:'new: print routine for divisors and overload for +'(Singular/LIB/divisors.lib)
 
