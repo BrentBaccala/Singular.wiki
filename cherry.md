@@ -27,6 +27,12 @@ Yue Ren
 
 > $ cat pp | xargs -n 1 git log -1 '--pretty=format:%an[%ai]{%H}%s%n' | sort > llll
 
+Here is a list of authored suspicious commits for the following status:
+* MASTER: 43c95fa69f2ee9749253da3d6c774754bbe2bb08
+* SW_HEAD: 1f1fb0ae2d0228deb0e78489ca037165df05672b 
+(splitting commit between MASTER and SW: f7aa39526897f0cb0f803b96ad0f1bd33c6f27f6)
+
+
 * [[Adrian-Popescu]]
 * [[Alexander-Dreyer]]
 * [[Andreas-Steenpass]]
