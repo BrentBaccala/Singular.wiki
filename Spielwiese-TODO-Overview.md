@@ -186,7 +186,7 @@ see also: [[Remaining failing tests with SW]]
  1. Eliminations (order of output elements)
  
 #### On flammo:
- 1. wrong instructions 'random mod'? see issue #236 (Manual/Cornacchia.tst Manual/CornacchiaModified.tst Manual/ShanksMestre.tst Manual/ellipticAllPoints.tst Manual/ellipticRandomCurve.tst Manual/ellipticRandomPoint.tst Manual/factorLenstraECM.tst Manual/rootsModp.tst Manual/squareRoot.tst)
+ 1. wrong instructions 'random mod'? see issue (https://github.com/Singular/Sources/pull/236) (Manual/Cornacchia.tst Manual/CornacchiaModified.tst Manual/ShanksMestre.tst Manual/ellipticAllPoints.tst Manual/ellipticRandomCurve.tst Manual/ellipticRandomPoint.tst Manual/factorLenstraECM.tst Manual/rootsModp.tst Manual/squareRoot.tst)
 
 ## Some tests may fail together with normaliz 2.8:
 
