@@ -18,7 +18,7 @@
  1. 2011-11-30 15:10:36 +0100, <a href="https://github.com/Singular/Sources/commit/10cf7962632c2143007241093194027f521d8db8">10cf7962632c2143007241093194027f521d8db8</a>: chg: changed more tests according to new (fixed)  sqrfree
  1. 2011-11-30 20:08:14 +0100, <a href="https://github.com/Singular/Sources/commit/3a68c6ae28519a53caa7b529d6228fa760fda516">3a68c6ae28519a53caa7b529d6228fa760fda516</a>: fix: sleftv::Eval needs to know CMD_M/CMD_1/ etc. - fixed
  1. 2011-12-02 11:40:59 +0100, <a href="https://github.com/Singular/Sources/commit/b57a428d311959de87355d9f3481ea2990afa6d7">b57a428d311959de87355d9f3481ea2990afa6d7</a>: add: realclassify.lib as experimental library
- 1. 2011-12-02 17:19:23 +0100, <a href="https://github.com/Singular/Sources/commit/0a1eefa38283e41261d37923fbe962761ebc7356">0a1eefa38283e41261d37923fbe962761ebc7356</a>: cleanup: rule for RING_DECL_LIST moved to table.h
+ 1. 2011-12-02 17:19:23 +0100, <a href="https://github.com/Singular/Sources/commit/0a1eefa38283e41261d37923fbe962761ebc7356">0a1eefa38283e41261d37923fbe962761ebc7356</a>: cleanup: rule for RING_DECL_LIST moved to table.h - fixed
  1. 2011-12-07 14:03:16 +0100, <a href="https://github.com/Singular/Sources/commit/03695c7709a90d63b41166a1225cffc20866203e">03695c7709a90d63b41166a1225cffc20866203e</a>: fix: bug in memeroy management of mpr_base.cc - fixed
  1. 2011-12-07 17:22:26 +0100, <a href="https://github.com/Singular/Sources/commit/96ff550ada6ec4b8ec134c67511912ef7e5ad936">96ff550ada6ec4b8ec134c67511912ef7e5ad936</a>: add: test for tr. #387
  1. 2011-12-12 10:07:12 +0100, <a href="https://github.com/Singular/Sources/commit/5924b013a7e2bb9ebb1c3b31ca270ce2804e86a5">5924b013a7e2bb9ebb1c3b31ca270ce2804e86a5</a>: fix from tr. 395 (jdemeyer) - does not apply: makefile
