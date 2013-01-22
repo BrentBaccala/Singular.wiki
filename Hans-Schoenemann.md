@@ -2782,7 +2782,7 @@
  1. 2012-05-09 19:00:48 +0200,<a href="https://github.com/Singular/Sources/commit/79c0930d3c1c1f3b0335e0a96fbabc124fdde450">79c0930</a>:'fix: path for cddlib header'(gfanlib/gfanlib_zcone.cpp)
  1. 2012-05-10 10:53:13 +0200,<a href="https://github.com/Singular/Sources/commit/085ce814ff0d2275d380428fc8c87f0d76fbb9a3">085ce81</a>:'fix: gfan merge'(callgfanlib/bbfan.cc doc/COPYING.texi doc/NEWS.texi)
  1. 2012-05-10 10:57:39 +0200,<a href="https://github.com/Singular/Sources/commit/b079f8e46acfeec13eca494539a2f75bef84a01e">b079f8e</a>:'add: test for reserved name in iiAddCproc in debug version'(Singular/iplib.cc)
- ~~1. 2012-05-10 16:14:50 +0200,<a href="https://github.com/Singular/Sources/commit/cef1292596a07948679310dfb01fea990d6d5c87">cef1292</a>:'fix: support very very long names in listvar'(Singular/ipshell.cc)~~
+ 1. ~~2012-05-10 16:14:50 +0200,<a href="https://github.com/Singular/Sources/commit/cef1292596a07948679310dfb01fea990d6d5c87">cef1292</a>:'fix: support very very long names in listvar'(Singular/ipshell.cc)~~
  1. 2012-05-10 16:18:45 +0200,<a href="https://github.com/Singular/Sources/commit/e767917c61093058ce81da1be24717518ed758ca">e767917</a>:'chg: new gfanlib stuff'(Tst/Old/m96si.res.gz.uu Tst/Old/m96si.stat Tst/Old/proc.res.gz.uu Tst/Old/proc.stat)
  1. 2012-05-11 11:30:58 +0200,<a href="https://github.com/Singular/Sources/commit/f80c61490354e3d697f2a7076237159184cbaec3">f80c614</a>:'fix: gfan doc.'(doc/cones.doc)
  1. 2012-05-11 14:16:30 +0200,<a href="https://github.com/Singular/Sources/commit/9619db09198eac16b5df584ebb00b952a8a312c2">9619db0</a>:'fix: tests with gfanlib'(Tst/Old/m96si.res.gz.uu Tst/Old/m96si.stat Tst/Old/proc.res.gz.uu Tst/Old/proc.stat)
