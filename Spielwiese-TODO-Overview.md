@@ -219,8 +219,11 @@ Segment fault/Bus error occurred (r:12345678)
 please inform the authors
 trying to restart...
 ```
-## Only on flammo (not on mamawutz!!!): wrong instructions 'random mod'? 
+
+## Only on flammo (not on mamawutz!!!): 
+
 see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
+
   * Manual/Cornacchia.tst
   * Manual/CornacchiaModified.tst
   * Manual/ShanksMestre.tst
@@ -231,12 +234,12 @@ see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
   * Manual/rootsModp.tst
   * Manual/squareRoot.tst
 
-# There are some tests failing randomly already in master:
+## There are some tests failing randomly already in master:
 
  1. Manual/normalToricRingFromBinomials.tst
  1. Manual/primeClosure.tst (TODO: Janko???)
  
-And on 32-bit machines:
+## And only on 32-bit machines:
 
  1. Eliminations (order of output elements)
     * Manual/Elimination.tst, Old/m8ex.tst 
