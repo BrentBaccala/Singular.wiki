@@ -213,6 +213,16 @@ see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
   * Manual/rootsModp.tst
   * Manual/squareRoot.tst
 
+#### On both our 32-bit machines: 
+
+ * Short/qhw_s.tst makes SW seg.fault as follows:
+> STDIN  50>  intvec vv=qhweight(id);
+> Singular : signal 6 (v: 0/ spielwiese ):
+> current line:>> intvec vv=qhweight(id);<<
+> Segment fault/Bus error occurred (r:12345678)
+> please inform the authors
+> trying to restart...
+
 ## Some tests may fail together with normaliz 2.8:
 
  1. Manual/diagInvariants.tst
