@@ -96,10 +96,10 @@ see also: [[Remaining failing tests with SW]]
 
 
 ## Warnings elimination (easy task for people with a bit of C/C++ understanding)
- 1. choose a single simple warning occurring in multiple places
+ 1. choose a single simple warning occurring in multiple places and assign it to you (e.g. by writing about it here)
  1. investigate the issue 
  1. find the best solution 
- 1. in non-trivial case: discuss it with others 
+ 1. in a non-trivial case: discuss it with others 
  1. fix it everywhere (e.g. using the multiple-search-and-replace tool)
 
 here are some tips to make the hunt easier:
