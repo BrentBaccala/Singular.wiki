@@ -95,6 +95,21 @@ see also: [[Remaining failing tests with SW]]
  * use SW (libSingular +....) instead of late libsingular in cython library layer (?)
 
 
+## Warnings elimination (easy task for people with a bit of C/C++ understanding)
+ 1. choose a single simple warning occurring in multiple places
+ 1. investigate the issue 
+ 1. find the best solution 
+ 1. in non-trivial case: discuss it with others 
+ 1. fix it everywhere (e.g. using the multiple-search-and-replace tool)
+
+here are some tips to make the hunt easier:
+
+ * configure with ```"CFLAGS=-Wno-unused-function -Wno-unused-parameter -Wno-unused-variable" "CXXFLAGS=-Wno-unused-function -Wno-unused-parameter -Wno-unused-variable"```
+ * make with something like ```make -j -l 5 LIBTOOLFLAGS=--silent QUIET=yes -s V=0``` (substitute that 5 with the number of cores on your CPU)
+ * best to use clang - configure with ```'CC=clang' 'CXX=clang++'```
+
+
+
 # Currently failing tests (69):
 
 
