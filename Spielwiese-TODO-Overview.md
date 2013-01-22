@@ -191,42 +191,10 @@ here are some tips to make the hunt easier:
  1. Short/rInit.tst
  1. Short/ringmod2m.tst
  1. Short/ringz.tst
+
+# Special cases: 
  
-## There are some tests failing randomly already in master:
-
- 1. Manual/normalToricRingFromBinomials.tst
- 1. Manual/primeClosure.tst (TODO: Janko???)
- 
-### Or on 32 bit machine 
- 1. Eliminations (order of output elements)
-    * Manual/Elimination.tst, Old/m8ex.tst 
- 
-#### On flammo: wrong instructions 'random mod'? 
-see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
-  * Manual/Cornacchia.tst
-  * Manual/CornacchiaModified.tst
-  * Manual/ShanksMestre.tst
-  * Manual/ellipticAllPoints.tst
-  * Manual/ellipticRandomCurve.tst
-  * Manual/ellipticRandomPoint.tst
-  * Manual/factorLenstraECM.tst
-  * Manual/rootsModp.tst
-  * Manual/squareRoot.tst
-
-#### On both our 32-bit machines: 
-
- * Short/qhw_s.tst makes SW seg.fault as follows:
-```
-STDIN  50>  intvec vv=qhweight(id);
-Singular : signal 6 (v: 0/ spielwiese ):
-current line:>> intvec vv=qhweight(id);<<
-Segment fault/Bus error occurred (r:12345678)
-please inform the authors
-trying to restart...
-```
-
-## Some tests may fail together with normaliz 2.8:
-
+## Some tests that fail together with normaliz 2.8 (e.g. on wawa):
  1. Manual/diagInvariants.tst
  1. Manual/ehrhartRing.tst
  1. Manual/exportNuminvs.tst 
@@ -240,3 +208,36 @@ trying to restart...
  1. Manual/readNmzData.tst
  1. Manual/showNuminvs.tst
  1. Manual/torusInvariants.tst
+
+## On any 32-bit machine: 
+ * Short/qhw_s.tst makes SW fail as follows due to "signal 6":
+```
+STDIN  50>  intvec vv=qhweight(id);
+Singular : signal 6 (v: 0/ spielwiese ):
+current line:>> intvec vv=qhweight(id);<<
+Segment fault/Bus error occurred (r:12345678)
+please inform the authors
+trying to restart...
+```
+## Only on flammo (not on mamawutz!!!): wrong instructions 'random mod'? 
+see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
+  * Manual/Cornacchia.tst
+  * Manual/CornacchiaModified.tst
+  * Manual/ShanksMestre.tst
+  * Manual/ellipticAllPoints.tst
+  * Manual/ellipticRandomCurve.tst
+  * Manual/ellipticRandomPoint.tst
+  * Manual/factorLenstraECM.tst
+  * Manual/rootsModp.tst
+  * Manual/squareRoot.tst
+
+# There are some tests failing randomly already in master:
+
+ 1. Manual/normalToricRingFromBinomials.tst
+ 1. Manual/primeClosure.tst (TODO: Janko???)
+ 
+And on 32-bit machines:
+
+ 1. Eliminations (order of output elements)
+    * Manual/Elimination.tst, Old/m8ex.tst 
+ 
