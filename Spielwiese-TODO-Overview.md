@@ -210,7 +210,7 @@ here are some tips to make the hunt easier:
  1. Manual/torusInvariants.tst
 
 ## On any 32-bit machine: 
- * Short/qhw_s.tst makes SW fail as follows due to "signal 6":
+ * Short/qhw_s.tst makes SW fail as follows due to "signal 6" (SIGABRT):
 ```
 STDIN  50>  intvec vv=qhweight(id);
 Singular : signal 6 (v: 0/ spielwiese ):
