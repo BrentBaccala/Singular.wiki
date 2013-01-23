@@ -68,7 +68,9 @@ see also: [[Remaining failing tests with SW]]
  1. pyobject*
  1. polybori*
  
- 
+NOTE/TODO: SW currently fails without '--without-python' in case of building a 32-bit version on 64-bit machine :-/
+(configured with `CFLAGS=-m32 CXXFLAGS=-m32 LDFLAGS=-m32` using appropriate 32-bit builds of GMP/NTL...)
+
 # General
 
 ## update libraries
