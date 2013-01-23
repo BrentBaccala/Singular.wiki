@@ -220,6 +220,33 @@ please inform the authors
 trying to restart...
 ```
 
+my gdb backtrace:
+```
+...
+#3  0xf7db25ea in __mulvsi3 () from /usr/lib32/libgcc_s.so.1
+#4  0x08344992 in ivReduce (imat=0x8727c98, rpiv=31, colpos=31, ready=99, all=129) at ../../../libpolys/misc/intvec.cc:541
+#5  0x08343df0 in ivTriangIntern (imat=0x8727c98, ready=@0xffffa5fc: 99, all=@0xffffa5f8: 142)
+    at ../../../libpolys/misc/intvec.cc:418
+#6  0x082a7da6 in id_QHomWeight (id=0xf7b7c0e8, r=0xf7bf9118) at ../../../libpolys/polys/simpleideals.cc:1577
+#7  0x08124f4e in kQHWeight (res=0xffffa6f0, v=0xffffa9a0) at ../../Singular/ipshell.cc:2887
+#8  0x0810ae97 in iiExprArith1 (res=0xffffa6f0, a=0xffffa9a0, op=325) at ../../Singular/iparith.cc:7951
+#9  0x080eaccb in yyparse () at grammar.y:661
+#10 0x080e2fec in main (argc=2, argv=0xffffd404) at ../../Singular/tesths.cc:243
+```
+
+the problem is in #4 above:
+```
+539	      for (i=imat->cols();i>colpos;i--)
+540	      {
+541	        IMATELEM(*imat,j,i) = IMATELEM(*imat,j,i)*m1-    ///////// <------ BUG???
+542	                              IMATELEM(*imat,rpiv,i)*m2;
+543	      }
+```
+
+where `i = 99 & j = 124 & rpiv = 31` and `m1 = -1 & m2 = -1610612736`, besides `imat->cols(): 100`, `colpos: 31`...
+
+
+
 ## Only on flammo (not on mamawutz!!!): 
 
 see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
