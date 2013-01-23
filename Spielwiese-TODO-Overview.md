@@ -11,7 +11,7 @@
    1. O: missing Interpreter update: different indentation output during package/variables listing (e.g. Manual/{Dynamic_modules,Loading_a_library,Miscellaneous_oddities_4,exportto,importfrom,listvar,load,package_declarations}.tst)
    1. O: "chinrem/extgcd"? Short/paraplan_s.tst, Manual/rationalPointConic.tst: probably due to missing Hans's commits from master: 10912c588c406e6aab9dd2342c3d0c200096cb22 and 4b8a660ce83e9c109ec9eae1f413ab721fea2fd4 (see also paraplanecurves.lib::squareRoot)
    1. ~~missing Interpreter update: '// ** SOME_VARIABLE_NAME is already global': see Manual/{allprint.tst,texobj.tst,closureFrac.tst,KSconvert.tst,texmap.tst,morsesplit.tst}~~
-   1. mlee: ebf3a465 "primeFactorization"?  see: Manual/primefactors.tst
+   1. ~~mlee: ebf3a465 "primeFactorization"?  see: Manual/primefactors.tst~~
    1. mlee: f25cc9241 seems to affect option handling
    1. mlee: 125f6587 see Short/bug_tr300.tst
    1. ~~O.: the following bug has been fixed in master but not in SW:```ring r = integer,(x),dp;ideal i=0;qring q=i; // segfault !```~~~
