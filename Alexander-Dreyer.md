@@ -1,5 +1,7 @@
 # 'Missing' (?) commits for Author: 'Alexander Dreyer' 
 
+The author verified that all commits merge actually merged to SW.
+
  1. 2012-06-20 14:04:14 +0200,<a href="https://github.com/Singular/Sources/commit/50df1a8f29f095fab744f5c38ca59bca70cf971e">50df1a8</a>:'new: pyobject can be converted to newstruct, if defined'(Singular/pyobject.cc)
    * 2012-08-01 22:55:45 +0200,Alexander Dreyer,<a href="https://github.com/Singular/Sources/commit/33337c143d6dc39838d00eaa1ff98d10aab9f874">33337c1</a> (Singular/pyobject.cc) : new: pyobject can be converted to newstruct, if defined
 OK
@@ -62,6 +64,7 @@ OK
  1. 2012-10-19 13:50:42 +0200,<a href="https://github.com/Singular/Sources/commit/01ef221c5e228a67ba385fb01ee5ad5b45b27c9f">01ef221</a>:'fixing unsupported texinfo constructs in LIB header'(Singular/LIB/polybori.lib)
 -- see above
  1. 2012-11-27 13:26:56 +0100,<a href="https://github.com/Singular/Sources/commit/055ba16f4bcf64a45f279e83513abb8192289ec4">055ba16</a>:'Avoid multiple initialization of 'shared' and 'reference' when loading via system("shared"|"reference")'(Singular/countedref.cc Tst/Short/countedref_s.tst)
+-- This is superseded by a more recent sommit, whi h had been merged to SW.
  1. 2012-12-06 14:46:43 +0100,<a href="https://github.com/Singular/Sources/commit/27494c630fc586fb1c2d449f22b1bdcdb4542f1a">27494c6</a>:'pyobject.so now autoloaded when needed'(Singular/Makefile.in Singular/blackbox.h Singular/pyobject.cc Singular/pyobject_setup.cc)
    * 2012-12-06 14:46:43 +0100,Alexander Dreyer,<a href="https://github.com/Singular/Sources/commit/35a0c12b6003b7ecc3cca7a1072c5f0d145a1829">35a0c12</a> (Singular/blackbox.h Singular/iparith.cc Singular/pyobject.cc Singular/pyobject_setup.cc) : pyobject.so now autoloaded when needed
 OK
