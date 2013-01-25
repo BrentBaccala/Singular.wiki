@@ -4526,11 +4526,11 @@
    * 2013-01-10 17:28:23 +0100,Hans Schoenemann,<a href="https://github.com/Singular/Sources/commit/ea9fd6021b4bf8655b902b6f2759d1ab54360654">ea9fd60</a> (Singular/subexpr.cc libpolys/polys/polys0.cc) : fix: p_String memory
  1. 2013-01-11 12:02:49 +0100,<a href="https://github.com/Singular/Sources/commit/9e783d81bdf9ee7635945b25ab12a0c335f66c03">9e783d8</a>:'chg: sigaction instead of signachg: sigaction instead of signall'(Singular/cntrlc.cc)
  1. 2013-01-11 12:03:12 +0100,<a href="https://github.com/Singular/Sources/commit/2bd0b6f9fe50956f7b49485303fb73172eb1be5a">2bd0b6f</a>:'fix: option(string) for libsing'(Singular/table.h)
- 1. 2013-01-12 15:22:43 +0100,<a href="https://github.com/Singular/Sources/commit/e31482bb217fe62fbf1122a10288d1c70df08cf3">e31482b</a>:'add: ext_ref in ring struct'(kernel/structs.h)
+ 1. ~~2013-01-12 15:22:43 +0100,<a href="https://github.com/Singular/Sources/commit/e31482bb217fe62fbf1122a10288d1c70df08cf3">e31482b</a>:'add: ext_ref in ring struct'(kernel/structs.h)~~
    * 2013-01-14 16:37:55 +0100,Hans Schoenemann,<a href="https://github.com/Singular/Sources/commit/c251308665e937dc7f552d6681c2010dcdf1debb">c251308</a> (libpolys/polys/monomials/ring.h) : add:  ext_ref in ring struct
  1. 2013-01-12 15:23:00 +0100,<a href="https://github.com/Singular/Sources/commit/af3a1762902f4b17cd8ebea7df6cf6375b6fdabc">af3a176</a>:'fix: double free in -v'(Singular/feOpt.cc)
  1. 2013-01-12 17:53:06 +0100,<a href="https://github.com/Singular/Sources/commit/7a0f918110037d8bafc25271f13c5c40596bad5f">7a0f918</a>:'chg: Tst/Plural/bern5_slimgb.* generated'(Tst/Plural/bern5_slimgb.res.gz.uu Tst/Plural/bern5_slimgb.stat)
- 1. 2013-01-14 16:22:05 +0100,<a href="https://github.com/Singular/Sources/commit/6694f49a7e8fb277eb2d42163458576bad4285d1">6694f49</a>:'chg:  ext_ref in ring struct: set to NULL for modified ring'(kernel/gring.cc)
+ 1. ~~2013-01-14 16:22:05 +0100,<a href="https://github.com/Singular/Sources/commit/6694f49a7e8fb277eb2d42163458576bad4285d1">6694f49</a>:'chg:  ext_ref in ring struct: set to NULL for modified ring'(kernel/gring.cc)~~
  1. 2013-01-14 20:15:24 +0100,<a href="https://github.com/Singular/Sources/commit/468ad17dbb143dcef4e4d70948fc3ddb90b94477">468ad17</a>:'chg: simplify signal handlers, use sigaction'(Singular/cntrlc.cc)
  1. ~~2013-01-15 20:22:31 +0100,<a href="https://github.com/Singular/Sources/commit/6a3fd08739b9ed094e7d9f04f4e05015013a92ca">6a3fd08</a>:'opt.: int power with +/-1'(Singular/iparith.cc)~~
  1. ~~2013-01-15 20:44:39 +0100,<a href="https://github.com/Singular/Sources/commit/5817c67ca37a574b12fbe4b54a3ab814d00c8e5c">5817c67</a>:'fix: int power with +/-1'(Singular/iparith.cc)~~
