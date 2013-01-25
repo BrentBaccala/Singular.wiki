@@ -247,10 +247,8 @@ the problem is in #4 above:
 
 where `i = 99 & j = 124 & rpiv = 31` and `m1 = -1 & m2 = -1610612736`, besides `imat->cols(): 100`, `colpos: 31`...
 
-Moreover: since `imat->operator[](100*123 + 31-1 ): 0` and `imat->operator[](100*123 + 99-1 ): 1073741827` the wrong code is equivalent to the following:
-```
-imat->operator[](100*123 + 99-1 ) = 1073741827 * (-1)
-```
+The overflow is in the following code: `IMATELEM(*imat,rpiv,i)*m2`, where `IMATELEM(*imat,rpiv,i)*m2: 2`, 
+`m2: -1610612736`
 
 
 ## Only on flammo (not on mamawutz!!!): 
