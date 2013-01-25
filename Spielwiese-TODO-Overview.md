@@ -249,6 +249,36 @@ where `i = 99 & j = 124 & rpiv = 31` and `m1 = -1 & m2 = -1610612736`, besides `
 
 The overflow is in the following code: `IMATELEM(*imat,rpiv,i)*m2 =  2 * (-1610612736)`
 
+After fixing this code with a cast to unsigned int we come to:
+
+```
+#3  0xf7db2833 in __negvsi2 () from /usr/lib32/libgcc_s.so.1
+#4  0x0834775d in ivGcd (a=3, b=-2147483648) at ../../../libpolys/misc/intvec.cc:646
+#5  0x08347217 in ivRowContent (imat=0x872d5a8, rowpos=124, colpos=33) at ../../../libpolys/misc/intvec.cc:598
+#6  0x08346e74 in ivReduce (imat=0x872d5a8, rpiv=32, colpos=32, ready=99, all=129) at ../../../libpolys/misc/intvec.cc:550
+#7  0x08346274 in ivTriangIntern (imat=0x872d5a8, ready=@0xffffa5cc: 99, all=@0xffffa5c8: 142)
+    at ../../../libpolys/misc/intvec.cc:419
+#8  0x082aa908 in id_QHomWeight (id=0xf79fc0f8, r=0xf7a8d118) at ../../../libpolys/polys/simpleideals.cc:1585
+#9  0x081258af in kQHWeight (res=0xffffa6c0, v=0xffffa970) at ../../Singular/ipshell.cc:2900
+#10 0x0810b135 in iiExprArith1 (res=0xffffa6c0, a=0xffffa970, op=325) at ../../Singular/iparith.cc:7952
+#11 0x080eaf4f in yyparse () at grammar.y:661
+#12 0x080e3332 in main (argc=2, argv=0xffffd3d4) at ../../Singular/tesths.cc:249
+```
+
+the problem is than in :
+```
+641	static int ivGcd(int a,int b)
+642	{
+643	  int x;
+644	
+645	  if (a<0) a=-a;
+646	  if (b<0) b=-b; //// <------ HERE!!!
+647	  if (b>a)
+648	  {
+649	    x=b;
+650	    b=a;
+```
+since `b = -2147483648`
 
 ## Only on flammo (not on mamawutz!!!): 
 
