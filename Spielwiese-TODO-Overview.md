@@ -70,6 +70,7 @@ see also: [[Remaining failing tests with SW]]
  
 NOTE/TODO: SW currently fails without '--without-python' in case of building a 32-bit version on 64-bit machine :-/
 (configured with `CFLAGS=-m32 CXXFLAGS=-m32 LDFLAGS=-m32` using appropriate 32-bit builds of GMP/NTL...)
+AD: https://github.com/Singular/Sources/pull/261 should fix this issue.
 
 # General
 
