@@ -15,7 +15,7 @@ Here is a list of authored suspicious commits for the following status:
 * [[Yue-Ren]]
 * [[Martin-Lee]] 
 
-note: the last also includes the commits by ```mlee```
+Note: please strike whole commit lines, while noting about its resolution, e.g. by pointing out to the corresponding SW commit.
 
 
 The lists above are according to the following respository state:
@@ -54,4 +54,3 @@ Viktor Levandovskyy
 Yue Ren
 
 > $ cat pp | xargs -n 1 git log -1 '--pretty=format:%an[%ai]{%H}%s%n' | sort > llll
-
