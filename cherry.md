@@ -15,7 +15,7 @@ Here is a list of authored suspicious commits for the following status:
 * [[Yue-Ren]]
 * [[Martin-Lee]] 
 
-Note: please strike whole commit lines, while noting about its resolution, e.g. by pointing out to the corresponding SW commit.
+**Note: please strike whole commit lines, while noting about its resolution, e.g. by pointing out to the corresponding SW commit.**
 
 
 The lists above are according to the following respository state:
