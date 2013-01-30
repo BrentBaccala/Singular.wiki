@@ -113,22 +113,18 @@ here are some tips to make the hunt easier:
 
 
 
-# Currently failing tests (69):
-
+# Currently failing tests (59):
 
 ## 'New' probably due to missing commits (see above):
 
  1. Manual/CornacchiaModified.tst
  1. Manual/Dynamic_modules.tst
- 1. Manual/KSconvert.tst
  1. Manual/Loading_a_library.tst
  1. Manual/Miscellaneous_oddities_4.tst
  1. Manual/Schoof.tst
  1. Manual/Tracing_of_procedures.tst
- 1. Manual/allprint.tst
  1. Manual/bigint_operations.tst
  1. Manual/chineseRem.tst
- 1. Manual/closureFrac.tst
  1. Manual/coeffmod.tst
  1. Manual/exportto.tst
  1. Manual/facFirstShift.tst
@@ -136,16 +132,11 @@ here are some tips to make the hunt easier:
  1. Manual/importfrom.tst
  1. Manual/listvar.tst
  1. Manual/load.tst
- 1. Manual/morsesplit.tst
  1. Manual/package_declarations.tst
  1. Manual/powerpolyX.tst
- 1. Manual/primefactors.tst
  1. Manual/rationalPointConic.tst
- 1. Manual/texmap.tst
- 1. Manual/texobj.tst
  1. Old/m24si.tst
  1. Short/alias.tst
- 1. Short/bug_tr300.tst
  1. Short/bug_tr329.tst
  1. Short/bug_tr357.tst
  1. Short/ncfactor_example2_7FromMaster_s.tst
@@ -153,7 +144,6 @@ here are some tips to make the hunt easier:
  1. Short/ncfactor_koepf_s.tst
  1. Short/ncfactor_tsai_s.tst
  1. Short/paraplan_s.tst
- 1. Short/primefactors.tst
 
  
 ## the rest: 
@@ -168,7 +158,6 @@ here are some tips to make the hunt easier:
  1. Manual/frwalk.tst
  1. Manual/intersectZ.tst
  1. Manual/minAssZ.tst
- 1. Manual/multiDegBasis.tst
  1. Manual/paraPlaneCurve.tst
  1. Manual/primdecZ.tst
  1. Manual/primeClosure.tst
@@ -194,6 +183,19 @@ here are some tips to make the hunt easier:
  1. Short/rInit.tst
  1. Short/ringmod2m.tst
  1. Short/ringz.tst
+
+## Done? - TO check!
+
+ 1. Manual/KSconvert.tst
+ 1. Manual/allprint.tst
+ 1. Manual/closureFrac.tst
+ 1. Manual/morsesplit.tst
+ 1. Manual/primefactors.tst
+ 1. Manual/texmap.tst, Manual/texobj.tst
+ 1. Short/bug_tr300.tst
+ 1. Short/primefactors.tst
+
+ 1. Manual/multiDegBasis.tst
 
 # Special cases: 
  
