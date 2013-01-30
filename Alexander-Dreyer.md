@@ -56,15 +56,15 @@ OK
    * 2012-09-10 23:15:38 +0200,Alexander Dreyer,<a href="https://github.com/Singular/Sources/commit/d1fbbf7c96369bd83b0fd1a804e99dfb09dd9e5d">d1fbbf7</a> (Singular/countedref.cc Singular/countedref.h Singular/extra.cc Singular/tesths.cc configure.ac) : Making autoloading of 'reference' and 'shared' customizable new Added configure option chg Explained more generic CountedRef::is_ref(leftv)
 OK
  1. 2012-09-26 12:44:47 +0200,<a href="https://github.com/Singular/Sources/commit/4ef7f1fc3fec5d100c149e2f796b9ef14b4ce9db">4ef7f1f</a>:'Adding polybori.lib'(Singular/LIB/polybori.lib Singular/pyobject.cc Singular/singular-libs Tst/Short/polybori_s.res.gz.uu Tst/Short/polybori_s.stat Tst/Short/polybori_s.tst)
--- These and the following commits were merged together.
+-- This and the following commits were transfered together with other libs in <a href="https://github.com/Singular/Sources/commit/1e1ec41c">1e1ec41c</a>.
  1. 2012-09-27 13:10:30 +0200,<a href="https://github.com/Singular/Sources/commit/5162e5e30bdef9850502258cc630c00791b9faea">5162e5e</a>:'More extensive OVERVIEW section in polybori.lib's docu'(Singular/LIB/polybori.lib)
---- see above
+--- see above (part of <a href="https://github.com/Singular/Sources/commit/1e1ec41c">1e1ec41c</a>)
  1. 2012-09-27 14:20:39 +0200,<a href="https://github.com/Singular/Sources/commit/804d7cfb4912eeb746ed947e0f0c865e464b323f">804d7cf</a>:'Cared for overfull boxes'(Singular/LIB/polybori.lib)
--- see above
+-- see above (part of <a href="https://github.com/Singular/Sources/commit/1e1ec41c">1e1ec41c</a>)
  1. 2012-10-19 13:50:42 +0200,<a href="https://github.com/Singular/Sources/commit/01ef221c5e228a67ba385fb01ee5ad5b45b27c9f">01ef221</a>:'fixing unsupported texinfo constructs in LIB header'(Singular/LIB/polybori.lib)
--- see above
+-- see above (part of <a href="https://github.com/Singular/Sources/commit/1e1ec41c">1e1ec41c</a>)
  1. 2012-11-27 13:26:56 +0100,<a href="https://github.com/Singular/Sources/commit/055ba16f4bcf64a45f279e83513abb8192289ec4">055ba16</a>:'Avoid multiple initialization of 'shared' and 'reference' when loading via system("shared"|"reference")'(Singular/countedref.cc Tst/Short/countedref_s.tst)
--- This is superseded by a more recent sommit, whi h had been merged to SW.
+-- This is superseded by the more recent commit <a href="https://github.com/Singular/Sources/commit/bd8204a9">bd8204a9</a> , which had been merged to SW.
  1. 2012-12-06 14:46:43 +0100,<a href="https://github.com/Singular/Sources/commit/27494c630fc586fb1c2d449f22b1bdcdb4542f1a">27494c6</a>:'pyobject.so now autoloaded when needed'(Singular/Makefile.in Singular/blackbox.h Singular/pyobject.cc Singular/pyobject_setup.cc)
    * 2012-12-06 14:46:43 +0100,Alexander Dreyer,<a href="https://github.com/Singular/Sources/commit/35a0c12b6003b7ecc3cca7a1072c5f0d145a1829">35a0c12</a> (Singular/blackbox.h Singular/iparith.cc Singular/pyobject.cc Singular/pyobject_setup.cc) : pyobject.so now autoloaded when needed
 OK
