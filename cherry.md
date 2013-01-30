@@ -1,10 +1,10 @@
 Here is a list of authored suspicious commits for the following status:
 
 * [[Adrian-Popescu]]
-* [[Alexander-Dreyer]]
+* ~~[[Alexander-Dreyer]]~~
 * [[Andreas-Steenpass]]
 * [[Bernhard-R.-Link]]
-* [[Burcin-Erocal]]
+* ~~[[Burcin-Erocal]]~~
 * [[Christian-Eder]]
 * [[Daniel-Andres]]
 * [[Hans-Schoenemann]]
@@ -12,10 +12,11 @@ Here is a list of authored suspicious commits for the following status:
 * [[Max-Horn]]
 * [[Mohamed-Barakat]]
 * [[Viktor-Levandovskyy]]
-* [[Yue-Ren]]
-* [[Martin-Lee]] 
+* [[Yue-Ren]] (there's no need to consider these commits. By the time the coding sprint starts, Yue will have a convex package for `spielwiese` reflecting the latest version available in `master`)
 
-**Note: please strike whole commit lines, while noting about its resolution, e.g. by pointing out to the corresponding SW commit.**
+* [[Martin-Lee]]  (including `mlee`)
+
+**Note: please strike whole commit lines, while noting about its resolution at the end, e.g. by pointing out to the corresponding SW commit.**
 
 
 The lists above are according to the following respository state:
