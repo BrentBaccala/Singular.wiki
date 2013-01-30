@@ -257,8 +257,9 @@ Needed are:
  * NTL or FLINT
  * readline?
 
+Note: see also [[Building Singular from source]]
+
 ## Path names 
 To be decided! Current installation tree: [[SW-Tree]]
-
 
 
