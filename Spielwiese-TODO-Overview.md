@@ -250,6 +250,13 @@ see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
  * SW building direcftly on some Cygwin Windows machine 
  * Cross-compiling?
 
+Required is:
+ * GMP
+
+Needed are:
+ * NTL or FLINT
+ * readline?
+
 ## Path names 
 To be decided! Current installation tree: [[SW-Tree]]
 
