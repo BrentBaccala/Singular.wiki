@@ -24,19 +24,21 @@ The lists above are according to the following respository state:
  * <a href="https://github.com/Singular/Sources/commit/1f1fb0ae2d0228deb0e78489ca037165df05672b">```SW SHA: 1f1fb0ae2d0228deb0e78489ca037165df05672b```</a>
  * <a href="https://github.com/Singular/Sources/commit/f7aa39526897f0cb0f803b96ad0f1bd33c6f27f6">```splitting commit between MASTER and SW: f7aa39526897f0cb0f803b96ad0f1bd33c6f27f6```</a>
 
-and were generated using a variation of the following commands
-
-> $ git cherry spielwiese master|grep '+ '|wc -l
+and were generated using a variation of the following commands:
+```
+$ git cherry spielwiese master|grep '+ '|wc -l
 866 commit with 'missing' changes...
-
-> $ git cherry spielwiese master|grep '+ '|sed -e 's/^[+] //g' > pp
-> $ cat pp | wc -l
+$ git cherry spielwiese master|grep '+ '|sed -e 's/^[+] //g' > pp
+$ cat pp | wc -l
 866
+```
 
-NOTE: many changes may already be in SW, due to renameing/moving around
+NOTE: many changes may already be in SW, due to renameing/moving around.
 
-> $ cat pp | xargs -n 1 git log -1 '--pretty=format:%an%n' | sort | uniq > aaa
-
+Commit authors:
+```
+$ cat pp | xargs -n 1 git log -1 '--pretty=format:%an%n' | sort | uniq > aaa
+$ cat aaa
 Adrian Popescu
 Alexander Dreyer
 Andreas Steenpass
@@ -52,5 +54,9 @@ mlee
 Mohamed Barakat
 Viktor Levandovskyy
 Yue Ren
+```
 
-> $ cat pp | xargs -n 1 git log -1 '--pretty=format:%an[%ai]{%H}%s%n' | sort > llll
+Detailed commit list:
+```
+$ cat pp | xargs -n 1 git log -1 '--pretty=format:%an[%ai]{%H}%s%n' | sort > llll
+```
