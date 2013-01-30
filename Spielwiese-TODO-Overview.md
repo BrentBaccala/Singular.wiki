@@ -215,6 +215,8 @@ here are some tips to make the hunt easier:
 ## On any 32-bit machine: 
  * ~~Short/qhw_s.tst fails due to "signal 6" (SIGABRT) with -ftrapv:~~ (fixed with `-fwrapv` for misc/intvec.cc)
 
+_Do the same for factory (immediate integer multiplication `imm.h`)???_
+
 ## Only on flammo (not on mamawutz!!!): 
 
 see the comments to (https://github.com/Singular/Sources/pull/236). Examples:
