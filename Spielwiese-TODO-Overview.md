@@ -269,4 +269,8 @@ Note: see also [[Building Singular from source]]
 ## Path names 
 To be decided! Current installation tree: [[SW-Tree]]
 
+## Test coverage 
+ * gcov / kcov / ggcov? 
+ * gcovr-svn or lcov (file pathes)
 
+(Ask Olaf?)
