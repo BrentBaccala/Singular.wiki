@@ -125,7 +125,7 @@ here are some tips to make the hunt easier:
 ## 'New' probably due to missing commits (see above):
 
  1. Manual/CornacchiaModified.tst
- 1. Manual/Dynamic_modules.tst
+ 1. Manual/Dynamic_modules.tst (missing `kstd` dynamic module, TODO: update build system)
  1. Manual/Loading_a_library.tst
  1. Manual/Miscellaneous_oddities_4.tst
  1. Manual/Schoof.tst
