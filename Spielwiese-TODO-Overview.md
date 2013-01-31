@@ -270,7 +270,7 @@ Note: see also [[Building Singular from source]]
 To be decided! Current installation tree: [[SW-Tree]]
 
 ## Test coverage 
- * gcov / kcov / ggcov? 
- * gcovr-svn or lcov (file pathes)
+ * gcov (<http://www.linux-mag.com/id/1409/>) / kcov / ggcov? 
+ * gcovr-svn or lcov <http://ltp.sourceforge.net/coverage/lcov.php> (file pathes :()
 
 (Ask Olaf?)
