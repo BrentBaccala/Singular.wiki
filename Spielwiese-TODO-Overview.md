@@ -72,6 +72,13 @@ see also: [[Remaining failing tests with SW]]
 (configured with `CFLAGS=-m32 CXXFLAGS=-m32 LDFLAGS=-m32` using appropriate 32-bit builds of GMP/NTL...)~~
 AD: https://github.com/Singular/Sources/pull/261 should fix this issue.
 
+NOTE: Assuming GMP, NTL and python2.7 are installed under `ROOT32`, here is a working configure command:
+```
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$ROOT32/lib ../configure --with-gmp=$ROOT32 --with-ntl=$ROOT32 CFLAGS=-m32 CXXFLAGS=-m32 'LDFLAGS=-m32 -L$ROOT32/lib' PKG_CONFIG_PATH=$ROOT32/lib/pkgconfig/ --with-python=$ROOT32/bin/python2.7
+```
+
+NOTE: building a suitable 32-bit python on 64 Linux required manual corrections for installed (config) files! 
+
 # General
 
 ## update libraries
