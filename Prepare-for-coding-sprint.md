@@ -3,8 +3,9 @@ Assumed:
  * `git` 
  * editor, `diff`
 
-Necessary (!):
- * master and SW git check-outs and builds (native, in parallel)
+**Strongly recommended:**
+ * master **and** SW git check-outs and builds (simultaneously)
+
 Additional (for SW-related git repository): 
  * own SW forks for pushing & sending pull requests
  * added TC remote repository for testing
