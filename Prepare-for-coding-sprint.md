@@ -1,4 +1,4 @@
-Here we tried to list some prerequisites (tools etc) that might be helpful for the coding-sprint:
+Here we tried to list some tools/packages/setup-configurations that might be helpful during the coding-sprint. 
 
 ## **Strongly recommended:**
  * master **and** SW git check-outs and builds (simultaneously): see [[Building Singular from source]]
