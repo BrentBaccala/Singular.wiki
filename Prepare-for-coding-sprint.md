@@ -4,9 +4,9 @@ Assumed:
  * editor, `diff`
 
 **Strongly recommended:**
- * master **and** SW git check-outs and builds (simultaneously)
+ * master **and** SW git check-outs and builds (simultaneously): see [[Building Singular from source]]
 
-Additional (for SW-related git repository): 
+Additional (for SW-related git repository), see also [[Development model]]: 
  * own SW forks for pushing & sending pull requests
  * added TC remote repository for testing
 
