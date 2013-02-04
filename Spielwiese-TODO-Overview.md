@@ -103,6 +103,7 @@ NOTE: building a suitable 32-bit python on 64 Linux required manual corrections 
 
  * needs to be based on waitfirst/waitall/parallel.lib (?!)
  
+## Testing without NTL (`SW_Test_no_NTL` on TC) takes too much time with many more errors!!!
  
 ## Adapt Sage/lmonade (TODO: Burcin?)
 
