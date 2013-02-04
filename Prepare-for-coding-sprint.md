@@ -10,10 +10,8 @@ Additional (for SW-related git repository):
  * added TC remote repository for testing
 
 Helpful(?):
- * git GUI, e,g. `qgit`, `sourcetree`, `tig` etc.
- * `sdiff` (belongs to `diffutils`)
+ * git GUI, e.g. `qgit`, `sourcetree`, `tig` or see <http://git-scm.com/downloads/guis>
+ * `sdiff` (belongs to `diffutils`) or vimdiff or kdiff3 or meld or p4merge or windiff etc.
 
-Extra: 
+Extra (for testing and debugging the differences between 32-bit and 64-bit builds): 
  * 32-bit build (for 64 native OS/builds)
-
-what else???....
