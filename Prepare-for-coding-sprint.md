@@ -8,9 +8,11 @@
  * `git` 
  * editor, `diff`
 
-## Additional (for SW-related git repository), see also [[Development model]]: 
+## Additional (for SW-related git repository): 
  * own github forks of `Singular/Sources` for exchanging code pushing & sending pull requests
  * added TC remote repository for testing
+
+see also [[Development model]]
 
 ## Helpful:
  * git GUI, e.g. `qgit`, `sourcetree`, `tig` or see <http://git-scm.com/downloads/guis>
