@@ -21,7 +21,7 @@ see also [[Development model]]
 ### Extra (only for testing and debugging the differences between 32-bit and 64-bit builds): 
  * 32-bit build (for 64 native OS/builds)
 
-Note: this requires configuring, building 32-bit versions of GMP and NTL: (e.g. configured with `CFLAGS=-m32` `CXXFLAGS=-m32` `LDFLAGS=-m32`) and installing them locally (say under `$ROOT32`). SW may than be configured, for example, as follows: 
+Note: this requires configuring, building 32-bit versions of GMP, NTL/FLINT, readline etc... (e.g. configured with `CFLAGS=-m32` `CXXFLAGS=-m32` `LDFLAGS=-m32`) and installing them locally (say under `$ROOT32`). SW may than be configured, for example, as follows: 
 ```
 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$ROOT32/lib ./configure --with-gmp=$ROOT32 --with-ntl=$ROOT32 CFLAGS=-m32 CXXFLAGS=-m32 'LDFLAGS=-m32 -L$ROOT32/lib' PKG_CONFIG_PATH=$ROOT32/lib/pkgconfig/ --with-python=$ROOT32/bin/python2.7
 ```
