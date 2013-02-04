@@ -670,7 +670,7 @@
  1. 2012-01-26 11:10:09 +0100,<a href="https://github.com/Singular/Sources/commit/1c64e8124b0753353e933575ce7f65f94a21fc14">1c64e81</a>:'fix: references'(doc/cones.doc)
  1. 2012-01-26 11:20:12 +0100,<a href="https://github.com/Singular/Sources/commit/e0eccba7861821f7c0b3c4a2ee0b3439c71d1551">e0eccba</a>:'fix: tests related to names (gfanlib stuff)'(Tst/Old/m96si.res.gz.uu Tst/Old/m96si.stat Tst/Old/proc.res.gz.uu Tst/Old/proc.stat)
  1. 2012-01-26 12:05:25 +0100,<a href="https://github.com/Singular/Sources/commit/667a5299ffd2b3b2e18ffe790342ecec1e4acfcb">667a529</a>:'add: announcement of cone, fan, polytope'(doc/NEWS.texi)
- 1. 2012-01-26 17:06:09 +0100,<a href="https://github.com/Singular/Sources/commit/895fb5d948470738da8cfb723774ba66b5f932de">895fb5d</a>:'add: string(b) for blackbox type b in the default methods'(Singular/blackbox.cc)
+ 1. ~~2012-01-26 17:06:09 +0100,<a href="https://github.com/Singular/Sources/commit/895fb5d948470738da8cfb723774ba66b5f932de">895fb5d</a>:'add: string(b) for blackbox type b in the default methods'(Singular/blackbox.cc)~~
  1. 2012-01-26 18:37:23 +0100,<a href="https://github.com/Singular/Sources/commit/74cbda9c0c0da90541e94fb65d0ef434e0b3076c">74cbda9</a>:'fix: ssiLink: weights for ordering (#402)'(Singular/ssiLink.cc kernel/ring.cc kernel/ring.h)
  1. 2012-01-26 18:38:20 +0100,<a href="https://github.com/Singular/Sources/commit/ec9d382b8df0553f19957f1346e1dabcf78baf7f">ec9d382</a>:'fix: compiler warnings'(gfanlib/gfanlib_vector.h)
    * 2012-12-07 14:36:49 +0100,Hans Schoenemann,<a href="https://github.com/Singular/Sources/commit/6554ca42ebe1277c9afe7990970390905a6e1cf0">6554ca4</a> (Singular/extra.cc) : fix: compiler warnings: 64bit stuff
