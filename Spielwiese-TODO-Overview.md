@@ -104,7 +104,8 @@ NOTE: building a suitable 32-bit python on 64 Linux required manual corrections 
  * needs to be based on waitfirst/waitall/parallel.lib (?!)
  
 ## Testing without NTL (`SW_Test_no_NTL` on TC) takes too much time with many more errors!!!
- 
+ * configure with `--without-ntl --with-ntl=no` 
+
 ## Adapt Sage/lmonade (TODO: Burcin?)
 
  * create a SW package 
@@ -274,6 +275,13 @@ Note: see also [[Building Singular from source]]
 
 ## Path names 
 To be decided! Current installation tree: [[SW-Tree]]
+
+## {Enable/With}-* configure arguments
+
+Discuss the following:
+
+ * enable/disable arguments (take no arguments) - should turn on/off internal features/subsystems?
+ * with/without arguments (able to take arguments) - should concern whole external packages?
 
 ## Test coverage 
  * gcov (<http://www.linux-mag.com/id/1409/>) / kcov / ggcov? 
