@@ -7,10 +7,10 @@ Assumed:
  * master **and** SW git check-outs and builds (simultaneously): see [[Building Singular from source]]
 
 Additional (for SW-related git repository), see also [[Development model]]: 
- * own SW forks for pushing & sending pull requests
+ * own github forks of `Singular/Sources` for exchanging code pushing & sending pull requests
  * added TC remote repository for testing
 
-Helpful(?):
+Helpful:
  * git GUI, e.g. `qgit`, `sourcetree`, `tig` or see <http://git-scm.com/downloads/guis>
  * `sdiff` (belongs to `diffutils`) or vimdiff or kdiff3 or meld or p4merge or windiff etc.
 
