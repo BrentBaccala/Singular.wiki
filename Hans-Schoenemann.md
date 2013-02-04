@@ -4524,7 +4524,7 @@
  1. 2013-01-10 17:07:55 +0100,<a href="https://github.com/Singular/Sources/commit/da2a7e30ba018e6df854f3e0177ac633be3da9fa">da2a7e3</a>:'fix: configure syntax'(configure configure.in)
  1. 2013-01-10 17:08:59 +0100,<a href="https://github.com/Singular/Sources/commit/92f525ce5433da6e40a27dd35dd803f6b2546e11">92f525c</a>:'fix: p_String: memory'(Singular/subexpr.cc kernel/polys0.cc)
    * 2013-01-10 17:28:23 +0100,Hans Schoenemann,<a href="https://github.com/Singular/Sources/commit/ea9fd6021b4bf8655b902b6f2759d1ab54360654">ea9fd60</a> (Singular/subexpr.cc libpolys/polys/polys0.cc) : fix: p_String memory
- 1. 2013-01-11 12:02:49 +0100,<a href="https://github.com/Singular/Sources/commit/9e783d81bdf9ee7635945b25ab12a0c335f66c03">9e783d8</a>:'chg: sigaction instead of signachg: sigaction instead of signall'(Singular/cntrlc.cc)
+ 1. ~~2013-01-11 12:02:49 +0100,<a href="https://github.com/Singular/Sources/commit/9e783d81bdf9ee7635945b25ab12a0c335f66c03">9e783d8</a>:'chg: sigaction instead of signachg: sigaction instead of signall'(Singular/cntrlc.cc)~~
  1. 2013-01-11 12:03:12 +0100,<a href="https://github.com/Singular/Sources/commit/2bd0b6f9fe50956f7b49485303fb73172eb1be5a">2bd0b6f</a>:'fix: option(string) for libsing'(Singular/table.h)
  1. ~~2013-01-12 15:22:43 +0100,<a href="https://github.com/Singular/Sources/commit/e31482bb217fe62fbf1122a10288d1c70df08cf3">e31482b</a>:'add: ext_ref in ring struct'(kernel/structs.h)~~
    * 2013-01-14 16:37:55 +0100,Hans Schoenemann,<a href="https://github.com/Singular/Sources/commit/c251308665e937dc7f552d6681c2010dcdf1debb">c251308</a> (libpolys/polys/monomials/ring.h) : add:  ext_ref in ring struct
