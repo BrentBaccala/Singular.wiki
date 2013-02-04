@@ -1,4 +1,4 @@
-# here we list some prerequisites (tools etc) for the coding-sprint
+Here we list some prerequisites (tools etc) for the coding-sprint:
 
 ## **Strongly recommended:**
  * master **and** SW git check-outs and builds (simultaneously): see [[Building Singular from source]]
