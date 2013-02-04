@@ -1,3 +1,8 @@
+# rough overview for the coding sprint
+
+Note: In order to avoid desperate last-minute setting up before the coding sprint, please consider checking resp. setting up according to [[Prepare for coding sprint]]
+
+
 ## Missing (?) Commits:
 
  * many tests fail due to missing commits from master (see [[cherry]])!!!
