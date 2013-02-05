@@ -3035,7 +3035,7 @@
  1. 2012-08-30 19:24:39 +0200,<a href="https://github.com/Singular/Sources/commit/d76db2ec3a98fbb610bf0cee8901f8b30cd128ad">d76db2e</a>:'add: type conversion for bigint'(doc/general.doc)
  1. 2012-08-31 11:23:33 +0200,<a href="https://github.com/Singular/Sources/commit/1d88348520fdde82d55f4d008f4760242c703e6e">1d88348</a>:'add: doc for type conversion: list -> ring'(doc/general.doc)
  1. 2012-08-31 16:23:22 +0200,<a href="https://github.com/Singular/Sources/commit/17e757b6543ea947e349c5e5e1cca34cd5d12cc1">17e757b</a>:'add: silink.h, table.h to libsingular.h'(Singular/Makefile.in Singular/libsingular.h)
- 1. 2012-08-31 22:36:15 +0200,<a href="https://github.com/Singular/Sources/commit/3ce3764c3473267b1c51b0cd15b360e13b7df159">3ce3764</a>:'avoid autoloading  of non-pacakges'(Singular/iparith.cc)
+ 1. ~~2012-08-31 22:36:15 +0200,<a href="https://github.com/Singular/Sources/commit/3ce3764c3473267b1c51b0cd15b360e13b7df159">3ce3764</a>:'avoid autoloading  of non-pacakges'(Singular/iparith.cc)~~
  1. 2012-09-05 17:22:53 +0200,<a href="https://github.com/Singular/Sources/commit/6a730d35ec1276b8b0966a8086d2c9e2e1f9ec83">6a730d3</a>:'new version of grobcob.lib'(Singular/LIB/grobcov.lib)
  1. 2012-09-07 14:52:32 +0200,<a href="https://github.com/Singular/Sources/commit/58ab968c91a40ca06fc7a30d5982f6916780ea64">58ab968</a>:'fix: tests for gfan patch'(Tst/Old/m96si.res.gz.uu Tst/Old/m96si.stat Tst/Old/proc.res.gz.uu Tst/Old/proc.stat)
  1. 2012-09-17 16:34:50 +0200,<a href="https://github.com/Singular/Sources/commit/d948d94ea769341dfdaa9868c9ab0853450340e0">d948d94</a>:'fix: countedref doc'(doc/Makefile.in doc/countedref.doc doc/pyobject.doc doc/types.doc)
