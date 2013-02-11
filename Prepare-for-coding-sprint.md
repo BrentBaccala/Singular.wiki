@@ -11,6 +11,8 @@ Here we tried to list some tools/packages/setup-configurations that might be hel
 ## Additional (for SW-related git repository): 
  * own github forks of `Singular/Sources` for exchanging code pushing & sending pull requests
  * added TC remote repository for testing
+ 
+Note: one might require github and TC accounts for some tasks
 
 see also [[Development model]]
 
