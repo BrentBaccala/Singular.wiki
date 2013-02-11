@@ -8,6 +8,7 @@ Note: In order to avoid desperate last-minute setting up before the coding sprin
  * many tests fail due to missing commits from master (see [[cherry]])!!!
     * either go through commits (a lot of commits)
     * or for each fail search missing stuff (dengerous!!!)
+    * how to deal with Hans's commits (too many of them + might be difficult to check)
  * Examples of known issues which are probably due to missing commits:
    1. Manual/testNCfac.tst ?
    1. O: dump/read/write* output difference: Old/m24si.tst 
