@@ -1,3 +1,7 @@
+## Place:
+
+[[http://www.schlossthurnau.de/]]
+
 ## Participants:
 
 * Mohamed Barakat
@@ -17,3 +21,10 @@
 * Yue Ren
 
 * Hans Schoenemann
+
+## Transportation:
+
+* Janko's car: 
+
+* Yue's car:
+
