@@ -4,23 +4,23 @@
 
 ## Participants:
 
-* Mohamed Barakat
+* Mohamed Barakat (18.02.-20.02.2013)
 
-* Janko Boehm
+* Janko Boehm (18.02.-23.02.2013)
 
-* Wolfram Decker
+* Wolfram Decker (19.02.-20.02.2013)
 
-* Burcin Eröcal
+* Burcin Eröcal (18.02.-23.02.2013)
 
-* Claus Fieker
+* Claus Fieker (19. oder 20.02.-23.02.2013)
 
-* Martin Lee
+* Martin Lee (18.02.-23.02.2013)
 
-* Oleksandr Motsak
+* Oleksandr Motsak (18.02.-23.02.2013)
 
-* Yue Ren
+* Yue Ren (18.02.-23.02.2013)
 
-* Hans Schoenemann
+* Hans Schoenemann (18.02.-23.02.2013)
 
 ## Transportation:
 
