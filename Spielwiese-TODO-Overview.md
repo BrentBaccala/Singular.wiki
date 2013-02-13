@@ -21,6 +21,7 @@ Note: In order to avoid desperate last-minute setting up before the coding sprin
   * ZZ-coefficients (intersectZ, minassZ, radicalZ, primdecZ, ringZ).
   * chineseRemainder
   * imap
+  * Groebner walk
 
 ## Missing (?) Commits:
 
