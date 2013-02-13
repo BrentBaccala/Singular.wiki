@@ -24,7 +24,7 @@
 
 ## Transportation:
 
-* Janko's car: 
+* Janko's car: Janko, Hans, Wolfram / Claus
 
-* Yue's car:
+* Yue's car: Yue, Oleksandr, Martin, Burcin
 
