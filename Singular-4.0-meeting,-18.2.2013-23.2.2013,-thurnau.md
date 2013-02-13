@@ -28,6 +28,8 @@
 
 * Yue's car: Yue, Oleksandr, Martin, Burcin
 
+Please give a notice to Christoph if you go by car and which one you are joining.
+
 ## Todo:
 
 * [[Spielwiese TODO Overview]]
