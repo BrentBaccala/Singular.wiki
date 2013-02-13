@@ -18,3 +18,4 @@ These pages are oriented towards developers. See [the Singular web site](http://
 * [Gap,-Polymake-and-Singular-meeting (Berlin)](https://github.com/Singular/Sources/wiki/Gap,-Polymake-and-Singular-meeting,-29-30.03.2012,-Berlin)
 * [[3rd Singular Polymake GAP meeting, 27 31. August 2012, St Andrews]]
 * [[4th Singular GAP meeting, 7 till 11 January 2013, Aachen]]
+* [[Singular 4.0 Meeting, 18.2.2013 23.2.2013, Thurnau]]
