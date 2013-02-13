@@ -34,4 +34,8 @@ Please give a notice to Christoph if you go by car and which one you are joining
 
 * [[Spielwiese TODO Overview]]
 
+## Extras:
 
+[[http://de.wikipedia.org/wiki/Plassenburg]]
+
+[[http://de.wikipedia.org/wiki/Ochsenkopf_%28Fichtelgebirge%29]]
