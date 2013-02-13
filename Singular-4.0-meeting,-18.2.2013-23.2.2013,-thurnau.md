@@ -8,7 +8,7 @@
 
 * Janko Boehm (18.02.-23.02.2013)
 
-* Wolfram Decker (19.02.-20.02.2013)
+* Wolfram Decker (18.02.-19.02.2013)
 
 * Burcin Eröcal (18.02.-23.02.2013)
 
