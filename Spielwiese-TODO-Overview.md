@@ -2,6 +2,25 @@
 
 Note: In order to avoid desperate last-minute setting up before the coding sprint, please consider checking resp. setting up according to [[Prepare for coding sprint]]
 
+## Participants:
+
+* Mohamed Barakat
+
+* Janko Boehm
+
+* Wolfram Decker
+
+* Burcin Eröcal
+
+* Claus Fieker
+
+* Martin Lee
+
+* Oleksandr Motsak
+
+* Yue Ren
+
+* Hans Schoenemann
 
 ## Summary:
 
