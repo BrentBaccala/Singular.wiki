@@ -3,6 +3,25 @@
 Note: In order to avoid desperate last-minute setting up before the coding sprint, please consider checking resp. setting up according to [[Prepare for coding sprint]]
 
 
+## Summary:
+
+* Documentation: Take from master branch, remove MP, sort out differences
+
+* Libraries: Basically done, remove MP. Reimplement Watchdog, Timestd (uses MP, now simpler).
+
+* Paths: Discuss, build version should work like installed version.
+
+* Bugs: see below.
+
+* Links/Signals: Take from master and adjust. Important for parallel.lib.
+
+* Field extensions: Present stuff (sparse) should work to compare with new version (dense).
+
+* Important bugs:
+  * ZZ-coefficients (intersectZ, minassZ, radicalZ, primdecZ, ringZ).
+  * chineseRemainder
+  * imap
+
 ## Missing (?) Commits:
 
  * many tests fail due to missing commits from master (see [[cherry]])!!!
