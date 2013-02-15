@@ -10,7 +10,7 @@
 
 * Wolfram Decker (18.02.-19.02.2013)
 
-* Burcin Eröcal (18.02.-23.02.2013)
+* Burcin Eröcal (remotely)
 
 * Claus Fieker (19. oder 20.02.-23.02.2013)
 
@@ -26,7 +26,7 @@
 
 * Janko's car: Janko, Hans, Wolfram / Claus
 
-* Yue's car: Yue, Oleksandr, Martin, Burcin
+* Yue's car: Yue, Oleksandr, Martin
 
 Please give a notice to Christoph if you go by car and which one you are joining.
 
