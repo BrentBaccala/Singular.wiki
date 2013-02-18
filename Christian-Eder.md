@@ -1,6 +1,6 @@
 # 'Missing' (?) commits for Author: 'Christian Eder' 
 
- 1. 2011-12-07 14:58:54 +0100,<a href="https://github.com/Singular/Sources/commit/ac830bd1a8625802157482fdee6288e45833a91c">ac830bd</a>:'fixes problem with indepSet: Trac #387'(kernel/hdegree.cc)
+ 1. ~~2011-12-07 14:58:54 +0100,<a href="https://github.com/Singular/Sources/commit/ac830bd1a8625802157482fdee6288e45833a91c">ac830bd</a>:'fixes problem with indepSet: Trac #387'(kernel/hdegree.cc)~~
    * 2011-12-08 12:59:47 +0100,Christian Eder,<a href="https://github.com/Singular/Sources/commit/9b58b4bc56ae550c1418ff04a0f81167707677e2">9b58b4b</a> (kernel/hdegree.cc) : fixes problem with indepSet: Trac #387
  1. 2011-12-21 12:21:00 +0100,<a href="https://github.com/Singular/Sources/commit/8979f915ce2f6a748d5f5ffea4cd373995aaa8d9">8979f91</a>:'modstd.lib: Example in modpStd has been changed. symodstd.lib: Library for computing Groebner basis of symmetric ideals.'(Singular/LIB/modstd.lib Singular/LIB/symodstd.lib Tst/Short/symodstd.tst)
  1. 2012-05-15 15:18:56 +0200,<a href="https://github.com/Singular/Sources/commit/1b53b7d4fd9bd1af0a8dbac02bd26cca5dfda5d3">1b53b7d</a>:'fixes typo in abortion printout'(Singular/cntrlc.cc)
