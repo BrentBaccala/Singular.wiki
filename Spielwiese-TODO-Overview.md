@@ -152,7 +152,7 @@ here are some tips to make the hunt easier:
 ## 'New' probably due to missing commits (see above):
 
 
- 1. Manual/CornacchiaModified.tst
+ 1. Manual/CornacchiaModified.tst (line 236 in atkins.lib in example: -(D mod 2) = 1 in master, but = -1 in spielwiese)
  1. Manual/Schoof.tst
  1. ~~Manual/Tracing_of_procedures.tst~~ (invalid results, Yue)
  1. Manual/bigint_operations.tst
