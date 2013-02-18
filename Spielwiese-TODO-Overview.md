@@ -160,7 +160,7 @@ here are some tips to make the hunt easier:
  1. Manual/coeffmod.tst
  1. Manual/facFirstShift.tst
  1. Manual/facSubWeyl.tst
- 1. Manual/listvar.tst
+ 1. ~~Manual/listvar.tst~~ (done, Yue)
  1. Manual/powerpolyX.tst
  1. Short/bug_tr329.tst
  1. Short/ncfactor_example2_7FromMaster_s.tst
