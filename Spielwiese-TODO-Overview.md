@@ -190,7 +190,7 @@ here are some tips to make the hunt easier:
  
 
  1. Buch/Example_1_9_31.tst
- 1. BuchDL/Ex_L6.tst (update the test for SW and regenerate. easy todo!)
+ 1. ~~BuchDL/Ex_L6.tst O.~~ 
  1. BuchDL/Ex_L9.tst
  1. Manual/AGcode_Omega.tst
  1. Manual/frwalk.tst
@@ -218,7 +218,7 @@ here are some tips to make the hunt easier:
  1. Short/imap.tst
  1. Short/ncfactor_example_all_procedures_s.tst
  1. Short/ncfactor_inhomog_s.tst
- 1. Short/rInit.tst
+ 1. Short/rInit.tst (Hans)
  1. Short/ringmod2m.tst
  1. Short/ringz.tst
 
