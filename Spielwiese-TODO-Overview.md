@@ -215,7 +215,7 @@ here are some tips to make the hunt easier:
  1. Short/brnoeth_s.tst
  1. Short/equising_s.tst
  1. Short/gcdp_s.tst
- 1. Short/imap.tst
+ 1. Short/imap.tst (Yue, Janko)
  1. Short/ncfactor_example_all_procedures_s.tst
  1. Short/ncfactor_inhomog_s.tst
  1. Short/rInit.tst (Hans)
