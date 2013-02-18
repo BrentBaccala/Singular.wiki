@@ -162,7 +162,7 @@ here are some tips to make the hunt easier:
  1. Manual/facSubWeyl.tst
  1. ~~Manual/listvar.tst~~ (invalid results, Yue)
  1. Manual/powerpolyX.tst (difference in res: +2x instead of -3x; calculations done modulo 5)
- 1. Short/bug_tr329.tst (minimal failing code: "ring r=(0,c),x,dp; 1/3<1/2;") 
+ 1. Short/bug_tr329.tst (commit is imported to spielwiese, see 2fd733a; minimal failing code: "ring r=(0,c),x,dp; 1/3<1/2;") 
  1. Short/ncfactor_example2_7FromMaster_s.tst
  1. Short/ncfactor_koepfShift_s.tst
  1. Short/ncfactor_koepf_s.tst
