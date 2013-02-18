@@ -202,7 +202,7 @@ here are some tips to make the hunt easier:
  1. Manual/radicalZ.tst
  1. Manual/syz_BR_PLURAL_BR.tst
  1. Manual/testNCfac.tst
- 1. New/bigints.tst (bin dabei, Yue)
+ 1. ~~New/bigints.tst~~ (fertig, Yue)
  1. Old/agnes.tst
  1. Old/algnorm.tst
  1. Old/longalg.tst
