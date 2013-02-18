@@ -196,7 +196,7 @@ here are some tips to make the hunt easier:
  1. Manual/frwalk.tst
  1. Manual/intersectZ.tst
  1. Manual/minAssZ.tst
- 1. Manual/paraPlaneCurve.tst
+ 1. Manual/paraPlaneCurve.tst (J.)
  1. Manual/primdecZ.tst
  1. Manual/primeClosure.tst
  1. Manual/radicalZ.tst
