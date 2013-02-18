@@ -179,7 +179,7 @@ here are some tips to make the hunt easier:
  1. Manual/package_declarations.tst
  1. Manual/rationalPointConic.tst
  1. Old/m24si.tst
- 1. Short/alias.tst
+ 1. ~~Short/alias.tst~~ (note: running through -teq fails in both master and spielwiese, if not run in Sources folder)
  1. Short/bug_tr357.tst
  1. Short/paraplan_s.tst
             
