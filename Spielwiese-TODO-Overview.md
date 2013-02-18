@@ -48,7 +48,7 @@ Note: In order to avoid desperate last-minute setting up before the coding sprin
  * possibly different option selected
 
 Example tests: 
- 1. Manual/Tracing_of_procedures.tst (!)
+ 1. Manual/Tracing_of_procedures.tst (!) (Yue)
  1. Old/weight2.tst
  
  1. ~~Old/res.tst, Old/res2.tst, Old/std_test.tst, Old/Example_3_2_3.tst~~ (fixed already) 
@@ -154,7 +154,7 @@ here are some tips to make the hunt easier:
 
  1. Manual/CornacchiaModified.tst
  1. Manual/Schoof.tst
- 1. Manual/Tracing_of_procedures.tst
+ 1. Manual/Tracing_of_procedures.tst (Yue)
  1. Manual/bigint_operations.tst
  1. Manual/chineseRem.tst
  1. Manual/coeffmod.tst
