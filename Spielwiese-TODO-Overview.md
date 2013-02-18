@@ -161,7 +161,7 @@ here are some tips to make the hunt easier:
  1. Manual/facFirstShift.tst
  1. Manual/facSubWeyl.tst
  1. ~~Manual/listvar.tst~~ (invalid results, Yue)
- 1. Manual/powerpolyX.tst
+ 1. Manual/powerpolyX.tst (difference in res: +2x instead of -3x; calculations done modulo 5)
  1. Short/bug_tr329.tst
  1. Short/ncfactor_example2_7FromMaster_s.tst
  1. Short/ncfactor_koepfShift_s.tst
