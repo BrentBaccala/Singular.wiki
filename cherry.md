@@ -5,7 +5,7 @@ Here is a list of authored suspicious commits for the following status:
 * [[Andreas-Steenpass]] (O., under investigation)
 * ~~[[Bernhard-R.-Link]]~~ (mostly changes in `doc/`, that is, for later)
 * ~~[[Burcin-Erocal]]~~
-* [[Christian-Eder]]
+* ~~[[Christian-Eder]]~~
 * [[Daniel-Andres]]
 * [[Hans-Schoenemann]]
 * [[Janko-Boehm]]
