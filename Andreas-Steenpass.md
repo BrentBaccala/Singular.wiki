@@ -1,7 +1,10 @@
 # 'Missing' (?) commits for Author: 'Andreas Steenpass' 
 
  1. 2012-01-09 11:53:54 +0100,<a href="https://github.com/Singular/Sources/commit/2144d30ba54d607307c3c7e5735a1e905e4c38b8">2144d30</a>:'fix bug in symodstd.lib'(Singular/LIB/symodstd.lib)
- 1. ~~2012-05-23 16:44:02 +0200,<a href="https://github.com/Singular/Sources/commit/2bdcaee13422a7ec7d950e5652db9d46e1f104ba">2bdcaee</a>:'fix: recursive close() for ssi forks'(Singular/ssiLink.cc)~~ (O.)
+
+The following is under investigation by O.
+
+ 1. 2012-05-23 16:44:02 +0200,<a href="https://github.com/Singular/Sources/commit/2bdcaee13422a7ec7d950e5652db9d46e1f104ba">2bdcaee</a>:'fix: recursive close() for ssi forks'(Singular/ssiLink.cc)
  1. ~~2012-06-11 09:39:45 +0200,<a href="https://github.com/Singular/Sources/commit/4e67745913f08cbbd8f2e217de73364dd020d361">4e67745</a>:'fix: Singular/minpoly.{cc|h}'(Singular/minpoly.cc Singular/minpoly.h)~~
    * 2012-06-13 09:31:39 +0200,Hans Schoenemann,<a href="https://github.com/Singular/Sources/commit/f613a24e696baaddc60dd935626c4215d1f5840b">f613a24</a> (Singular/minpoly.cc Singular/minpoly.h) : fix: Singular/minpoly.{cc|h}
  1. 2012-06-26 12:10:15 +0200,<a href="https://github.com/Singular/Sources/commit/e18c9a7777b6003b3c7a2d2dd4acf85ec71473c1">e18c9a7</a>:'chg: do not sleep when closing ssi:connect links'(Singular/ssiLink.cc)
