@@ -5,7 +5,7 @@
  3. ~~2012-12-11 20:48:00 +0100,<a href="https://github.com/Singular/Sources/commit/f71450e4b4b7ae7b098b62997914246d5b59892c">f71450e</a>:'minor changes'(Singular/LIB/dmodloc.lib)~~ (obsolete, decided by Mohamed)
  4. ~~2012-12-12 16:16:08 +0100,<a href="https://github.com/Singular/Sources/commit/01a5aaa72c754a210a28c4c430c7e97f905e4ea9">01a5aaa</a>:'fix: typos'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib)~~ (obsolete, decided by Mohamed)
  5. ~~2012-12-12 17:55:51 +0100,<a href="https://github.com/Singular/Sources/commit/9e4de2bfd3fd3ce5827960426487321d8ef298a2">9e4de2b</a>:'fix formalities'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib)~~ (obsolete, decided by Mohamed)
- 6. 2012-12-12 18:08:01 +0100,<a href="https://github.com/Singular/Sources/commit/f37064c53bf8591f1c98d1f1c0e6c13abcd5eac8">f37064c</a>:'fix formalities'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib)
+ 6. ~~2012-12-12 18:08:01 +0100,<a href="https://github.com/Singular/Sources/commit/f37064c53bf8591f1c98d1f1c0e6c13abcd5eac8">f37064c</a>:'fix formalities'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib)~~ (obsolete, decided by Mohamed)
  7. 2012-12-12 18:24:52 +0100,<a href="https://github.com/Singular/Sources/commit/c9506c210f27e6945599696dd10d7c9146910e19">c9506c2</a>:'formalities'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib)
  8. 2012-12-17 19:52:23 +0100,<a href="https://github.com/Singular/Sources/commit/f061a3cc8f8d4e7173d60c44aa399c686c13f422">f061a3c</a>:'documentation'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib)
    * 2012-11-08 22:20:37 +0100,Zoltán Kovács,<a href="https://github.com/Singular/Sources/commit/f4f1c1ec9b2d7be3be1f0eccd74a710d8ef4a6b3">f4f1c1e</a> (Singular/feOptTab.h doc/singular.man) : Adding more documentation for --no-shell
