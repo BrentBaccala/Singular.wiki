@@ -1,6 +1,6 @@
 # 'Missing' (?) commits for Author: 'Janko Boehm' 
 
- 1. 2012-02-24 17:29:22 +0100,<a href="https://github.com/Singular/Sources/commit/109f7cf47030b9dfc0b51ffe797592f098f07acb">109f7cf</a>:'new: divisors.lib'(Singular/LIB/divisors.lib)
+ 1. ~~2012-02-24 17:29:22 +0100,<a href="https://github.com/Singular/Sources/commit/109f7cf47030b9dfc0b51ffe797592f098f07acb">109f7cf</a>:'new: divisors.lib'(Singular/LIB/divisors.lib)~~
  1. 2012-02-24 17:46:21 +0100,<a href="https://github.com/Singular/Sources/commit/ef8628503a95ebd3d5fcf0959c38392e955c5616">ef86285</a>:'minor changes'(Singular/LIB/divisors.lib)
    * 2012-10-04 20:00:57 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/f7a3f2c3bd5758d1e77832d52f4959f79e8c7768">f7a3f2c</a> (libpolys/polys/monomials/p_polys.cc libpolys/polys/monomials/p_polys.h) : Minor changes to p_Lcm for (module) monomials
    * 2012-05-23 17:42:26 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/5998134399af73455bd45b86419f1c2d580ea52d">5998134</a> (Singular/attrib.cc Singular/attrib.h libpolys/polys/monomials/p_polys.cc libpolys/polys/monomials/p_polys.h libpolys/polys/monomials/ring.cc libpolys/polys/simpleideals.cc libpolys/polys/simpleideals.h) : minor changes/improvements
