@@ -1,6 +1,6 @@
 # 'Missing' (?) commits for Author: 'Viktor Levandovskyy' 
 
- 1. 2012-09-11 17:27:07 +0200,<a href="https://github.com/Singular/Sources/commit/5c89c0730441496cc67396b2f06dff6b8af97b26">5c89c07</a>:'levandov: new libs from Aachen'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib Singular/LIB/purityfiltration.lib)
+ 1. ~~2012-09-11 17:27:07 +0200,<a href="https://github.com/Singular/Sources/commit/5c89c0730441496cc67396b2f06dff6b8af97b26">5c89c07</a>:'levandov: new libs from Aachen'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib Singular/LIB/purityfiltration.lib)~~ (already in spielwiese, checked by Mohamed)
  2. 2012-09-11 17:28:04 +0200,<a href="https://github.com/Singular/Sources/commit/4deb3859f3c1141d3566218795219ad75949fbbc">4deb385</a>:'levandov: syz-driven update for annfsBMI'(Singular/LIB/dmod.lib)
  3. 2012-09-12 17:48:08 +0200,<a href="https://github.com/Singular/Sources/commit/d00b4a32c63c3ead0cb1e7f760a1a4ddc47a1d42">d00b4a3</a>:'levandov: added test procedure'(Singular/LIB/purityfiltration.lib)
  4. 2012-10-09 19:00:09 +0200,<a href="https://github.com/Singular/Sources/commit/818deed0eacc5a985e8b9941828fa5c994c4b03e">818deed</a>:'*levandov: moduloSlim fix'(Singular/LIB/nctools.lib)
@@ -18,4 +18,3 @@
  16. 2012-12-07 22:05:07 +0100,<a href="https://github.com/Singular/Sources/commit/558c1def64969db7cf282507de74f9e80c70ace2">558c1de</a>:'*levandov: fixes to libs'(Singular/LIB/bimodules.lib Singular/LIB/ncfactor.lib)
  17. 2012-12-07 22:10:14 +0100,<a href="https://github.com/Singular/Sources/commit/f65a663957a7cfd7f248da56c773dc94a31c6e98">f65a663</a>:'*levandov: new files'(Tst/Short/ncfactor_example_all_procedures_s.res.gz.uu Tst/Short/ncfactor_inhomog_s.res.gz.uu)
  18. 2012-12-07 22:14:15 +0100,<a href="https://github.com/Singular/Sources/commit/92723f618b0d0805fffa0c16fb6c6dae29ace72d">92723f6</a>:'*levandov: new test files for ncfactor lib'(Tst/Short/ncfactor_example2_7FromMaster_s.res.gz.uu Tst/Short/ncfactor_koepfShift_s.res.gz.uu Tst/Short/ncfactor_koepf_s.res.gz.uu Tst/Short/ncfactor_tsai_s.res.gz.uu)
-
