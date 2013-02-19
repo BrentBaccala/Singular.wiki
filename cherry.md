@@ -3,7 +3,7 @@ Here is a list of authored suspicious commits for the following status:
 * [[Adrian-Popescu]]
 * ~~[[Alexander-Dreyer]]~~
 * [[Andreas-Steenpass]]
-* [[Bernhard-R.-Link]]
+* ~~[[Bernhard-R.-Link]]~~ (mostly changes in `doc/`, that is, for later)
 * ~~[[Burcin-Erocal]]~~
 * [[Christian-Eder]]
 * [[Daniel-Andres]]
