@@ -1,7 +1,7 @@
 # 'Missing' (?) commits for Author: 'Daniel Andres' 
 
  1. ~~2012-12-11 20:38:19 +0100,<a href="https://github.com/Singular/Sources/commit/577610c92567a356d73acb33fa237a3d0b79017b">577610c</a>:'updated docu + bugfixes'(dmodloc.lib ncpreim.lib)~~ (cherry-picked to 3dcd82cc5)
- 2. 2012-12-11 20:45:13 +0100,<a href="https://github.com/Singular/Sources/commit/c4631fc816cf1f61342ee74b842771e42d76e32d">c4631fc</a>:'mv files to right folder'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib dmodloc.lib ncpreim.lib)
+ 2. ~~2012-12-11 20:45:13 +0100,<a href="https://github.com/Singular/Sources/commit/c4631fc816cf1f61342ee74b842771e42d76e32d">c4631fc</a>:'mv files to right folder'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib dmodloc.lib ncpreim.lib)~~ (cherry-picked to 77a4a9)
  3. 2012-12-11 20:48:00 +0100,<a href="https://github.com/Singular/Sources/commit/f71450e4b4b7ae7b098b62997914246d5b59892c">f71450e</a>:'minor changes'(Singular/LIB/dmodloc.lib)
    * 2012-10-04 20:00:57 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/f7a3f2c3bd5758d1e77832d52f4959f79e8c7768">f7a3f2c</a> (libpolys/polys/monomials/p_polys.cc libpolys/polys/monomials/p_polys.h) : Minor changes to p_Lcm for (module) monomials
    * 2012-05-23 17:42:26 +0200,Oleksandr Motsak,<a href="https://github.com/Singular/Sources/commit/5998134399af73455bd45b86419f1c2d580ea52d">5998134</a> (Singular/attrib.cc Singular/attrib.h libpolys/polys/monomials/p_polys.cc libpolys/polys/monomials/p_polys.h libpolys/polys/monomials/ring.cc libpolys/polys/simpleideals.cc libpolys/polys/simpleideals.h) : minor changes/improvements
