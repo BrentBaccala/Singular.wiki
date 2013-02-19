@@ -6,12 +6,12 @@ Here is a list of authored suspicious commits for the following status:
 * ~~[[Bernhard-R.-Link]]~~ (mostly changes in `doc/`, that is, for later)
 * ~~[[Burcin-Erocal]]~~
 * ~~[[Christian-Eder]]~~
-* [[Daniel-Andres]]
-* [[Hans-Schoenemann]]
-* [[Janko-Boehm]]
+* [[Daniel-Andres]] (Mohamed?)
+* [[Hans-Schoenemann]] (mostly done by Hans: only code changes)
+* [[Janko-Boehm]] (Janko?)
 * [[Max-Horn]] (Mostly done by O.)
 * ~~[[Mohamed-Barakat]]~~
-* [[Viktor-Levandovskyy]]
+* [[Viktor-Levandovskyy]] (Mohamed?)
 * [[Yue-Ren]] (there's no need to consider these commits. By the time the coding sprint starts, Yue will have a convex package for `spielwiese` reflecting the latest version available in `master`)
 
 * [[Martin-Lee]]  (including `mlee`)
