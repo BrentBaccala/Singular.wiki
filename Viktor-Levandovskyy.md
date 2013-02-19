@@ -1,7 +1,7 @@
 # 'Missing' (?) commits for Author: 'Viktor Levandovskyy' 
 
  1. ~~2012-09-11 17:27:07 +0200,<a href="https://github.com/Singular/Sources/commit/5c89c0730441496cc67396b2f06dff6b8af97b26">5c89c07</a>:'levandov: new libs from Aachen'(Singular/LIB/dmodloc.lib Singular/LIB/ncpreim.lib Singular/LIB/purityfiltration.lib)~~ (already in spielwiese, checked by Mohamed)
- 2. 2012-09-11 17:28:04 +0200,<a href="https://github.com/Singular/Sources/commit/4deb3859f3c1141d3566218795219ad75949fbbc">4deb385</a>:'levandov: syz-driven update for annfsBMI'(Singular/LIB/dmod.lib)
+ 2. ~~2012-09-11 17:28:04 +0200,<a href="https://github.com/Singular/Sources/commit/4deb3859f3c1141d3566218795219ad75949fbbc">4deb385</a>:'levandov: syz-driven update for annfsBMI'(Singular/LIB/dmod.lib)~~ (already in spielwiese, checked by Mohamed)
  3. 2012-09-12 17:48:08 +0200,<a href="https://github.com/Singular/Sources/commit/d00b4a32c63c3ead0cb1e7f760a1a4ddc47a1d42">d00b4a3</a>:'levandov: added test procedure'(Singular/LIB/purityfiltration.lib)
  4. 2012-10-09 19:00:09 +0200,<a href="https://github.com/Singular/Sources/commit/818deed0eacc5a985e8b9941828fa5c994c4b03e">818deed</a>:'*levandov: moduloSlim fix'(Singular/LIB/nctools.lib)
  5. 2012-10-12 19:51:20 +0200,<a href="https://github.com/Singular/Sources/commit/42f10b339995b9336c613d3121c795c6c7ebfe74">42f10b3</a>:'*levandov: updated bibliography entries'(doc/letterplace.doc)
