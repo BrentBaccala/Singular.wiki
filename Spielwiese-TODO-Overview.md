@@ -152,16 +152,16 @@ here are some tips to make the hunt easier:
 ## 'New' probably due to missing commits (see above):
 
 
- 1. Manual/CornacchiaModified.tst (line 236 in atkins.lib in example: -(D mod 2) = 1 in master, but = -1 in spielwiese)
- 1. Manual/Schoof.tst
+ 1. ~~Manual/CornacchiaModified.tst~~ (line 236 in atkins.lib in example: -(D mod 2) = 1 in master, but = -1 in spielwiese)
+ 1. ~~Manual/Schoof.tst~~
  1. ~~Manual/Tracing_of_procedures.tst~~ (invalid results, Yue)
- 1. Manual/bigint_operations.tst
- 1. Manual/chineseRem.tst
- 1. Manual/coeffmod.tst
+ 1. ~~Manual/bigint_operations.tst~~
+ 1. ~~Manual/chineseRem.tst~~
+ 1. ~~Manual/coeffmod.tst~~
  1. Manual/facFirstShift.tst
  1. Manual/facSubWeyl.tst
  1. ~~Manual/listvar.tst~~ (invalid results, Yue)
- 1. Manual/powerpolyX.tst (difference in res: +2x instead of -3x; calculations done modulo 5)
+ 1. ~~Manual/powerpolyX.tst~~ (difference in res: +2x instead of -3x; calculations done modulo 5)
  1. Short/bug_tr329.tst (commit is imported to spielwiese, see 2fd733a; minimal failing code: "ring r=(0,c),x,dp; 1/3<1/2;") 
  1. Short/ncfactor_example2_7FromMaster_s.tst
  1. Short/ncfactor_koepfShift_s.tst
