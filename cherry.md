@@ -6,7 +6,7 @@ Here is a list of authored suspicious commits for the following status:
 * ~~[[Bernhard-R.-Link]]~~ (mostly changes in `doc/`, that is, for later)
 * ~~[[Burcin-Erocal]]~~
 * ~~[[Christian-Eder]]~~
-* [[Daniel-Andres]] (Mohamed?)
+* ~~[[Daniel-Andres]]~~
 * [[Hans-Schoenemann]] (mostly done by Hans: only code changes)
 * [[Janko-Boehm]] (Janko?)
 * [[Max-Horn]] (Mostly done by O.)
