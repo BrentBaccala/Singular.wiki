@@ -142,7 +142,7 @@ NOTE: building a suitable 32-bit python on 64 Linux required manual corrections 
 here are some tips to make the hunt easier:
 
  * configure with ```"CFLAGS=-Wno-unused-function -Wno-unused-parameter -Wno-unused-variable" "CXXFLAGS=-Wno-unused-function -Wno-unused-parameter -Wno-unused-variable"```
- * make with something like ```make -j -l 5 LIBTOOLFLAGS=--silent QUIET=yes -s V=0``` (substitute that 5 with the number of cores on your CPU)
+ * make with something like ```make -j 1 LIBTOOLFLAGS=--silent QUIET=yes -s V=0 >log 2>&1 ``` 
  * best to use clang - configure with ```'CC=clang' 'CXX=clang++'```
 
 
