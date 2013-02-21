@@ -19,7 +19,7 @@ Note: In order to avoid desperate last-minute setting up before the coding sprin
 * Important bugs:
   * ZZ-coefficients (intersectZ, minassZ, radicalZ, primdecZ, ringZ).
   * chineseRemainder
-  * imap
+  * ~~imap~~ (done)
   * Groebner walk (discuss with Gerhard)
 
 ## Missing (?) Commits:
@@ -54,8 +54,8 @@ Example tests:
  1. ~~Old/res.tst, Old/res2.tst, Old/std_test.tst, Old/Example_3_2_3.tst~~ (fixed already) 
 
 ## Maps between different rings
- * imap/fetch
- * map
+ * ~~imap/fetch~~
+ * ~~map~~ (mlee: done)
  
 ## stuff modifying the ring structure
  * Groebner walk: currently completely broken 
