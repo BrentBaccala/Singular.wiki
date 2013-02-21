@@ -191,34 +191,37 @@ here are some tips to make the hunt easier:
 
  1. Buch/Example_1_9_31.tst
  1. ~~BuchDL/Ex_L6.tst O.~~ 
- 1. BuchDL/Ex_L9.tst
- 1. Manual/AGcode_Omega.tst
+ 1. ~~BuchDL/Ex_L9.tst~~
+ 1. ~~Manual/AGcode_Omega.tst~~
  1. Manual/frwalk.tst
  1. Manual/intersectZ.tst
  1. Manual/minAssZ.tst
  1. Manual/paraPlaneCurve.tst (J.)
+ 1. New/quotient_cleardenom.tst
+ 1. New/sat_cleardenom.tst
+ 1. New/syz_cleardenom.tst
  1. Manual/primdecZ.tst
  1. Manual/primeClosure.tst
  1. Manual/radicalZ.tst
  1. Manual/syz_BR_PLURAL_BR.tst
  1. Manual/testNCfac.tst
- 1. ~~New/bigints.tst~~ (fertig, Yue)
- 1. Old/agnes.tst
+ 1. ~~New/bigints.tst~~
+ 1. ~~Old/agnes.tst~~
  1. Old/algnorm.tst
  1. Old/longalg.tst
- 1. Old/palg.tst
+ 1. ~~Old/palg.tst~~
  1. Old/weight2.tst
  1. Old/zahlen0.tst
  1. Plural/Syz-qso3-q3.tst
  1. Plural/doc-std.tst
  1. Plural/doc-syz.tst
  1. Short/brnoeth_s.tst
- 1. Short/equising_s.tst
+ 1. ~~Short/equising_s.tst~~
  1. Short/gcdp_s.tst
- 1. Short/imap.tst (Yue, Janko)
+ 1. ~~Short/imap.tst~~
  1. Short/ncfactor_example_all_procedures_s.tst
  1. Short/ncfactor_inhomog_s.tst
- 1. Short/rInit.tst (Hans)
+ 1. ~~Short/rInit.tst~~
  1. Short/ringmod2m.tst
  1. Short/ringz.tst
 
