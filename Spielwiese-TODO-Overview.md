@@ -132,8 +132,8 @@ NOTE: building a suitable 32-bit python on 64 Linux required manual corrections 
  * use SW (libSingular +....) instead of late libsingular in cython library layer (?)
 
 
-## Warnings elimination (easy task for people with a bit of C/C++ understanding) (currently on it, Yue)
- 1. choose a single simple warning occurring in multiple places and assign it to you (e.g. by writing about it here)
+## Warnings elimination (easy task for people with a bit of C/C++ understanding) 
+ 1. choose a single simple warning occurring in multiple places and assign it to you (e.g. by writing about it here) (currently on it, Yue)
  1. investigate the issue 
  1. find the best solution 
  1. in a non-trivial case: discuss it with others 
