@@ -196,6 +196,7 @@ here are some tips to make the hunt easier:
  1. Manual/frwalk.tst
  1. ~~Manual/intersectZ.tst~~
  1. ~~Manual/minAssZ.tst~~
+ 1. ~~New/stdZ.tst~~
  1. Manual/paraPlaneCurve.tst
  1. ~~New/testParametrization_2.tst~~
  1. New/quotient_cleardenom.tst
