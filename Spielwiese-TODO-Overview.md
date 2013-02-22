@@ -197,11 +197,11 @@ here are some tips to make the hunt easier:
  1. ~~Manual/intersectZ.tst~~
  1. ~~Manual/minAssZ.tst~~
  1. ~~New/stdZ.tst~~
- 1. Manual/paraPlaneCurve.tst
+ 1. ~~Manual/paraPlaneCurve.tst~~
  1. ~~New/testParametrization_2.tst~~
- 1. New/quotient_cleardenom.tst
- 1. New/sat_cleardenom.tst
- 1. New/syz_cleardenom.tst
+ 1. ~~New/quotient_cleardenom.tst~~
+ 1. ~~New/sat_cleardenom.tst~~
+ 1. ~~New/syz_cleardenom.tst~~
  1. ~~Manual/primdecZ.tst~~
  1. Manual/primeClosure.tst
  1. ~~Manual/radicalZ.tst~~
@@ -220,7 +220,7 @@ here are some tips to make the hunt easier:
  1. Short/brnoeth_s.tst
  1. ~~Short/equising_s.tst~~
  1. ~~New/hnoether_transcendental.tst~~
- 1. Short/gcdp_s.tst
+ 1. ~~Short/gcdp_s.tst~~
  1. ~~Short/imap.tst~~
  1. Short/ncfactor_example_all_procedures_s.tst
  1. Short/ncfactor_inhomog_s.tst
