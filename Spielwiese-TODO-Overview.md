@@ -17,7 +17,7 @@ Note: In order to avoid desperate last-minute setting up before the coding sprin
 * Field extensions: Present stuff (sparse) should work to compare with new version (dense).
 
 * Important bugs:
-  * ZZ-coefficients (intersectZ, minassZ, radicalZ, primdecZ, ringZ).
+  * ~~ZZ-coefficients (intersectZ, minassZ, radicalZ, primdecZ, ringZ)~~ (done)
   * chineseRemainder
   * ~~imap~~ (done)
   * Groebner walk (discuss with Gerhard)
