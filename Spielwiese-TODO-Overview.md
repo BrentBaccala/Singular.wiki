@@ -68,7 +68,7 @@ Example tests:
  
 ## integer as coeff
  * ~~ringtype versus cf->type~~ mlee: got rid of ringtype 
- 1. minAssZ, ringz, ...
+ 1. ~~minAssZ, ringz, ...~~
  
 ## tranzedental/algebraic extensions
 
@@ -86,7 +86,7 @@ see also: [[Remaining failing tests with SW]]
 
  * qhweight/weights: overflow checks and/or use bigintmat 
  
- 1. Short/qhw_s.tst (mlee: seems to fail only on 32-bit now)
+ 1. ~~Short/qhw_s.tst (mlee: seems to fail only on 32-bit now)~~
  
  
 ## Check Python-related stuff (TODO: A.Dreyer?)
@@ -133,7 +133,7 @@ NOTE: building a suitable 32-bit python on 64 Linux required manual corrections 
 
 
 ## Warnings elimination (easy task for people with a bit of C/C++ understanding) 
- 1. choose a single simple warning occurring in multiple places and assign it to you (e.g. by writing about it here) (currently on unused variables and parameters, Yue)
+ 1. choose a single simple warning occurring in multiple places and assign it to you (e.g. by writing about it here)
  1. investigate the issue 
  1. find the best solution 
  1. in a non-trivial case: discuss it with others 
