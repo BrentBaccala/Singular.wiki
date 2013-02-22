@@ -193,7 +193,7 @@ here are some tips to make the hunt easier:
  1. ~~BuchDL/Ex_L6.tst O.~~ 
  1. ~~BuchDL/Ex_L9.tst~~
  1. ~~Manual/AGcode_Omega.tst~~
- 1. Manual/frwalk.tst
+ 1. ~~Manual/frwalk.tst~~
  1. ~~Manual/intersectZ.tst~~
  1. ~~Manual/minAssZ.tst~~
  1. ~~New/stdZ.tst~~
