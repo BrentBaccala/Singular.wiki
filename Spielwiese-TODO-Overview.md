@@ -215,7 +215,7 @@ here are some tips to make the hunt easier:
  1. Old/weight2.tst
  1. Old/zahlen0.tst
  1. Plural/Syz-qso3-q3.tst
- 1. Plural/doc-std.tst
+ 1. ~~Plural/doc-std.tst~~
  1. Plural/doc-syz.tst
  1. Short/brnoeth_s.tst
  1. ~~Short/equising_s.tst~~
