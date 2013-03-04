@@ -44,6 +44,8 @@ Please give a notice to Christoph if you go by car and which one you are joining
 
 * Porting to other architectures (cygwin problem...)
 
+* Integrate Alexander's fixes for signals
+
 ## New features after stable release:
 
 * Modularization.
