@@ -39,3 +39,7 @@ Please give a notice to Christoph if you go by car and which one you are joining
 [[http://de.wikipedia.org/wiki/Plassenburg]]
 
 [[http://de.wikipedia.org/wiki/Ochsenkopf_%28Fichtelgebirge%29]]
+
+## Photos:
+
+* [[http://www.mathematik.uni-kl.de/~boehm/photos/thurnau.zip]]
