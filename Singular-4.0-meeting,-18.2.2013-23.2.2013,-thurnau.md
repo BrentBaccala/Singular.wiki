@@ -34,6 +34,24 @@ Please give a notice to Christoph if you go by car and which one you are joining
 
 * [[Spielwiese TODO Overview]]
 
+## What next?
+
+* How to make the distribution?
+
+* Copy documentation from master and add a paragraph about news in v4.
+
+* Finish transcendental extensions.
+
+* Porting to other architectures (cygwin problem...)
+
+## New features after stable release:
+
+* Modularization.
+
+* Remove type qring.
+
+* Introduce new type coeffs
+
 ## Extras:
 
 [[http://de.wikipedia.org/wiki/Plassenburg]]
