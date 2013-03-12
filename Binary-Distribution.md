@@ -2,7 +2,7 @@
 
 ## Default Instalation Tree:
 
-(additional development files are marked with `(-dev)`)
+(additional development files are marked with `(-dev:)`)
 
 ```
 <PREFIX>
@@ -10,15 +10,14 @@
 │   ├── change_cost*
 │   ├── ESingular*
 │   ├── gen_test*
-│   ├── libpolys-config* (-dev)
-│   ├── libsingular-config* (-dev)
+│   ├── (-dev:) libpolys-config, libsingular-config*, Singularg*
 │   ├── LLL*
 │   ├── Singular*
 │   ├── solve_IP*
 │   ├── toric_ideal*
 │   └── TSingular*
-├── include/ (-dev)
-├── lib/ (-dev)
+├── (-dev:) include/
+├── (-dev:) lib/
 ├── libexec/
 │   └── singular/
 │       └── MOD/
@@ -63,14 +62,6 @@
 │           ├── syzextra.so.0 -> syzextra.so.0.0.0*
 │           └── syzextra.so.0.0.0*
 └── share/
-    ├── emacs/
-    │   ├── ChangeLog
-    │   ├── COPYING
-    │   ├── .emacs-general
-    │   ├── .emacs-singular
-    │   ├── NEWS
-    │   ├── singular.el
-    │   └── singular.xpm
     ├── factory/
     │   └── gftables/
     │       ├── 10201
@@ -166,6 +157,14 @@
     │       ├── 9409
     │       └── 961
     └── singular/
+        ├── emacs/
+        │   ├── ChangeLog
+        │   ├── COPYING
+        │   ├── .emacs-general
+        │   ├── .emacs-singular
+        │   ├── NEWS
+        │   ├── singular.el
+        │   └── singular.xpm
         └── LIB/
             ├── absfact.lib
             ├── ainvar.lib
@@ -295,7 +294,8 @@
             ├── weierstr.lib
             └── zeroset.lib
 ```
-Total: 32 directories, 568 files
+Total: 12 directories, 277 files
+
 
 
 
