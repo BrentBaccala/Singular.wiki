@@ -2,158 +2,171 @@
 
 ## Default Instalation Tree:
 
+(additional development files are marked with `(-dev)`)
+
 ```
 <PREFIX>
-|
-├── bin
-│   ├── ESingular
-│   ├── Singular
-│   └── TSingular
-|
-├── libexec
-│   └── singular
-│       ├── bigintm.la
-│       ├── bigintm.so -> bigintm.so.0.0.0
-│       ├── bigintm.so.0 -> bigintm.so.0.0.0
-│       ├── bigintm.so.0.0.0
-│       ├── change_cost
-│       ├── gen_test
-│       ├── LLL
-│       ├── p_Procs_FieldGeneral.la
-│       ├── p_Procs_FieldGeneral.so -> p_Procs_FieldGeneral.so.0.0.0
-│       ├── p_Procs_FieldGeneral.so.0 -> p_Procs_FieldGeneral.so.0.0.0
-│       ├── p_Procs_FieldGeneral.so.0.0.0
-│       ├── p_Procs_FieldIndep.la
-│       ├── p_Procs_FieldIndep.so -> p_Procs_FieldIndep.so.0.0.0
-│       ├── p_Procs_FieldIndep.so.0 -> p_Procs_FieldIndep.so.0.0.0
-│       ├── p_Procs_FieldIndep.so.0.0.0
-│       ├── p_Procs_FieldQ.la
-│       ├── p_Procs_FieldQ.so -> p_Procs_FieldQ.so.0.0.0
-│       ├── p_Procs_FieldQ.so.0 -> p_Procs_FieldQ.so.0.0.0
-│       ├── p_Procs_FieldQ.so.0.0.0
-│       ├── p_Procs_FieldZp.la
-│       ├── p_Procs_FieldZp.so -> p_Procs_FieldZp.so.0.0.0
-│       ├── p_Procs_FieldZp.so.0 -> p_Procs_FieldZp.so.0.0.0
-│       ├── p_Procs_FieldZp.so.0.0.0
-│       ├── pyobject.la
-│       ├── pyobject.so
-│       ├── solve_IP
-│       ├── syzextra.la
-│       ├── syzextra.so -> syzextra.so.0.0.0
-│       ├── syzextra.so.0 -> syzextra.so.0.0.0
-│       ├── syzextra.so.0.0.0
-│       └── toric_ideal
-|
-└── share
-    ├── emacs
-    │   ├── BUGS
+├── bin/
+│   ├── change_cost*
+│   ├── ESingular*
+│   ├── gen_test*
+│   ├── libpolys-config* (-dev)
+│   ├── libsingular-config* (-dev)
+│   ├── LLL*
+│   ├── Singular*
+│   ├── solve_IP*
+│   ├── toric_ideal*
+│   └── TSingular*
+├── include/ (-dev)
+├── lib/ (-dev)
+├── libexec/
+│   └── singular/
+│       └── MOD/
+│           ├── p_Procs_FieldGeneral_g.la*
+│           ├── p_Procs_FieldGeneral_g.so -> p_Procs_FieldGeneral_g.so.0.0.0*
+│           ├── p_Procs_FieldGeneral_g.so.0 -> p_Procs_FieldGeneral_g.so.0.0.0*
+│           ├── p_Procs_FieldGeneral_g.so.0.0.0*
+│           ├── p_Procs_FieldGeneral.la*
+│           ├── p_Procs_FieldGeneral.so -> p_Procs_FieldGeneral.so.0.0.0*
+│           ├── p_Procs_FieldGeneral.so.0 -> p_Procs_FieldGeneral.so.0.0.0*
+│           ├── p_Procs_FieldGeneral.so.0.0.0*
+│           ├── p_Procs_FieldIndep_g.la*
+│           ├── p_Procs_FieldIndep_g.so -> p_Procs_FieldIndep_g.so.0.0.0*
+│           ├── p_Procs_FieldIndep_g.so.0 -> p_Procs_FieldIndep_g.so.0.0.0*
+│           ├── p_Procs_FieldIndep_g.so.0.0.0*
+│           ├── p_Procs_FieldIndep.la*
+│           ├── p_Procs_FieldIndep.so -> p_Procs_FieldIndep.so.0.0.0*
+│           ├── p_Procs_FieldIndep.so.0 -> p_Procs_FieldIndep.so.0.0.0*
+│           ├── p_Procs_FieldIndep.so.0.0.0*
+│           ├── p_Procs_FieldQ_g.la*
+│           ├── p_Procs_FieldQ_g.so -> p_Procs_FieldQ_g.so.0.0.0*
+│           ├── p_Procs_FieldQ_g.so.0 -> p_Procs_FieldQ_g.so.0.0.0*
+│           ├── p_Procs_FieldQ_g.so.0.0.0*
+│           ├── p_Procs_FieldQ.la*
+│           ├── p_Procs_FieldQ.so -> p_Procs_FieldQ.so.0.0.0*
+│           ├── p_Procs_FieldQ.so.0 -> p_Procs_FieldQ.so.0.0.0*
+│           ├── p_Procs_FieldQ.so.0.0.0*
+│           ├── p_Procs_FieldZp_g.la*
+│           ├── p_Procs_FieldZp_g.so -> p_Procs_FieldZp_g.so.0.0.0*
+│           ├── p_Procs_FieldZp_g.so.0 -> p_Procs_FieldZp_g.so.0.0.0*
+│           ├── p_Procs_FieldZp_g.so.0.0.0*
+│           ├── p_Procs_FieldZp.la*
+│           ├── p_Procs_FieldZp.so -> p_Procs_FieldZp.so.0.0.0*
+│           ├── p_Procs_FieldZp.so.0 -> p_Procs_FieldZp.so.0.0.0*
+│           ├── p_Procs_FieldZp.so.0.0.0*
+│           ├── syzextra_g.la*
+│           ├── syzextra_g.so -> syzextra_g.so.0.0.0*
+│           ├── syzextra_g.so.0 -> syzextra_g.so.0.0.0*
+│           ├── syzextra_g.so.0.0.0*
+│           ├── syzextra.la*
+│           ├── syzextra.so -> syzextra.so.0.0.0*
+│           ├── syzextra.so.0 -> syzextra.so.0.0.0*
+│           └── syzextra.so.0.0.0*
+└── share/
+    ├── emacs/
     │   ├── ChangeLog
-    │   ├── cmpl.pl
     │   ├── COPYING
-    │   ├── ESingular.emacs21
-    │   ├── lib.pl
-    │   ├── Makefile.in
+    │   ├── .emacs-general
+    │   ├── .emacs-singular
     │   ├── NEWS
     │   ├── singular.el
-    │   ├── singular.el.decl
     │   └── singular.xpm
-    |
-    ├── gftables
-    │   ├── 10201
-    │   ├── 1024
-    │   ├── 10609
-    │   ├── 11449
-    │   ├── 11881
-    │   ├── 121
-    │   ├── 12167
-    │   ├── 125
-    │   ├── 12769
-    │   ├── 128
-    │   ├── 1331
-    │   ├── 1369
-    │   ├── 14641
-    │   ├── 15625
-    │   ├── 16
-    │   ├── 16129
-    │   ├── 16384
-    │   ├── 16807
-    │   ├── 1681
-    │   ├── 169
-    │   ├── 17161
-    │   ├── 1849
-    │   ├── 18769
-    │   ├── 19321
-    │   ├── 19683
-    │   ├── 2048
-    │   ├── 2187
-    │   ├── 2197
-    │   ├── 2209
-    │   ├── 22201
-    │   ├── 22801
-    │   ├── 2401
-    │   ├── 243
-    │   ├── 24389
-    │   ├── 24649
-    │   ├── 25
-    │   ├── 256
-    │   ├── 26569
-    │   ├── 27
-    │   ├── 27889
-    │   ├── 2809
-    │   ├── 28561
-    │   ├── 289
-    │   ├── 29791
-    │   ├── 29929
-    │   ├── 3125
-    │   ├── 32
-    │   ├── 32041
-    │   ├── 32761
-    │   ├── 32768
-    │   ├── 343
-    │   ├── 3481
-    │   ├── 361
-    │   ├── 36481
-    │   ├── 3721
-    │   ├── 37249
-    │   ├── 38809
-    │   ├── 39601
-    │   ├── 4
-    │   ├── 4096
-    │   ├── 44521
-    │   ├── 4489
-    │   ├── 49
-    │   ├── 4913
-    │   ├── 49729
-    │   ├── 5041
-    │   ├── 50653
-    │   ├── 512
-    │   ├── 51529
-    │   ├── 52441
-    │   ├── 529
-    │   ├── 5329
-    │   ├── 54289
-    │   ├── 57121
-    │   ├── 58081
-    │   ├── 59049
-    │   ├── 6241
-    │   ├── 625
-    │   ├── 63001
-    │   ├── 64
-    │   ├── 6561
-    │   ├── 6859
-    │   ├── 6889
-    │   ├── 729
-    │   ├── 7921
-    │   ├── 8
-    │   ├── 81
-    │   ├── 8192
-    │   ├── 841
-    │   ├── 9
-    │   ├── 9409
-    │   └── 961
-    |
-    └── singular
-        └── LIB
+    ├── factory/
+    │   └── gftables/
+    │       ├── 10201
+    │       ├── 1024
+    │       ├── 10609
+    │       ├── 11449
+    │       ├── 11881
+    │       ├── 121
+    │       ├── 12167
+    │       ├── 125
+    │       ├── 12769
+    │       ├── 128
+    │       ├── 1331
+    │       ├── 1369
+    │       ├── 14641
+    │       ├── 15625
+    │       ├── 16
+    │       ├── 16129
+    │       ├── 16384
+    │       ├── 16807
+    │       ├── 1681
+    │       ├── 169
+    │       ├── 17161
+    │       ├── 1849
+    │       ├── 18769
+    │       ├── 19321
+    │       ├── 19683
+    │       ├── 2048
+    │       ├── 2187
+    │       ├── 2197
+    │       ├── 2209
+    │       ├── 22201
+    │       ├── 22801
+    │       ├── 2401
+    │       ├── 243
+    │       ├── 24389
+    │       ├── 24649
+    │       ├── 25
+    │       ├── 256
+    │       ├── 26569
+    │       ├── 27
+    │       ├── 27889
+    │       ├── 2809
+    │       ├── 28561
+    │       ├── 289
+    │       ├── 29791
+    │       ├── 29929
+    │       ├── 3125
+    │       ├── 32
+    │       ├── 32041
+    │       ├── 32761
+    │       ├── 32768
+    │       ├── 343
+    │       ├── 3481
+    │       ├── 361
+    │       ├── 36481
+    │       ├── 3721
+    │       ├── 37249
+    │       ├── 38809
+    │       ├── 39601
+    │       ├── 4
+    │       ├── 4096
+    │       ├── 44521
+    │       ├── 4489
+    │       ├── 49
+    │       ├── 4913
+    │       ├── 49729
+    │       ├── 5041
+    │       ├── 50653
+    │       ├── 512
+    │       ├── 51529
+    │       ├── 52441
+    │       ├── 529
+    │       ├── 5329
+    │       ├── 54289
+    │       ├── 57121
+    │       ├── 58081
+    │       ├── 59049
+    │       ├── 6241
+    │       ├── 625
+    │       ├── 63001
+    │       ├── 64
+    │       ├── 6561
+    │       ├── 6859
+    │       ├── 6889
+    │       ├── 729
+    │       ├── 7921
+    │       ├── 8
+    │       ├── 81
+    │       ├── 8192
+    │       ├── 841
+    │       ├── 9
+    │       ├── 9409
+    │       └── 961
+    └── singular/
+        └── LIB/
             ├── absfact.lib
             ├── ainvar.lib
             ├── aksaka.lib
@@ -282,8 +295,7 @@
             ├── weierstr.lib
             └── zeroset.lib
 ```
-
-Total: 8 directories, 264 files
+Total: 32 directories, 568 files
 
 
 
