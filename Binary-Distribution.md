@@ -2,7 +2,7 @@
 
 ## Default Instalation Tree:
 
-(additional development files are marked with `(-dev:)`)
+(additional development files are mostly marked with `(-dev:)` and also include debug versions of dynamic modules: `libexec/singular/MOD/*_g.*` )
 
 ```
 <PREFIX>
