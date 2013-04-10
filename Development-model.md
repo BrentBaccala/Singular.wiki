@@ -5,4 +5,6 @@
   * git remote add TC git@github.com:Singular/spielwiese-ci.git # initial setup
   * git push TC +HEAD:remote-run/your_TC_user_name/feature_name # testing with TC after a local commit  
   * git push TC +HEAD:remote-run**/no-ntl/**your_TC_user_name/feature_name # testing with TC after a local commit **without NTL**
+  * git push TC +HEAD:remote-run**/no-ntl-but-flint/**your_TC_user_name/feature_name # testing with TC after a local commit **without NTL** but **with FLINT** 
   * Note that for this you need to be registered on TC (register at [(internal)](http://snork.mathematik.uni-kl.de:31111/login.html) and ask Oleksandr or Burcin to assign you a proper developer's role)
+
