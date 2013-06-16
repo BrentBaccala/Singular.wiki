@@ -19,3 +19,4 @@ These pages are oriented towards developers. See [the Singular web site](http://
 * [[3rd Singular Polymake GAP meeting, 27 31. August 2012, St Andrews]]
 * [[4th Singular GAP meeting, 7 till 11 January 2013, Aachen]]
 * [[Singular 4.0 Meeting, 18.2.2013 23.2.2013, Thurnau]]
+* [MEGA 2013](http://www.mathematik.uni-kl.de/~boehm/mega2013.pdf)
