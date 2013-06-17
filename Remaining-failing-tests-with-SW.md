@@ -238,7 +238,7 @@ which is wrong here...
 
 # Additional failures in static version:
 
- * Fail quickly (due to `lift`?): Manual/endvfilt.tst,
+ * Fail quickly: Manual/endvfilt.tst,
 Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.tst, Manual/monodromy.tst, Manual/qepcadsystem.tst, Manual/spectrum.tst, Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst
 
  * Run out of time: Manual/Gauss-Manin_connection.tst, Manual/monodromyB.tst, Manual/bernstein.tst, Short/gaussm_ex.tst, Short/monodromy_s.tst
