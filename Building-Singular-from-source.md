@@ -3,11 +3,21 @@
 1. get the sources with `git clone -b spielwiese git://github.com/Singular/Sources.git <directory_name>`
 1. run `<abs_directory_name_from_above>/autogen.sh` (formerly known as `for_Hans_with_love.sh`) from the root directory
 1. create and switch to your temporary build directory
-1. run `<abs_directory_name_from_above>/configure --prefix=<destination path>`
+1. run `<abs_directory_name_from_above>/configure --prefix=<destination path>` (builds release version)
 1. `make` (or `make -jN` where N is the number of the your CPU cores + 1) 
 1. `make -jN check` (where N is as above) will build and run simple unit-tests for most units (optional but encouraged)
 1. `make install`
 1. developers are also encouraged to run `make distcheck`
+
+## Static version can be built as follows:
+
+* use the following configure arguments: `--with-readline=static --disable-shared --enable-static --enable-p-procs-static --without-pic`
+
+Note that no dynamic modules will be built and installed!
+
+## Debug version of Singular 
+
+* use the following configure arguments: `--enable-debug --disable-optimizationflags`
 
 # Test the Spielwiese Singular as follows:
 
