@@ -4,7 +4,7 @@
 
 **Note:**  the following is as per recent TC / **64bit** testing!
 
-## Due to SW_Build: 14! / SW_Test_Default: 18??
+## Due to SW_Build: 14 / SW_Test_Default: 18
 
 ### Update (fractions output):                                                                                                                   
  * New/subst_denoms.tst                                                                                                                      
@@ -17,12 +17,14 @@
  * Manual/realrad.tst                                                                                                                        
                                                                                                                                              
 ### Normalization:                                                                                                                               
- * Manual/fwalk.tst, Manual/qslimgb.tst, Manual/syz_BR_PLURAL_BR.tst                                                                         
- * Manual/ArnoldAction.tst,  Manual/KSlinear.tst (Check results!)                                                                            
+ * Manual/fwalk.tst, Manual/qslimgb.tst, Manual/syz_BR_PLURAL_BR.tst, Buch/Example_1_9_31.tst, Plural/Syz-qso3-q3.tst, Short/gcd0_s.tst
+ * Manual/ArnoldAction.tst,  Manual/KSlinear.tst (Check results!)
+ * Short/ringmod2m.tst (takes a bit longer)
 
 ### Order of elements:                                                                                                                           
  * Manual/pwalk.tst                                                                                                                          
  * Manual/primeClosure.tst (32/64 bit story & also in [master]) 
+
 
 
 
