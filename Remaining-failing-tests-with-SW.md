@@ -4,6 +4,9 @@
 
 **Note:**  the following is as per recent TC / **64bit** testing!
 
+**Note:** Running `Singular` with the following arguments in oder to get all the possible trace output:
+`-c 'TRACE=3;option(prot);' -teq`
+
 ## Due to SW_Build: 14 / SW_Test_Default: 18 / Static: 39
 
 ### Update (fractions output):                                                                                                                   
