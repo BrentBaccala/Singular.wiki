@@ -4,7 +4,7 @@
 
 **Note:**  the following is as per recent TC / **64bit** testing!
 
-## Due to SW_Build: 14 / SW_Test_Default: 18
+## Due to SW_Build: 14 / SW_Test_Default: 18 / Static: 39 / OSX: 40
 
 ### Update (fractions output):                                                                                                                   
  * New/subst_denoms.tst                                                                                                                      
@@ -25,7 +25,14 @@
  * Manual/pwalk.tst                                                                                                                          
  * Manual/primeClosure.tst (32/64 bit story & also in [master]) 
 
+###  Additional failures in static version:
 
+ * Fail quickly: Manual/endvfilt.tst,
+Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.tst, Manual/monodromy.tst, Manual/qepcadsystem.tst, Manual/spectrum.tst, Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst
+
+ * Run out of time: Manual/Gauss-Manin_connection.tst, Manual/monodromyB.tst, Manual/bernstein.tst, Short/gaussm_ex.tst, Short/monodromy_s.tst
+
+ * Due to missing pyobject's: Manual/pyobject.tst, Manual/pyobject_declarations.tst, Manual/pyobject_expressions.tst, Manual/pyobject_operations.tst, Manual/pyobject_related_functions.tst	
 
 
 ## Wrong mathematics (??!)
@@ -257,12 +264,3 @@ which is wrong here...
  * Short/solve_s.tst	
  * Short/std_s.tst	
  * Short/test_c_dp.tst
-
-
-
-# Additional failures in static version:
-
- * Fail quickly: Manual/endvfilt.tst,
-Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.tst, Manual/monodromy.tst, Manual/qepcadsystem.tst, Manual/spectrum.tst, Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst
-
- * Run out of time: Manual/Gauss-Manin_connection.tst, Manual/monodromyB.tst, Manual/bernstein.tst, Short/gaussm_ex.tst, Short/monodromy_s.tst
