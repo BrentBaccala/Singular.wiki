@@ -4,6 +4,28 @@
 
 **Note:**  the following is as per recent TC / **64bit** testing!
 
+## Due to SW_Build: 18:
+
+### Update (fractions output):                                                                                                                   
+ * New/subst_denoms.tst                                                                                                                      
+
+### Update ("< type of i: ?unknown type?" / "> attrib(result,\"isSB\",1);"):                                                                     
+ * Manual/ModEqn.tst, Manual/StabEqn.tst, Manual/StabEqnId.tst                                                                               
+ * Old/m139si.tst, Old/m24si.tst                                                                                                             
+                                                                                                                                             
+### Check results:                                                                                                                               
+ * Manual/realrad.tst                                                                                                                        
+                                                                                                                                             
+### Normalization:                                                                                                                               
+ * Manual/fwalk.tst, Manual/qslimgb.tst, Manual/syz_BR_PLURAL_BR.tst                                                                         
+ * Manual/ArnoldAction.tst,  Manual/KSlinear.tst (Check results!)                                                                            
+
+### Order of elements:                                                                                                                           
+ * Manual/pwalk.tst                                                                                                                          
+ * Manual/primeClosure.tst (32/64 bit story & also in [master]) 
+
+
+
 ## Wrong mathematics (??!)
 
 **Note:** it seems that most of the problems are due to no normalization, mostly in case of a transcendental 
