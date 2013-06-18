@@ -4,7 +4,7 @@
 
 **Note:**  the following is as per recent TC / **64bit** testing!
 
-## Due to SW_Build: 14 / SW_Test_Default: 18 / Static: 39 / OSX: 40
+## Due to SW_Build: 14 / SW_Test_Default: 18 / Static: 39
 
 ### Update (fractions output):                                                                                                                   
  * New/subst_denoms.tst                                                                                                                      
