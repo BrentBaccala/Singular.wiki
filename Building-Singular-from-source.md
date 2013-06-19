@@ -1,6 +1,6 @@
 # Build the development branch of Singular as follows:
 
-1. as prerequisite gmp (>= 3.0) is needed, furthermore we recommend to use [NTL](http://www.shoup.net/ntl/) (>= 5.0) configured with NTL_GMP_LIP=on (for further details see [NTL Documentation](http://www.shoup.net/ntl/doc/tour-gmp.html)), [FLINT](http://www.flintlib.org/) (>=2.3) , and readline 
+1. as prerequisite autotools (>=2.62) and gmp (>= 3.0) are needed, furthermore we recommend to use [NTL](http://www.shoup.net/ntl/) (>= 5.0) configured with NTL_GMP_LIP=on (for further details see [NTL Documentation](http://www.shoup.net/ntl/doc/tour-gmp.html)), [FLINT](http://www.flintlib.org/) (>=2.3) , and readline 
 1. get the sources with `git clone -b spielwiese git://github.com/Singular/Sources.git <directory_name>`
 1. run `<abs_directory_name_from_above>/autogen.sh` (formerly known as `for_Hans_with_love.sh`) from the root directory
 1. create and switch to your temporary build directory
