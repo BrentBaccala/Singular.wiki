@@ -2,15 +2,13 @@ Welcome to the Singular wiki!
 
 These pages are oriented towards developers. See [the Singular web site](http://www.singular.uni-kl.de) for more information about Singular.
 
-* [[Development model]]
-* [[How To Contribute]]
-
-
 # Development notes
 * [[Building Singular from source]]
-* [[Remaining failing tests with SW]]
+* [[Development model]]
+* [[How To Contribute]]
 * [Oleksandr's talk from the second Singular-GAP meeting](http://www.singular.uni-kl.de/gap-meeting-2012/SW.Aug.12.motsak.2.pdf)
-* [[Spielwiese TODO Overview]]
+* [[Remaining failing tests with SW]]
+* ~~[[Spielwiese TODO Overview]]~~
 
 # Events
 
