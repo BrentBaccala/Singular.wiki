@@ -12,9 +12,9 @@
 ### Update (fractions output): (Martin?)
  * New/subst_denoms.tst
 
-### Update (`< type of i: ?unknown type?` and `> attrib(result,\"isSB\",1);`):                                                                     
+~~ ### Update (`< type of i: ?unknown type?` and `> attrib(result,\"isSB\",1);`):                                                                     
  * Manual/ModEqn.tst, Manual/StabEqn.tst, Manual/StabEqnId.tst (Yue?)
- * Old/m139si.tst, Old/m24si.tst (Hans?)
+ * Old/m139si.tst, Old/m24si.tst (Hans?)~~
 
 ### Check results:
  * Manual/realrad.tst (Wolfram?)
