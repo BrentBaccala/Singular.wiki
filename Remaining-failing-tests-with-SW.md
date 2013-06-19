@@ -13,9 +13,9 @@
  * New/subst_denoms.tst                                                                                                                      
 
 ### Update (`< type of i: ?unknown type?` and `> attrib(result,\"isSB\",1);`):                                                                     
- * Manual/ModEqn.tst, Manual/StabEqn.tst, Manual/StabEqnId.tst                                                                               
- * Old/m139si.tst, Old/m24si.tst                                                                                                             
-                                                                                                                                             
+ * Manual/ModEqn.tst, Manual/StabEqn.tst, Manual/StabEqnId.tst
+ * Old/m139si.tst, Old/m24si.tst (Hans?)
+
 ### Check results:                                                                                                                               
  * Manual/realrad.tst                                                                                                                        
                                                                                                                                              
