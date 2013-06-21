@@ -10,7 +10,7 @@
 ## Due to SW_Build: 14 / SW_Test_Default: 18 / Static: 39 (Debug: 281...?)
 
 ### Update (fractions output): (Martin?)
- * New/subst_denoms.tst
+ * New/subst_denoms.tst (the difference is due to new representation of transc. ext., may change it if all other issues with these are fixed)
 
 ### Update (`< type of i: ?unknown type?` and `> attrib(result,\"isSB\",1);`):                                                                     
  * ~~Manual/ModEqn.tst, Manual/StabEqn.tst, Manual/StabEqnId.tst (Yue?)~~
