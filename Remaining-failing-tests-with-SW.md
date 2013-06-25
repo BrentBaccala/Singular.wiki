@@ -14,7 +14,7 @@
 
 ### Update (`< type of i: ?unknown type?` and `> attrib(result,\"isSB\",1);`):                                                                     
  * ~~Manual/ModEqn.tst, Manual/StabEqn.tst, Manual/StabEqnId.tst (Yue?)~~
- * ~~Old/m139si.tst, Old/m24si.tst (Hans?)~~
+ * ~~Old/m139si.tst, Old/m24si.tst (Hans)~~
 
 ### Check results:
  * Manual/realrad.tst (Wolfram?)
@@ -28,14 +28,12 @@
  * Manual/pwalk.tst
  * Manual/primeClosure.tst (32/64 bit story & also in [master]) (postpone?)
 
-###  Additional failures in static version: (Oleksandr)
+###  Additional failures in static version:
 
- * Fail quickly: Manual/endvfilt.tst,
-Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.tst, Manual/monodromy.tst, Manual/qepcadsystem.tst, Manual/spectrum.tst, Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst
+ * ~~Manual/endvfilt.tst,
+Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.tst, Manual/monodromy.tst, Manual/qepcadsystem.tst, Manual/spectrum.tst, Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst~~, ~~Manual/Gauss-Manin_connection.tst, Manual/monodromyB.tst, Manual/bernstein.tst, Short/gaussm_ex.tst, Short/monodromy_s.tst~~ (Oleksandr, thanks to Martin)
 
- * Run out of time: Manual/Gauss-Manin_connection.tst, Manual/monodromyB.tst, Manual/bernstein.tst, Short/gaussm_ex.tst, Short/monodromy_s.tst
-
- * Due to missing pyobject's: Manual/pyobject.tst, Manual/pyobject_declarations.tst, Manual/pyobject_expressions.tst, Manual/pyobject_operations.tst, Manual/pyobject_related_functions.tst	
+ * ~~Manual/pyobject.tst, Manual/pyobject_declarations.tst, Manual/pyobject_expressions.tst, Manual/pyobject_operations.tst, Manual/pyobject_related_functions.tst~~ (Oleksandr: static embedding of dynamic mnodules + python embedding, TODO: python embedding/OSX)
 
 
 ###  Additional long tests: (?)
