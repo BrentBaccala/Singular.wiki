@@ -61,7 +61,7 @@ Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.
 
 ### `? // ** no square matrix` before `? leaving linalg.lib::inverse`
 
- * Manual/Gauss-Manin_connection_1.tst, Manual/endvfilt.tst, Manual/monodromy.tst, Manual/spectrum.tst,  Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst (disabled have_eigenval, Martin) ????
+ * ~~Manual/Gauss-Manin_connection_1.tst, Manual/endvfilt.tst, Manual/monodromy.tst, Manual/spectrum.tst,  Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst~~ (have_eigenval has to be disabled!!! see GH issues, Martin)
 
 ### ? wrong type declaration. type 'help poly;'
 ### ? cannot open `template.lib`
