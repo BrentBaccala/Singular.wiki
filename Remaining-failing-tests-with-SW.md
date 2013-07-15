@@ -7,7 +7,7 @@
 **Note:** Running `Singular` with the following arguments in oder to get all the possible trace output:
 `-c 'TRACE=3;option(prot);' -teq`
 
-## Due to SW_Build: 14 / SW_Test_Default: 18 / Static: 39 (Debug: 281...?)
+## Due to SW_Build: 7 / SW_Test_Default&_Static: 12 (Debug: 281+...?)
 
 ### Update (fractions output): (Martin?)
  * New/subst_denoms.tst (the difference is due to new representation of transc. ext., may change it if all other issues with these are fixed)
@@ -18,15 +18,33 @@
 
 ### Check results:
  * Manual/realrad.tst (Wolfram?)
-                                                                                                                                             
+
 ### Normalization: (Janko, Hans, Claus?)
- * Manual/fwalk.tst, Manual/qslimgb.tst, Manual/syz_BR_PLURAL_BR.tst, Buch/Example_1_9_31.tst, Plural/Syz-qso3-q3.tst, Short/gcd0_s.tst
+ * Manual/fwalk.tst, ~~Manual/qslimgb.tst~~, Manual/syz_BR_PLURAL_BR.tst, Buch/Example_1_9_31.tst, Plural/Syz-qso3-q3.tst, Short/gcd0_s.tst
  * Manual/ArnoldAction.tst,  Manual/KSlinear.tst (Check results!)
  * Short/ringmod2m.tst (takes a bit longer)
 
 ### Order of elements: (Hans?)
  * Manual/pwalk.tst
  * Manual/primeClosure.tst (32/64 bit story & also in [master]) (postpone?)
+ * Manual/normalToricRingFromBinomials.tst (this is also the legacy Singular bug: it fails randomly (e.g. on snork with Singular314):
+
+```
+9,10c9,10
+< I[2]=x(3)
+< I[3]=x(1)^2*x(2)
+---
+> I[2]=x(2)
+> I[3]=x(1)^2*x(3)
+12,14c12,14
+< I[5]=x(2)*x(3)^2
+< I[6]=x(1)^3*x(2)^2
+< I[7]=x(1)^2*x(2)^2*x(3)
+---
+> I[5]=x(2)^2*x(3)
+> I[6]=x(1)^3*x(3)^2
+> I[7]=x(1)^2*x(2)*x(3)^2
+```
 
 ###  Additional failures in static version:
 
