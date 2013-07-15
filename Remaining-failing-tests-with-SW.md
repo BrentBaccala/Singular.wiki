@@ -9,6 +9,8 @@
 
 ## Due to SW_Build: 7 / SW_Test_Default&_Static: 12 (Debug: 281+...?)
 
+Note: SW passed 2217 tests, on snork in 18m:53s
+
 ### Update (fractions output): (Martin?)
  * New/subst_denoms.tst (the difference is due to new representation of transc. ext., may change it if all other issues with these are fixed)
 
