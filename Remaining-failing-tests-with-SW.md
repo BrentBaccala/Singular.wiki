@@ -48,12 +48,22 @@ Note: SW passed 2217 tests, on snork in 18m:53s
 > I[7]=x(1)^2*x(2)*x(3)^2
 ```
 
+### Parameter/variable name collision (Hans/O?):
+ *  Manual/equidimZ.tst	and Manual/primdecZ.tst	fail due to the following addition to output:
+
+```
+Differences in res files
+15a16
+> // ** name conflict par(1) and var(1): `a`, renaming the VARIABLE to `@@(1)`
+```
+
 ###  Additional failures in static version:
 
  * ~~Manual/endvfilt.tst,
 Manual/fouriersystem.tst, Manual/Gauss-Manin_connection_1.tst, Manual/goodBasis.tst, Manual/monodromy.tst, Manual/qepcadsystem.tst, Manual/spectrum.tst, Manual/sppairs.tst, Manual/tmatrix.tst, Manual/vfilt.tst, Manual/vwfilt.tst~~, ~~Manual/Gauss-Manin_connection.tst, Manual/monodromyB.tst, Manual/bernstein.tst, Short/gaussm_ex.tst, Short/monodromy_s.tst~~ (Oleksandr, thanks to Martin)
 
  * ~~Manual/pyobject.tst, Manual/pyobject_declarations.tst, Manual/pyobject_expressions.tst, Manual/pyobject_operations.tst, Manual/pyobject_related_functions.tst~~ (Oleksandr: static embedding of dynamic mnodules + python embedding, TODO: python embedding/OSX)
+
 
 
 ###  Additional long tests: (?)
