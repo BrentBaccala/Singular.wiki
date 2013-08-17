@@ -31,21 +31,54 @@ Note: SW passed 2217 tests, on snork in 18m:53s
  * Manual/primeClosure.tst (32/64 bit story & also in [master]) (postpone?)
  * Manual/normalToricRingFromBinomials.tst (this is also the legacy Singular bug: it fails randomly (e.g. on snork with Singular314):
 
+expected:
+
 ```
-9,10c9,10
-< I[2]=x(3)
-< I[3]=x(1)^2*x(2)
+I[1]=x(1)
+I[2]=x(3)
+I[3]=x(1)^2*x(2)
+I[4]=x(1)*x(2)*x(3)
+I[5]=x(2)*x(3)^2
+I[6]=x(1)^3*x(2)^2
+I[7]=x(1)^2*x(2)^2*x(3)
+I[8]=x(1)*x(2)^2*x(3)^2
+I[9]=x(1)*x(2)^3*x(3)^3
+```
+which randomly changes into:
+```
+I[1]=x(1)
+I[2]=x(2)
+I[3]=x(1)^2*x(3)
+I[4]=x(1)*x(2)*x(3)
+I[5]=x(2)^2*x(3)
+I[6]=x(1)^3*x(3)^2
+I[7]=x(1)^2*x(2)*x(3)^2
+I[8]=x(1)*x(2)^2*x(3)^2
+I[9]=x(1)*x(2)^3*x(3)^3
+```
+the above occurs with the use of normaliz 2.7 whereas normaliz 2.8 produces:
+
+```
+> I[1]=x(1)*x(2)^3*x(3)^3
+> I[2]=x(1)
+> I[3]=x(1)*x(2)*x(3)
+> I[4]=x(3)
+> I[5]=x(1)^3*x(2)^2
+> I[6]=x(2)*x(3)^2
+> I[7]=x(1)*x(2)^2*x(3)^2
+> I[8]=x(1)^2*x(2)^2*x(3)
+> I[9]=x(1)^2*x(2)
+> I[10]=x(1)*x(2)*x(3)
+```
+which randomly changes is as follows:
+```
+I[7]=x(1)*x(2)^2*x(3)^2
+I[8]=x(1)^2*x(2)^2*x(3)
+I[9]=x(1)^2*x(2)
 ---
-> I[2]=x(2)
-> I[3]=x(1)^2*x(3)
-12,14c12,14
-< I[5]=x(2)*x(3)^2
-< I[6]=x(1)^3*x(2)^2
-< I[7]=x(1)^2*x(2)^2*x(3)
----
-> I[5]=x(2)^2*x(3)
-> I[6]=x(1)^3*x(3)^2
-> I[7]=x(1)^2*x(2)*x(3)^2
+I[7]=x(1)^2*x(2)
+I[8]=x(1)*x(2)^2*x(3)^2
+I[9]=x(1)^2*x(2)^2*x(3)
 ```
 
 ### Parameter/variable name collision (Pfister/Hans/O?):
