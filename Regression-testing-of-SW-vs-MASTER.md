@@ -24,5 +24,6 @@ Buch/Example_1_9_31.tst, Plural/Syz-qso3-q3.tst, Short/ringmod2m.tst, Manual/equ
 Manual/realrad.tst, Manual/primeClosure.tst
 ```
 
-It is also known that some tests produce random results `Manual/normalToricRingFromBinomials.tst` and 
-`Manual/primeClosure.tst` (produce different results for 32 & 64 bit machines)
+It is also known that 
+ * some tests produce random results: `Manual/normalToricRingFromBinomials.tst`
+ * `Manual/primeClosure.tst` produce different results for 32 & 64 bit machines
