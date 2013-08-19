@@ -40,9 +40,9 @@
 ```
 
 
-# GB-benchmarks (mostly due to Gert-Martin Greuel): 
+## GB-benchmarks: 
 
-## MASTER results: 364.92
+### MASTER results: 364.92
 ```
 --- cohn3_0_dp_std          74.68 
 --- cohn3_32003_dp_slimgb   0.25 
@@ -69,7 +69,7 @@
 --- noon9_32003_dp_std      29.80 
 ```
 
-## SW-default diffs (>3%): 394.43
+### SW-default diffs (>3%): 394.43
 
 ```
 --- cyclic_8_32003_dp_slimgb 1 >> tst_timer_1 :: new:3681 old:2900 diff:781 %:26
@@ -79,7 +79,7 @@
 --- noon9_32003_dp_slimgb 1 >> tst_timer_1 :: new:12706 old:11649 diff:1057 %:9
 ```
 
-## SW-static diffs (>3%): 394.68
+### SW-static diffs (>3%): 394.68
 
 ```
 --- cyclic_8_32003_dp_slimgb 1 >> tst_timer_1 :: new:3686 old:2900 diff:786 %:27
