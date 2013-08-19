@@ -109,30 +109,30 @@ noon9_32003_dp_slimgb :: new:12694 old:11649 diff:1045 %:8
 
 ### SW is slower on the following 24 tests:
 
- 1. abusalem.stat.sdiff
- 1. ask.stat.sdiff
- 1. bug_40.stat.sdiff
- 1. bug_tr276.stat.sdiff
- 1. Ex_L3.stat.sdiff
- 1. factorizep_s.stat.sdiff
- 1. factorizeQa_s.stat.sdiff
- 1. mult_general1.stat.sdiff
- 1. primdec3.stat.sdiff
- 1. ringz.stat.sdiff
- 1. bern5_slimgb.stat.sdiff  (GB/slimgb?)
- 1. gerhard_1_32003_lp.stat.sdiff
- 1. Gonnet-83_1_32003_dp_slim.stat.sdiff
- 1. rcyclic_15_32003_lp.stat.sdiff
- 1. rcyclic_16_32003_lp.stat.sdiff
- 1. rcyclic_17_32003_lp.stat.sdiff
- 1. AlgDep-qso3-dp.stat.sdiff  (NC?)
- 1. AnnFD-sl2-10.stat.sdiff
- 1. AnnFD-sl2-15.stat.sdiff
- 1. bfctAnn.stat.sdiff
- 1. bfctOneGB.stat.sdiff
- 1. SannfsBFCT.stat.sdiff
- 1. sheafcoh_s.stat.sdiff
- 1. TwoGB-g2-3.stat.sdiff
+ 1. abusalem
+ 1. ask
+ 1. bug_40
+ 1. bug_tr276
+ 1. Ex_L3
+ 1. factorizep_s
+ 1. factorizeQa_s
+ 1. mult_general1
+ 1. primdec3
+ 1. ringz
+ 1. bern5_slimgb  (GB/slimgb?)
+ 1. gerhard_1_32003_lp
+ 1. Gonnet-83_1_32003_dp_slim
+ 1. rcyclic_15_32003_lp
+ 1. rcyclic_16_32003_lp
+ 1. rcyclic_17_32003_lp
+ 1. AlgDep-qso3-dp  (NC?)
+ 1. AnnFD-sl2-10
+ 1. AnnFD-sl2-15
+ 1. bfctAnn
+ 1. bfctOneGB
+ 1. SannfsBFCT
+ 1. sheafcoh_s
+ 1. TwoGB-g2-3
 
 ### default SW build, tests with a difference in tst_timer_1 >3/4%: 
 
