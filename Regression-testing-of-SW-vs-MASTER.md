@@ -97,19 +97,42 @@
 ## Total Benchmark Time: 
 
 ### MASTER build:
- * 892.27
- * 878.55
- * 883.47
+ * 892.27, 878.55, 883.47
 
 ### default SW build: 
  * 968.28, 968.19, 968.17, 970.39, 971.95, 973.47
  * 828.78, 812.78 (in ||)?
  
-
 ### static SW build:
  * 964.75, 963.66, 963.44, 969.21, 967.47
  * 899.68 (in ||)?
 
+### SW is slower on the following 24 tests:
+
+ 1. abusalem.stat.sdiff
+ 1. ask.stat.sdiff
+ 1. bug_40.stat.sdiff
+ 1. bug_tr276.stat.sdiff
+ 1. Ex_L3.stat.sdiff
+ 1. factorizep_s.stat.sdiff
+ 1. factorizeQa_s.stat.sdiff
+ 1. mult_general1.stat.sdiff
+ 1. primdec3.stat.sdiff
+ 1. ringz.stat.sdiff
+ 1. bern5_slimgb.stat.sdiff  (GB/slimgb?)
+ 1. gerhard_1_32003_lp.stat.sdiff
+ 1. Gonnet-83_1_32003_dp_slim.stat.sdiff
+ 1. rcyclic_15_32003_lp.stat.sdiff
+ 1. rcyclic_16_32003_lp.stat.sdiff
+ 1. rcyclic_17_32003_lp.stat.sdiff
+ 1. AlgDep-qso3-dp.stat.sdiff  (NC?)
+ 1. AnnFD-sl2-10.stat.sdiff
+ 1. AnnFD-sl2-15.stat.sdiff
+ 1. bfctAnn.stat.sdiff
+ 1. bfctOneGB.stat.sdiff
+ 1. SannfsBFCT.stat.sdiff
+ 1. sheafcoh_s.stat.sdiff
+ 1. TwoGB-g2-3.stat.sdiff
 
 ### default SW build, tests with a difference in tst_timer_1 >3/4%: 
 
