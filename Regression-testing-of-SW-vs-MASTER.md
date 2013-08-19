@@ -42,7 +42,7 @@
 
 # GB-benchmarks (mostly due to Gert-Martin Greuel): 
 
-## MASTER results:
+## MASTER results: 364.92
 ```
 --- cohn3_0_dp_std          74.68 
 --- cohn3_32003_dp_slimgb   0.25 
