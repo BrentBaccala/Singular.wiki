@@ -81,16 +81,9 @@ I[8]=x(1)*x(2)^2*x(3)^2
 I[9]=x(1)^2*x(2)^2*x(3)
 ```
 
-### Parameter/variable name collision (Pfister/Hans/O?):
- *  Manual/equidimZ.tst	and Manual/primdecZ.tst	fail due to the following addition to output:
+### ~~Parameter/variable name collision (Pfister&Hans: 90df7cf70e746e8a283ec5160943200e67437db0):~~
+ *  ~~Manual/equidimZ.tst and Manual/primdecZ.tst: "// ** name conflict par(1) and var(1): `a`, renaming the VARIABLE to `@@(1)`"~~
 
-```
-Differences in res files
-15a16
-> // ** name conflict par(1) and var(1): `a`, renaming the VARIABLE to `@@(1)`
-```
-
-This may be due to the commit by Gerhard Pfister 09830b6a4f7a61fb96ffe9bd1517c21777ec1096 "Procedures for primariy decomposition of modules added"?
 
 ###  Additional failures in static version:
 
