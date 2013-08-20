@@ -42,7 +42,8 @@
 
 ## GB-benchmarks: 
 
-### MASTER results: 364.92
+### MASTER results: 364.92 / 364.26, 365.02, 364.85, 364.91 (same build) /
+
 ```
 cohn3_0_dp_std          74.68 
 cohn3_32003_dp_slimgb   0.25 
@@ -98,6 +99,8 @@ noon9_32003_dp_slimgb :: new:12694 old:11649 diff:1045 %:8
 
 ### MASTER build:
  * 892.27, 878.55, 883.47
+ * 892.70, 894.24, 893.28, 894.06 (same build)
+
 
 ### default SW build: 
  * 968.28, 968.19, 968.17, 970.39, 971.95, 973.47
