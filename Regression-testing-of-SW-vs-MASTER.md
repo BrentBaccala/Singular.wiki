@@ -1,9 +1,18 @@
 # Testing on 64-bit ArchLinux (dilbert): master vs SW: default build vs SW: static build
 
 ## MASTER build:
- * git commit: 280998e1dd86af9fa75d125474aeffebe461900e (fix: add rp in ordering description)
- * flags:
+ * Last (9c3ef7e on 2013-08-20 16:39:26 +0200 by Hans Schoenemann: "fix: typo"):
 
+```
+> Singular for x86_64-Linux version 3-1-7 (3170)  Aug 20 2013 17:55:26 with
+>> factory(@(#) factoryVersion = 3.1.6),libfac(3.1.6,December 2012),
+>> GMP(5.1),NTL(5.5.2),64bit,static readline,Plural,DBM,
+>> dynamic modules,dynamic p_Procs,OM_CHECK=0,OM_TRACK=0,random=1377018892
+>> CC= gcc -O2 -w -fomit-frame-pointer -pipe -DNDEBUG -DOM_NDEBUG -Dx86_64_Linux -DHAVE_CONFIG_H,
+>> CXX= g++ -O2 -w -fomit-frame-pointer -fno-rtti -I.. -I/GITHUB/w/MASTER -pipe -DNDEBUG -DOM_NDEBUG -Dx86_64_Linux -DHAVE_CONFIG_H (4.8.1 20130725 (prerelease))
+```
+
+ * 280998e "fix: add rp in ordering description":
 ```
 > Singular for x86_64-Linux version 3-1-6 (3160)  Aug 16 2013 01:51:32 with
 >> factory(@(#) factoryVersion = 3.1.6),libfac(3.1.6,December 2012),
@@ -13,9 +22,38 @@
 >> CXX= g++ -O2 -w -fomit-frame-pointer -fno-rtti -I.. -I/GITHUB/w/MASTER -pipe -DNDEBUG -DOM_NDEBUG -Dx86_64_Linux -DHAVE_CONFIG_H (4.8.1 20130725 (prerelease))
 ```
 
+
 ## SW builds:
- * git commit: 5a4e17def42b997c5643711c5553f5008753b451 (chg: improve ntNormalize etc.)
- * default flags:
+
+* Last (90df7cf on 2013-08-20 13:30:50 +0200 by Hans Schoenemann: "fix: by gpfister: extractZ"):
+
+Default build flags: 
+```
+> Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 20 2013 14:32:17, SHA1: $Id$ with
+>> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM,
+>> dynamic modules,dynamic p_Procs,random=1377017308
+>> AC_CONFIGURE_ARGS= '--enable-omalloc' '--with-omalloc-dir=/mnt/DATA/GITHUB/w/SW/B.default/..' '--with-omalloc-extra-dir=/mnt/DATA/GITHUB/w/SW/B.default' '--with-omalloc-dir=/GITHUB/w/SW/B.default/..' '--with-omalloc-extra-dir=/GITHUB/w/SW/B.default' '--enable-omalloc-trust' --with-omalloc-dir=/GITHUB/w/SW/B.default/.. --with-omalloc-extra-dir=/GITHUB/w/SW/B.default --enable-omalloc-trust,
+>> CC=gcc,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions,
+>> CXX=g++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space,
+>> DEFS:,CPPFLAGS:,
+>> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
+```
+
+Static build flags:
+```
+> Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 20 2013 14:20:00, SHA1: $Id$ with
+>> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM,
+>> random=1377017322
+>> AC_CONFIGURE_ARGS= '--with-readline=static' '--disable-shared' '--enable-static' '--enable-p-procs-static' '--without-pic' '--with-python=embed' '--enable-omalloc' '--with-omalloc-dir=/GITHUB/w/SW/B.static/..' '--with-omalloc-extra-dir=/GITHUB/w/SW/B.static' '--enable-omalloc-trust' --with-omalloc-dir=/GITHUB/w/SW/B.static/.. --with-omalloc-extra-dir=/GITHUB/w/SW/B.static --enable-omalloc-trust,
+>> CC=gcc,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions,
+>> CXX=g++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space,
+>> DEFS:,CPPFLAGS:,
+>> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
+```
+
+* 5a4e17de "chg: improve ntNormalize etc."
+
+Default build flags: 
 ```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 15 2013 02:32:44, SHA1: $Id$ with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O2 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM,
@@ -27,7 +65,7 @@
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O2 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -fno-exceptions -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
 ```
 
- * static flags:
+Static build flags:
 ```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 15 2013 14:01:43, SHA1: $Id$ with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O2 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM,
@@ -38,7 +76,6 @@
 >> DEFS:,CPPFLAGS:,
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O2 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -fno-exceptions,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
 ```
-
 
 ### GB-benchmarks: 
 
