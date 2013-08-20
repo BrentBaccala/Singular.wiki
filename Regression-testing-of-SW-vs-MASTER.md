@@ -72,25 +72,23 @@ noon9_32003_dp_std      29.80
 
 #### SW-default diffs (>3%): 394.43 / (with new/delete & some opt. flags) 380.31, 381.47, 380.49, 380.72, 381.75, 380.73, 380.49, 380.84, 380.37, 380.76, 381.14, 380.57, 380.96, 380.69, 380.36, 380.22, 380.89 /
 
-```
-cyclic_8_32003_dp_slimgb :: new:3681 old:2900 diff:781 %:26
-ecyclic_7_32003_dp_slimgb :: new:1503 old:1284 diff:219 %:17
-ecyclic_7_HOMOG_32003_dp_slimgb :: new:1560 old:1334 diff:226 %:16
-noon8_32003_dp_slimgb :: new:1120 old:1019 diff:101 %:9
-noon9_32003_dp_slimgb :: new:12706 old:11649 diff:1057 %:9
-```
+Before:
+> cyclic_8_32003_dp_slimgb :: new:3681 old:2900 diff:781 %:26
+> ecyclic_7_32003_dp_slimgb :: new:1503 old:1284 diff:219 %:17
+> ecyclic_7_HOMOG_32003_dp_slimgb :: new:1560 old:1334 diff:226 %:16
+> noon8_32003_dp_slimgb :: new:1120 old:1019 diff:101 %:9
+> noon9_32003_dp_slimgb :: new:12706 old:11649 diff:1057 %:9
 
 #### SW-static diffs (>3%): 394.68 / (with new/delete & some opt. flags) 382.90, 382.97, 383.35, 382.43, 383.89, 382.94, 382.62, 382.74, 382.45, 382.98, 382.74, 383.00, 382.53, 382.78, 382.32, 383.53
 
-```
-cyclic_8_32003_dp_slimgb :: new:3686 old:2900 diff:786 %:27
-ecyclic_7_32003_dp_slimgb :: new:1498 old:1284 diff:214 %:16
-ecyclic_7_HOMOG_0_dp_std :: new:104 old:96 diff:8 %:8
-ecyclic_7_HOMOG_32003_dp_slimgb :: new:1575 old:1334 diff:241 %:18
-noon8_32003_dp_slimgb :: new:1112 old:1019 diff:93 %:9
-noon8_32003_dp_std :: new:329 old:305 diff:24 %:7
-noon9_32003_dp_slimgb :: new:12694 old:11649 diff:1045 %:8
-```
+Before:
+> cyclic_8_32003_dp_slimgb :: new:3686 old:2900 diff:786 %:27
+> ecyclic_7_32003_dp_slimgb :: new:1498 old:1284 diff:214 %:16
+> ecyclic_7_HOMOG_0_dp_std :: new:104 old:96 diff:8 %:8
+> ecyclic_7_HOMOG_32003_dp_slimgb :: new:1575 old:1334 diff:241 %:18
+> noon8_32003_dp_slimgb :: new:1112 old:1019 diff:93 %:9
+> noon8_32003_dp_std :: new:329 old:305 diff:24 %:7
+> noon9_32003_dp_slimgb :: new:12694 old:11649 diff:1045 %:8
 
 
 # Test-suite: all runnable tests (master AND SW) in common: 2289 (TST/22.lst)
@@ -114,33 +112,21 @@ noon9_32003_dp_slimgb :: new:12694 old:11649 diff:1045 %:8
 
 ### SW is slower on the following 24 tests:
 
- 1. abusalem
- 1. ask
- 1. bug_40
- 1. bug_tr276
- 1. Ex_L3
- 1. factorizep_s
- 1. factorizeQa_s
- 1. mult_general1
- 1. primdec3
- 1. ringz
- 1. bern5_slimgb  (GB/slimgb?)
- 1. gerhard_1_32003_lp
- 1. Gonnet-83_1_32003_dp_slim
- 1. rcyclic_15_32003_lp
- 1. rcyclic_16_32003_lp
- 1. rcyclic_17_32003_lp
- 1. AlgDep-qso3-dp  (NC?)
- 1. AnnFD-sl2-10
- 1. AnnFD-sl2-15
- 1. bfctAnn
- 1. bfctOneGB
- 1. SannfsBFCT
- 1. sheafcoh_s
- 1. TwoGB-g2-3
+Before:
+> abusalem, factorizep_s, factorizeQa_s
+> ask
+> bug_40
+> bug_tr276
+> Ex_L3
+> mult_general1
+> primdec3
+> ringz
+> bern5_slimgb, gerhard_1_32003_lp, Gonnet-83_1_32003_dp_slim, rcyclic_15_32003_lp, rcyclic_16_32003_lp, rcyclic_17_32003_lp (GB/slimgb?)
+> AlgDep-qso3-dp, AnnFD-sl2-10, AnnFD-sl2-15, bfctAnn, bfctOneGB, SannfsBFCT, sheafcoh_s, TwoGB-g2-3 (NC?)
 
 ### default SW build, tests with a difference in tst_timer_1 >3/4%: 
 
+Before:
 ```
 abusalem :: new:488 old:master:316 diff:172 %:54
 abusalem :: new:488 old:master:316 diff:172 %:54
@@ -264,6 +250,7 @@ TwoGB-g2-3 :: new:409 old:master:300 diff:109 %:36
 
 ### static SW build, tests with a difference in tst_timer_1 > 3/4%: 
 
+Before:
 ```
 abusalem :: new:489 old:master:316 diff:173 %:54
 abusalem :: new:500 old:master:316 diff:184 %:58
