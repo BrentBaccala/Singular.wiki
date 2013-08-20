@@ -81,6 +81,20 @@ I[8]=x(1)*x(2)^2*x(3)^2
 I[9]=x(1)^2*x(2)^2*x(3)
 ```
 
+### Manual/MillerRabin.tst: Illegal instruction (core dumped) on FreeBSD
+
+```
+Singular call exited with status (33792) != 0
+STDIN   1> LIB "tst.lib"; tst_init();
+init >> MillerRabin.new.stat
+STDIN   2> LIB "crypto.lib";
+STDIN   3> ring R = 0,z,dp;
+STDIN   4> number x=2;
+STDIN   5> x=x^787-1;
+STDIN   6> MillerRabin(x,3);
+--- MillerRabin Illegal instruction (core dumped)
+```
+
 ### ~~Parameter/variable name collision (Pfister&Hans: 90df7cf70e746e8a283ec5160943200e67437db0):~~
  *  ~~Manual/equidimZ.tst and Manual/primdecZ.tst: "// ** name conflict par(1) and var(1): `a`, renaming the VARIABLE to `@@(1)`"~~
 
