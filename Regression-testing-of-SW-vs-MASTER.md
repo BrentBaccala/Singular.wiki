@@ -79,7 +79,7 @@ Static build flags:
 
 ### GB-benchmarks: 
 
-#### MASTER results: 364.92 / 364.26, 365.02, 364.85, 364.91 (same build) /
+#### MASTER results: 364.92 / 364.26, 365.02, 364.85, 364.91 (same build) / 365.12, 365.17, 365.46, 367.95
 
 ```
 cohn3_0_dp_std          74.68 
@@ -107,9 +107,31 @@ noon9_32003_dp_slimgb   116.57
 noon9_32003_dp_std      29.80 
 ```
 
-#### SW-default diffs (>3%): 394.43 / (with new/delete & some opt. flags) 380.31, 381.47, 380.49, 380.72, 381.75, 380.73, 380.49, 380.84, 380.37, 380.76, 381.14, 380.57, 380.96, 380.69, 380.36, 380.22, 380.89 /
+#### SW-default diffs (>3%): 394.43 / (with new/delete & some opt. flags) 380.31, 381.47, 380.49, 380.72, 381.75, 380.73, 380.49, 380.84, 380.37, 380.76, 381.14, 380.57, 380.96, 380.69, 380.36, 380.22, 380.89 / 379.81, 380.59, 381.56, 381.68
 
 Last:
+```                                                                                                                                          
+cyclic_8_32003_dp_slimgb 1 :: new:3421 old:2900 diff:521 %:17                                                                                
+cyclic_8_32003_dp_slimgb 1 :: new:3434 old:2900 diff:534 %:18                                                                                
+cyclic_8_32003_dp_slimgb 1 :: new:3445 old:2900 diff:545 %:18                                                                                
+cyclic_8_32003_dp_slimgb 1 :: new:3468 old:2900 diff:568 %:19                                                                                
+                                                                                                                                             
+noon8_32003_dp_slimgb 1 :: new:1074 old:1019 diff:55 %:5                                                                                     
+noon8_32003_dp_slimgb 1 :: new:1074 old:1019 diff:55 %:5                                                                                     
+noon8_32003_dp_slimgb 1 :: new:1075 old:1019 diff:56 %:5                                                                                     
+noon8_32003_dp_slimgb 1 :: new:1078 old:1019 diff:59 %:5                                                                                     
+                                                                                                                                             
+noon9_32003_dp_slimgb 1 :: new:12256 old:11649 diff:607 %:5                                                                                  
+noon9_32003_dp_slimgb 1 :: new:12277 old:11649 diff:628 %:5                                                                                  
+noon9_32003_dp_slimgb 1 :: new:12285 old:11649 diff:636 %:5                                                                                  
+noon9_32003_dp_slimgb 1 :: new:12285 old:11649 diff:636 %:5                                                                                  
+                                                                                                                                             
+noon9_32003_dp_std 1 :: new:3090 old:2970 diff:120 %:4                                                                                       
+noon9_32003_dp_std 1 :: new:3090 old:2970 diff:120 %:4                                                                                       
+noon9_32003_dp_std 1 :: new:3096 old:2970 diff:126 %:4                                                                                       
+``` 
+
+Before:
 > cyclic_8_32003_dp_slimgb :: new:3428 old:2900 diff:528 %:18
 > cyclic_8_32003_dp_slimgb :: new:3435 old:2900 diff:535 %:18
 > cyclic_8_32003_dp_slimgb :: new:3445 old:2900 diff:545 %:18
@@ -126,8 +148,6 @@ Last:
 > noon9_32003_dp_std :: new:3095 old:2970 diff:125 %:4
 > noon9_32003_dp_std :: new:3096 old:2970 diff:126 %:4
 
-
-
 Before:
 > cyclic_8_32003_dp_slimgb :: new:3681 old:2900 diff:781 %:26
 > ecyclic_7_32003_dp_slimgb :: new:1503 old:1284 diff:219 %:17
@@ -135,9 +155,32 @@ Before:
 > noon8_32003_dp_slimgb :: new:1120 old:1019 diff:101 %:9
 > noon9_32003_dp_slimgb :: new:12706 old:11649 diff:1057 %:9
 
-#### SW-static diffs (>3%): 394.68 / (with new/delete & some opt. flags) 382.90, 382.97, 383.35, 382.43, 383.89, 382.94, 382.62, 382.74, 382.45, 382.98, 382.74, 383.00, 382.53, 382.78, 382.32, 383.53
+#### SW-static diffs (>3%): 394.68 / (with new/delete & some opt. flags) 382.90, 382.97, 383.35, 382.43, 383.89, 382.94, 382.62, 382.74, 382.45, 382.98, 382.74, 383.00, 382.53, 382.78, 382.32, 383.53 / 382.88, 382.99, 383.38, 384.19
 
 Last:
+```                                                                                                                                          
+cyclic_8_32003_dp_slimgb 1 :: new:3457 old:2900 diff:557 %:19                                                                                
+cyclic_8_32003_dp_slimgb 1 :: new:3461 old:2900 diff:561 %:19                                                                                
+cyclic_8_32003_dp_slimgb 1 :: new:3464 old:2900 diff:564 %:19                                                                                
+cyclic_8_32003_dp_slimgb 1 :: new:3473 old:2900 diff:573 %:19                                                                                
+                                                                                                                                             
+noon8_32003_dp_slimgb 1 :: new:1082 old:1019 diff:63 %:6                                                                                     
+noon8_32003_dp_slimgb 1 :: new:1083 old:1019 diff:64 %:6                                                                                     
+noon8_32003_dp_slimgb 1 :: new:1087 old:1019 diff:68 %:6                                                                                     
+noon8_32003_dp_slimgb 1 :: new:1089 old:1019 diff:70 %:6                                                                                     
+                                                                                                                                             
+noon9_32003_dp_slimgb 1 :: new:12413 old:11649 diff:764 %:6                                                                                  
+noon9_32003_dp_slimgb 1 :: new:12417 old:11649 diff:768 %:6                                                                                  
+noon9_32003_dp_slimgb 1 :: new:12417 old:11649 diff:768 %:6                                                                                  
+noon9_32003_dp_slimgb 1 :: new:12454 old:11649 diff:805 %:6                                                                                  
+                                                                                                                                             
+noon9_32003_dp_std 1 :: new:3101 old:2970 diff:131 %:4                                                                                       
+noon9_32003_dp_std 1 :: new:3102 old:2970 diff:132 %:4                                                                                       
+noon9_32003_dp_std 1 :: new:3106 old:2970 diff:136 %:4                                                                                       
+noon9_32003_dp_std 1 :: new:3110 old:2970 diff:140 %:4                                                                                       
+```  
+
+Before:
 > cyclic_8_32003_dp_slimgb :: new:3460 old:2900 diff:560 %:19
 > cyclic_8_32003_dp_slimgb :: new:3469 old:2900 diff:569 %:19
 > cyclic_8_32003_dp_slimgb :: new:3476 old:2900 diff:576 %:19
@@ -153,8 +196,6 @@ Last:
 > noon9_32003_dp_std :: new:3090 old:2970 diff:120 %:4
 > noon9_32003_dp_std :: new:3099 old:2970 diff:129 %:4
 > noon9_32003_dp_std :: new:3108 old:2970 diff:138 %:4
-
-
 
 
 Before:
