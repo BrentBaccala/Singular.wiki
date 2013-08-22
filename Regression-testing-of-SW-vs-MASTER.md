@@ -51,6 +51,42 @@ Static build flags:
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
 ```
 
+I also tested a SW built with clang (with was a bit worse than corresponding gcc-builds):
+
+ 1. Default: 
+> Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 21 2013 00:18:22, SHA1: $Id$ with
+>> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM,
+>> dynamic modules,dynamic p_Procs,random=1377101953
+>> AC_CONFIGURE_ARGS= 'CC=clang' 'CXX=clang++' --enable-omalloc --with-omalloc-dir=/GITHUB/w/SW/B.llvm/.. --with-omalloc-extra-dir=/GITHUB/w/SW/B.llvm --enable-omalloc-trust,
+>> CC=clang,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,
+>> CXX=clang++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,
+>> DEFS:,CPPFLAGS:,
+>> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.2.1 Compatible Clang 3.3 (tags/RELEASE_33/final))
+ 1. Static:
+> Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 21 2013 13:24:42, SHA1: $Id$ with
+>> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM, 
+>> random=1377101813
+>> AC_CONFIGURE_ARGS= 'CC=clang' 'CXX=clang++' '--with-readline=static' '--disable-shared' '--enable-static' '--enable-p-procs-static' '--without-pic' '--with-python=embed' '--enable-omalloc' '--with-omalloc-dir=/GITHUB/w/SW/B.static_clang/..' '--with-omalloc-extra-dir=/GITHUB/w/SW/B.static_clang' '--enable-omalloc-trust' --with-omalloc-dir=/GITHUB/w/SW/B.static_clang/.. --with-omalloc-extra-dir=/GITHUB/w/SW/B.static_clang --enable-omalloc-trust,
+>> CC=clang,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,
+>> CXX=clang++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,
+>> DEFS:,CPPFLAGS:,
+>> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.2.1 Compatible Clang 3.3 (tags/RELEASE_33/final))
+
+ A SW version using FLINT 2.3 was a bit better (than any other SW built without FLINT):
+
+> Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 22 2013 18:00:23, SHA1: $Id$ with
+>> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){'','-lgmp'},NTL(5.5.2){'','-lntl'},FLINT(??){'-I/usr/include/flint','-L/usr/lib -lflint -lmpfr -lmpir'},64bit,static readline,Plural,DBM,
+>> dynamic modules,dynamic p_Procs,random=1377211940
+>> AC_CONFIGURE_ARGS= '--with-mathicgb=no' '--with-flint=/usr' '--with-ntl=/usr' '--with-gmp=/usr' --enable-omalloc --with-omalloc-dir=/GITHUB/w/SW/B.NEW/.. --with-omalloc-extra-dir=/GITHUB/w/SW/B.NEW --enable-omalloc-trust,
+>> CC=gcc,FLAGS:-g -O2  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops,
+>> CXX=g++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space -funroll-loops,
+>> DEFS:,CPPFLAGS:,
+>> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
+
+
+
+
+
 * 5a4e17de "chg: improve ntNormalize etc."
 
 Default build flags: 
