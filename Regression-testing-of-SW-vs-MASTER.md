@@ -224,17 +224,20 @@ Before:
 ### MASTER build:
  * 892.27, 878.55, 883.47
  * 892.70, 894.24, 893.28, 894.06 (same build)
+ * 894.45, 892.90, 893.30, 892.13 (update)
 
 
 ### default SW build: 
  * 968.28, 968.19, 968.17, 970.39, 971.95, 973.47
  * 828.78, 812.78 (in ||)?
  * 968.41, 967.98, 966.35, 968.13, 965.97, 967.88, 969.62, 967.48, 964.67, 965.56, 965.83, 964.53, 968.73, 966.94, 966.64, 965.66 (with new/delete & some opt. flags)
+ * 965.28, 966.09, 962.98, 965.61
  
 ### static SW build:
  * 964.75, 963.66, 963.44, 969.21, 967.47
  * 899.68 (in ||)?
  * 960.13, 962.73, 961.34, 963.48, 964.09, 962.63, 965.56, 967.15, 960.58, 962.32, 961.74, 964.40, 961.35, 960.43, 963.62, 961.48 (with new/delete & some opt. flags)
+ * 958.39, 961.65, 960.52, 959.18
 
 ### SW is slower on the following 24 tests:
 
@@ -255,6 +258,126 @@ Before:
 
 Last:
 
+```
+AlgDep-qso3-dp 1 :: new:2953 old:2775 diff:178 %:6
+AlgDep-qso3-dp 1 :: new:2990 old:2775 diff:215 %:7
+AlgDep-qso3-dp 1 :: new:3000 old:2775 diff:225 %:8
+AlgDep-qso3-dp 1 :: new:3012 old:2775 diff:237 %:8
+
+AnnFD-sl2-10 1 :: new:170 old:114 diff:56 %:49
+AnnFD-sl2-10 1 :: new:172 old:114 diff:58 %:50
+AnnFD-sl2-10 1 :: new:174 old:114 diff:60 %:52
+AnnFD-sl2-10 1 :: new:176 old:114 diff:62 %:54
+
+AnnFD-sl2-15 1 :: new:5251 old:3188 diff:2063 %:64
+AnnFD-sl2-15 1 :: new:5252 old:3188 diff:2064 %:64
+AnnFD-sl2-15 1 :: new:5267 old:3188 diff:2079 %:65
+AnnFD-sl2-15 1 :: new:5278 old:3188 diff:2090 %:65
+
+bern5_slimgb 1 :: new:2167 old:1375 diff:792 %:57
+bern5_slimgb 1 :: new:2174 old:1375 diff:799 %:58
+bern5_slimgb 1 :: new:2180 old:1375 diff:805 %:58
+bern5_slimgb 1 :: new:2180 old:1375 diff:805 %:58
+
+bfctAnn 1 :: new:1164 old:364 diff:800 %:219
+bfctAnn 1 :: new:1170 old:364 diff:806 %:221
+bfctAnn 1 :: new:1175 old:364 diff:811 %:222
+bfctAnn 1 :: new:1182 old:364 diff:818 %:224
+
+bfctOneGB 1 :: new:137 old:90 diff:47 %:52
+bfctOneGB 1 :: new:137 old:90 diff:47 %:52
+bfctOneGB 1 :: new:137 old:90 diff:47 %:52
+bfctOneGB 1 :: new:138 old:90 diff:48 %:53
+
+bug_40 1 :: new:158 old:130 diff:28 %:21
+bug_40 1 :: new:161 old:130 diff:31 %:23
+bug_40 1 :: new:161 old:130 diff:31 %:23
+bug_40 1 :: new:162 old:130 diff:32 %:24
+
+bug_tr276 1 :: new:1518 old:1310 diff:208 %:15
+bug_tr276 1 :: new:1535 old:1310 diff:225 %:17
+bug_tr276 1 :: new:1541 old:1310 diff:231 %:17
+bug_tr276 1 :: new:1544 old:1310 diff:234 %:17
+
+Ex_L3 1 :: new:4974 old:4777 diff:197 %:4
+
+factorizep_s 2 :: new:3099 old:2979 diff:120 %:4
+factorizep_s 2 :: new:3115 old:2979 diff:136 %:4
+factorizep_s 2 :: new:3119 old:2979 diff:140 %:4
+factorizep_s 2 :: new:3129 old:2979 diff:150 %:5
+
+factorizeQa_s 1 :: new:188 old:175 diff:13 %:7
+factorizeQa_s 1 :: new:189 old:175 diff:14 %:8
+factorizeQa_s 1 :: new:189 old:175 diff:14 %:8
+factorizeQa_s 1 :: new:191 old:175 diff:16 %:9
+
+fermat_gcd_2var 6 :: new:314 old:290 diff:24 %:8
+fermat_gcd_2var 6 :: new:314 old:290 diff:24 %:8
+fermat_gcd_2var 6 :: new:316 old:290 diff:26 %:8
+fermat_gcd_2var 6 :: new:321 old:290 diff:31 %:10
+
+fermat_gcd_3var 5 :: new:730 old:666 diff:64 %:9
+fermat_gcd_3var 5 :: new:739 old:666 diff:73 %:10
+fermat_gcd_3var 5 :: new:741 old:666 diff:75 %:11
+fermat_gcd_3var 5 :: new:742 old:666 diff:76 %:11
+
+fermat_gcd_4var 6 :: new:727 old:684 diff:43 %:6
+fermat_gcd_4var 6 :: new:727 old:684 diff:43 %:6
+fermat_gcd_4var 6 :: new:728 old:684 diff:44 %:6
+fermat_gcd_4var 6 :: new:731 old:684 diff:47 %:6
+
+gerhard_1_32003_lp 1 :: new:230 old:200 diff:30 %:14
+gerhard_1_32003_lp 1 :: new:230 old:200 diff:30 %:14
+gerhard_1_32003_lp 1 :: new:232 old:200 diff:32 %:15
+gerhard_1_32003_lp 1 :: new:233 old:200 diff:33 %:16
+
+mult_general1 1 :: new:599 old:434 diff:165 %:38
+mult_general1 1 :: new:601 old:434 diff:167 %:38
+mult_general1 1 :: new:603 old:434 diff:169 %:38
+mult_general1 1 :: new:607 old:434 diff:173 %:39
+
+primdec3 1 :: new:11488 old:9629 diff:1859 %:19
+primdec3 1 :: new:11496 old:9629 diff:1867 %:19
+primdec3 1 :: new:11525 old:9629 diff:1896 %:19
+primdec3 1 :: new:11539 old:9629 diff:1910 %:19
+
+rcyclic_15_32003_lp 1 :: new:128 old:112 diff:16 %:14
+rcyclic_15_32003_lp 1 :: new:129 old:112 diff:17 %:15
+rcyclic_15_32003_lp 1 :: new:133 old:112 diff:21 %:18
+rcyclic_15_32003_lp 1 :: new:133 old:112 diff:21 %:18
+
+rcyclic_16_32003_lp 1 :: new:324 old:281 diff:43 %:15
+rcyclic_16_32003_lp 1 :: new:325 old:281 diff:44 %:15
+rcyclic_16_32003_lp 1 :: new:325 old:281 diff:44 %:15
+rcyclic_16_32003_lp 1 :: new:330 old:281 diff:49 %:17
+
+rcyclic_17_32003_lp 1 :: new:1589 old:1305 diff:284 %:21
+rcyclic_17_32003_lp 1 :: new:1592 old:1305 diff:287 %:21
+rcyclic_17_32003_lp 1 :: new:1601 old:1305 diff:296 %:22
+rcyclic_17_32003_lp 1 :: new:1648 old:1305 diff:343 %:26
+
+ringz 1 :: new:198 old:176 diff:22 %:12
+ringz 1 :: new:202 old:176 diff:26 %:14
+ringz 1 :: new:202 old:176 diff:26 %:14
+ringz 1 :: new:204 old:176 diff:28 %:15
+
+SannfsBFCT 1 :: new:1252 old:325 diff:927 %:285
+SannfsBFCT 1 :: new:1256 old:325 diff:931 %:286
+SannfsBFCT 1 :: new:1263 old:325 diff:938 %:288
+SannfsBFCT 1 :: new:1263 old:325 diff:938 %:288
+
+sheafcoh_s 1 :: new:351 old:317 diff:34 %:10
+sheafcoh_s 1 :: new:352 old:317 diff:35 %:11
+sheafcoh_s 1 :: new:353 old:317 diff:36 %:11
+sheafcoh_s 1 :: new:356 old:317 diff:39 %:12
+
+TwoGB-g2-3 1 :: new:405 old:300 diff:105 %:35
+TwoGB-g2-3 1 :: new:406 old:300 diff:106 %:35
+TwoGB-g2-3 1 :: new:408 old:300 diff:108 %:36
+TwoGB-g2-3 1 :: new:409 old:300 diff:109 %:36
+```
+
+Before:
 ```
 AlgDep-qso3-dp :: new:2958 old:2775 diff:183 %:6
 AlgDep-qso3-dp :: new:2968 old:2775 diff:193 %:6
@@ -471,6 +594,139 @@ TwoGB-g2-3 :: new:409 old:master:300 diff:109 %:36
 ### static SW build, tests with a difference in tst_timer_1 > 3/4%: 
 
 Last:
+
+```
+AlgDep-qso3-dp 1 :: new:2967 old:2775 diff:192 %:6
+AlgDep-qso3-dp 1 :: new:2976 old:2775 diff:201 %:7
+AlgDep-qso3-dp 1 :: new:2986 old:2775 diff:211 %:7
+AlgDep-qso3-dp 1 :: new:2996 old:2775 diff:221 %:7
+
+AnnFD-sl2-10 1 :: new:168 old:114 diff:54 %:47
+AnnFD-sl2-10 1 :: new:170 old:114 diff:56 %:49
+AnnFD-sl2-10 1 :: new:173 old:114 diff:59 %:51
+AnnFD-sl2-10 1 :: new:175 old:114 diff:61 %:53
+
+AnnFD-sl2-15 1 :: new:5195 old:3188 diff:2007 %:62
+AnnFD-sl2-15 1 :: new:5198 old:3188 diff:2010 %:63
+AnnFD-sl2-15 1 :: new:5218 old:3188 diff:2030 %:63
+AnnFD-sl2-15 1 :: new:5249 old:3188 diff:2061 %:64
+
+bern5_slimgb 1 :: new:2180 old:1375 diff:805 %:58
+bern5_slimgb 1 :: new:2182 old:1375 diff:807 %:58
+bern5_slimgb 1 :: new:2192 old:1375 diff:817 %:59
+bern5_slimgb 1 :: new:2211 old:1375 diff:836 %:60
+
+bfctAnn 1 :: new:1163 old:364 diff:799 %:219
+bfctAnn 1 :: new:1164 old:364 diff:800 %:219
+bfctAnn 1 :: new:1168 old:364 diff:804 %:220
+bfctAnn 1 :: new:1171 old:364 diff:807 %:221
+
+bfctOneGB 1 :: new:142 old:90 diff:52 %:57
+bfctOneGB 1 :: new:145 old:90 diff:55 %:61
+bfctOneGB 1 :: new:145 old:90 diff:55 %:61
+bfctOneGB 1 :: new:146 old:90 diff:56 %:62
+
+bug_40 1 :: new:158 old:130 diff:28 %:21
+bug_40 1 :: new:158 old:130 diff:28 %:21
+bug_40 1 :: new:161 old:130 diff:31 %:23
+bug_40 1 :: new:161 old:130 diff:31 %:23
+
+bug_tr276 1 :: new:1539 old:1310 diff:229 %:17
+bug_tr276 1 :: new:1545 old:1310 diff:235 %:17
+bug_tr276 1 :: new:1546 old:1310 diff:236 %:18
+bug_tr276 1 :: new:1546 old:1310 diff:236 %:18
+
+Ex_L3 1 :: new:4991 old:4777 diff:214 %:4
+Ex_L3 1 :: new:5021 old:4777 diff:244 %:5
+Ex_L3 1 :: new:5734 old:4777 diff:957 %:20
+
+factorizep_s 2 :: new:3104 old:2979 diff:125 %:4
+factorizep_s 2 :: new:3117 old:2979 diff:138 %:4
+factorizep_s 2 :: new:3142 old:2979 diff:163 %:5
+factorizep_s 2 :: new:3200 old:2979 diff:221 %:7
+
+factorizeQa_s 1 :: new:185 old:175 diff:10 %:5
+factorizeQa_s 1 :: new:190 old:175 diff:15 %:8
+factorizeQa_s 1 :: new:190 old:175 diff:15 %:8
+factorizeQa_s 1 :: new:194 old:175 diff:19 %:10
+
+fermat_gcd_2var 6 :: new:317 old:290 diff:27 %:9
+fermat_gcd_2var 6 :: new:318 old:290 diff:28 %:9
+fermat_gcd_2var 6 :: new:319 old:290 diff:29 %:10
+fermat_gcd_2var 6 :: new:320 old:290 diff:30 %:10
+
+fermat_gcd_3var 5 :: new:730 old:666 diff:64 %:9
+fermat_gcd_3var 5 :: new:733 old:666 diff:67 %:10
+fermat_gcd_3var 5 :: new:735 old:666 diff:69 %:10
+fermat_gcd_3var 5 :: new:735 old:666 diff:69 %:10
+
+fermat_gcd_4var 6 :: new:716 old:684 diff:32 %:4
+fermat_gcd_4var 6 :: new:719 old:684 diff:35 %:5
+fermat_gcd_4var 6 :: new:719 old:684 diff:35 %:5
+fermat_gcd_4var 6 :: new:720 old:684 diff:36 %:5
+
+fermat_gcd_mod_2var 6 :: new:159 old:150 diff:9 %:6
+fermat_gcd_mod_2var 6 :: new:159 old:150 diff:9 %:6
+fermat_gcd_mod_2var 6 :: new:160 old:150 diff:10 %:6
+fermat_gcd_mod_2var 6 :: new:161 old:150 diff:11 %:7
+
+gcd_univar_p_alpha_s 1 :: new:287 old:271 diff:16 %:5
+gcd_univar_p_alpha_s 1 :: new:287 old:271 diff:16 %:5
+gcd_univar_p_alpha_s 1 :: new:288 old:271 diff:17 %:6
+gcd_univar_p_alpha_s 1 :: new:295 old:271 diff:24 %:8
+
+gerhard_1_32003_lp 1 :: new:233 old:200 diff:33 %:16
+gerhard_1_32003_lp 1 :: new:236 old:200 diff:36 %:17
+gerhard_1_32003_lp 1 :: new:240 old:200 diff:40 %:19
+gerhard_1_32003_lp 1 :: new:249 old:200 diff:49 %:24
+
+mult_general1 1 :: new:600 old:434 diff:166 %:38
+mult_general1 1 :: new:600 old:434 diff:166 %:38
+mult_general1 1 :: new:601 old:434 diff:167 %:38
+mult_general1 1 :: new:601 old:434 diff:167 %:38
+
+primdec3 1 :: new:11484 old:9629 diff:1855 %:19
+primdec3 1 :: new:11492 old:9629 diff:1863 %:19
+primdec3 1 :: new:11540 old:9629 diff:1911 %:19
+primdec3 1 :: new:11564 old:9629 diff:1935 %:20
+
+rcyclic_15_32003_lp 1 :: new:130 old:112 diff:18 %:16
+rcyclic_15_32003_lp 1 :: new:130 old:112 diff:18 %:16
+rcyclic_15_32003_lp 1 :: new:131 old:112 diff:19 %:16
+rcyclic_15_32003_lp 1 :: new:134 old:112 diff:22 %:19
+
+rcyclic_16_32003_lp 1 :: new:327 old:281 diff:46 %:16
+rcyclic_16_32003_lp 1 :: new:331 old:281 diff:50 %:17
+rcyclic_16_32003_lp 1 :: new:331 old:281 diff:50 %:17
+rcyclic_16_32003_lp 1 :: new:336 old:281 diff:55 %:19
+
+rcyclic_17_32003_lp 1 :: new:1596 old:1305 diff:291 %:22
+rcyclic_17_32003_lp 1 :: new:1597 old:1305 diff:292 %:22
+rcyclic_17_32003_lp 1 :: new:1598 old:1305 diff:293 %:22
+rcyclic_17_32003_lp 1 :: new:1608 old:1305 diff:303 %:23
+
+ringz 1 :: new:201 old:176 diff:25 %:14
+ringz 1 :: new:204 old:176 diff:28 %:15
+ringz 1 :: new:205 old:176 diff:29 %:16
+ringz 1 :: new:205 old:176 diff:29 %:16
+
+SannfsBFCT 1 :: new:1262 old:325 diff:937 %:288
+SannfsBFCT 1 :: new:1264 old:325 diff:939 %:288
+SannfsBFCT 1 :: new:1279 old:325 diff:954 %:293
+SannfsBFCT 1 :: new:1329 old:325 diff:1004 %:308
+
+sheafcoh_s 1 :: new:348 old:317 diff:31 %:9
+sheafcoh_s 1 :: new:351 old:317 diff:34 %:10
+sheafcoh_s 1 :: new:351 old:317 diff:34 %:10
+sheafcoh_s 1 :: new:353 old:317 diff:36 %:11
+
+TwoGB-g2-3 1 :: new:400 old:300 diff:100 %:33
+TwoGB-g2-3 1 :: new:402 old:300 diff:102 %:34
+TwoGB-g2-3 1 :: new:404 old:300 diff:104 %:34
+TwoGB-g2-3 1 :: new:405 old:300 diff:105 %:35
+```
+
+Before:
 ```
 AlgDep-qso3-dp :: new:2941 old:2775 diff:166 %:5
 AlgDep-qso3-dp :: new:2960 old:2775 diff:185 %:6
