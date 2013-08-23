@@ -2,7 +2,6 @@
 
 ## MASTER build:
  * Last (9c3ef7e on 2013-08-20 16:39:26 +0200 by Hans Schoenemann: "fix: typo"):
-
 ```
 > Singular for x86_64-Linux version 3-1-7 (3170)  Aug 20 2013 17:55:26 with
 >> factory(@(#) factoryVersion = 3.1.6),libfac(3.1.6,December 2012),
@@ -54,6 +53,7 @@ Static build flags:
 I also tested a SW built with clang (with was a bit worse than corresponding gcc-builds):
 
  1. Default: 
+```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 21 2013 00:18:22, SHA1: $Id$ with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM,
 >> dynamic modules,dynamic p_Procs,random=1377101953
@@ -62,7 +62,10 @@ I also tested a SW built with clang (with was a bit worse than corresponding gcc
 >> CXX=clang++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,
 >> DEFS:,CPPFLAGS:,
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.2.1 Compatible Clang 3.3 (tags/RELEASE_33/final))
+```
+
  1. Static:
+```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 21 2013 13:24:42, SHA1: $Id$ with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){' -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics','-lpthread -lrt  -lgmp'},NTL(5.5.2){'','-lntl'},64bit,static readline,Plural,DBM, 
 >> random=1377101813
@@ -71,9 +74,11 @@ I also tested a SW built with clang (with was a bit worse than corresponding gcc
 >> CXX=clang++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,
 >> DEFS:,CPPFLAGS:,
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.2.1 Compatible Clang 3.3 (tags/RELEASE_33/final))
+```
 
  A SW version using FLINT 2.3 was a bit better (than any other SW built without FLINT):
 
+```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Aug 22 2013 18:00:23, SHA1: $Id$ with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){'','-lgmp'},NTL(5.5.2){'','-lntl'},FLINT(??){'-I/usr/include/flint','-L/usr/lib -lflint -lmpfr -lmpir'},64bit,static readline,Plural,DBM,
 >> dynamic modules,dynamic p_Procs,random=1377211940
@@ -82,6 +87,7 @@ I also tested a SW built with clang (with was a bit worse than corresponding gcc
 >> CXX=g++,FLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space -funroll-loops,
 >> DEFS:,CPPFLAGS:,
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
+```
 
 
 
