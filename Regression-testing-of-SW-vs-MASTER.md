@@ -89,8 +89,7 @@ I also tested a SW built with clang (with was a bit worse than corresponding gcc
 >> LDFLAGS: -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops -rdynamic -Wl,-undefined,dynamic_lookup,LIBS:-lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
 ```
 
-
-
+Note that using FLINT failed `Manual/Long_coefficients.tst:`, but this will be fixed with https://github.com/Singular/Sources/pull/347 (under testing right now).
 
 
 * 5a4e17de "chg: improve ntNormalize etc."
