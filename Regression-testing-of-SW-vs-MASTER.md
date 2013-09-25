@@ -249,7 +249,6 @@ TwoGB-g2-3 (default) :: new:4814736 old:4664240 diff:150496 %:3
 TwoGB-g2-3 (static) :: new:4814576 old:4664240 diff:150336 %:3
 zetaDL (default) :: new:13542000 old:9338880 diff:4203120 %:45
 zetaDL (static) :: new:13557760 old:9338880 diff:4218880 %:45
-
 ``` 
 
  * SW < Master: 21
