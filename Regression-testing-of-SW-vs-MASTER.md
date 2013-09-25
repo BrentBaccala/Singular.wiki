@@ -50,7 +50,7 @@
  * SW default: 
 6018.68, 6023.01, 6025.64
 
-## SDIFFs (static and default among all 2411 tests): 30
+## SDIFFs `-r tst_timer_1%3` (static and default among all 2411 tests): 30
 
 ```
 pAddManyVarsManyL_l (default) :: new:863 old:873 diff:-10 %:-1
@@ -146,7 +146,6 @@ noon9_32003_dp_std (default) :: new:3123 old:2982 diff:141 %:4
 noon9_32003_dp_std (default) :: new:3142 old:2982 diff:160 %:5
 noon9_32003_dp_std (static) :: new:3138 old:2982 diff:156 %:5
 noon9_32003_dp_std (static) :: new:3153 old:2982 diff:171 %:5
-
 paraplan (default) :: new:26748 old:21824 diff:4924 %:22
 paraplan (default) :: new:26756 old:21824 diff:4932 %:22
 paraplan (static) :: new:26660 old:21824 diff:4836 %:22
@@ -184,7 +183,8 @@ TwoGB-g2-3 (default) :: new:403 old:294 diff:109 %:37
 TwoGB-g2-3 (static) :: new:405 old:294 diff:111 %:37
 TwoGB-g2-3 (static) :: new:412 old:294 diff:118 %:40
 ```
-### Memory(2) changes:
+
+### Memory(2) changes (`-r tst_memory_2%2`):
 
  * SW > Master: 31
  
