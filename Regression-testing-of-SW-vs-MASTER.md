@@ -50,7 +50,7 @@
  * SW default: 
 6018.68, 6023.01, 6025.64
 
-## SDIFFs (static and default among all 2411 tests):
+## SDIFFs (static and default among all 2411 tests): 30
 
 ```
 pAddManyVarsManyL_l (default) :: new:863 old:873 diff:-10 %:-1
@@ -70,175 +70,188 @@ pAddManyVarsManyL_s (static) :: new:567 old:526 diff:41 %:7
 pAddManyVarsManyL_s (static) :: new:640 old:526 diff:114 %:21
 pAddManyVarsManyL_s (static) :: new:666 old:526 diff:140 %:26
 
-ask (default) :: new:3460 old:3390 diff:70 %:2
-ask (default) :: new:3549 old:3390 diff:159 %:4
-
-ask (static) :: new:3463 old:3390 diff:73 %:2
-ask (static) :: new:3570 old:3390 diff:180 %:5
-
-sheafcoh_l (default) :: new:2228 old:2184 diff:44 %:2
-sheafcoh_l (default) :: new:2251 old:2184 diff:67 %:3
-
-sheafcoh_l (static) :: new:2340 old:2184 diff:156 %:7
-sheafcoh_l (static) :: new:2358 old:2184 diff:174 %:7
-
 AnnFD-sl2-10 (default) :: new:169 old:111 diff:58 %:52
 AnnFD-sl2-10 (default) :: new:171 old:111 diff:60 %:54
-
 AnnFD-sl2-10 (static) :: new:171 old:111 diff:60 %:54
 AnnFD-sl2-10 (static) :: new:174 old:111 diff:63 %:56
-
 AnnFD-sl2-15 (default) :: new:5206 old:3117 diff:2089 %:67
 AnnFD-sl2-15 (default) :: new:5299 old:3117 diff:2182 %:70
-
 AnnFD-sl2-15 (static) :: new:5191 old:3117 diff:2074 %:66
 AnnFD-sl2-15 (static) :: new:5282 old:3117 diff:2165 %:69
-
-bfctAnn (default) :: new:1069 old:363 diff:706 %:194
-bfctAnn (default) :: new:1085 old:363 diff:722 %:198
-
-bfctAnn (static) :: new:1096 old:363 diff:733 %:201
-bfctAnn (static) :: new:1203 old:363 diff:840 %:231
-
-bfctOneGB (default) :: new:139 old:89 diff:50 %:56
-bfctOneGB (default) :: new:143 old:89 diff:54 %:60
-
-bfctOneGB (static) :: new:141 old:89 diff:52 %:58
-bfctOneGB (static) :: new:146 old:89 diff:57 %:64
-
-SannfsBFCT (default) :: new:1144 old:322 diff:822 %:255
-SannfsBFCT (default) :: new:1156 old:322 diff:834 %:259
-
-SannfsBFCT (static) :: new:1185 old:322 diff:863 %:268
-SannfsBFCT (static) :: new:1239 old:322 diff:917 %:284
-
-
-TwoGB-g2-3 (default) :: new:397 old:294 diff:103 %:35
-TwoGB-g2-3 (default) :: new:403 old:294 diff:109 %:37
-
-TwoGB-g2-3 (static) :: new:405 old:294 diff:111 %:37
-TwoGB-g2-3 (static) :: new:412 old:294 diff:118 %:40
-
+ask (default) :: new:3460 old:3390 diff:70 %:2
+ask (default) :: new:3549 old:3390 diff:159 %:4
+ask (static) :: new:3463 old:3390 diff:73 %:2
+ask (static) :: new:3570 old:3390 diff:180 %:5
 bern5_slimgb (default) :: new:2203 old:1389 diff:814 %:58
 bern5_slimgb (default) :: new:2211 old:1389 diff:822 %:59
-
 bern5_slimgb (static) :: new:2157 old:1389 diff:768 %:55
 bern5_slimgb (static) :: new:2172 old:1389 diff:783 %:56
-
+bfctAnn (default) :: new:1069 old:363 diff:706 %:194
+bfctAnn (default) :: new:1085 old:363 diff:722 %:198
+bfctAnn (static) :: new:1096 old:363 diff:733 %:201
+bfctAnn (static) :: new:1203 old:363 diff:840 %:231
+bfctOneGB (default) :: new:139 old:89 diff:50 %:56
+bfctOneGB (default) :: new:143 old:89 diff:54 %:60
+bfctOneGB (static) :: new:141 old:89 diff:52 %:58
+bfctOneGB (static) :: new:146 old:89 diff:57 %:64
+bug_tr276 (default) :: new:1519 old:1283 diff:236 %:18
+bug_tr276 (default) :: new:1534 old:1283 diff:251 %:19
+bug_tr276 (static) :: new:1516 old:1283 diff:233 %:18
+bug_tr276 (static) :: new:1529 old:1283 diff:246 %:19
 cyclic_8_32003_dp_slimgb (default) :: new:3208 old:2914 diff:294 %:10
 cyclic_8_32003_dp_slimgb (default) :: new:3241 old:2914 diff:327 %:11
-
 cyclic_8_32003_dp_slimgb (static) :: new:3212 old:2914 diff:298 %:10
 cyclic_8_32003_dp_slimgb (static) :: new:3218 old:2914 diff:304 %:10
-
+det_minor (default) :: new:308 old:67 diff:241 %:359
+det_minor (default) :: new:312 old:67 diff:245 %:365
+det_minor (static) :: new:309 old:67 diff:242 %:361
+det_minor (static) :: new:312 old:67 diff:245 %:365
+Ex_L3 (default) :: new:4713 old:4518 diff:195 %:4
+Ex_L3 (default) :: new:4725 old:4518 diff:207 %:4
+Ex_L3 (static) :: new:4719 old:4518 diff:201 %:4
+Ex_L3 (static) :: new:4785 old:4518 diff:267 %:5
+finvar_l (default) 4:: new:8675 old:8300 diff:375 %:4
+finvar_l (default) 4:: new:8689 old:8300 diff:389 %:4
+finvar_l (static) 4:: new:8696 old:8300 diff:396 %:4
+finvar_l (static) 4:: new:8796 old:8300 diff:496 %:5
+gcd_univar_p_create (default) :: new:3837 old:3478 diff:359 %:10
+gcd_univar_p_create (default) :: new:3856 old:3478 diff:378 %:10
+gcd_univar_p_create (static) :: new:3829 old:3478 diff:351 %:10
+gcd_univar_p_create (static) :: new:3856 old:3478 diff:378 %:10
+hnoether_l (default) :: new:636 old:445 diff:191 %:42
+hnoether_l (default) :: new:645 old:445 diff:200 %:44
+hnoether_l (static) :: new:634 old:445 diff:189 %:42
+hnoether_l (static) :: new:636 old:445 diff:191 %:42
+locnormal (default) :: new:29838 old:23149 diff:6689 %:28
+locnormal (default) :: new:29867 old:23149 diff:6718 %:29
+locnormal (static) :: new:29850 old:23149 diff:6701 %:28
+locnormal (static) :: new:29977 old:23149 diff:6828 %:29
+modnormal (default) :: new:8813 old:8342 diff:471 %:5
+modnormal (default) :: new:8844 old:8342 diff:502 %:6
+modnormal (static) :: new:8692 old:8342 diff:350 %:4
+modnormal (static) :: new:8727 old:8342 diff:385 %:4
+monodromy_l (default) 2:: new:581 old:516 diff:65 %:12
+monodromy_l (default) 2:: new:587 old:516 diff:71 %:13
+monodromy_l (static) 2:: new:583 old:516 diff:67 %:12
+monodromy_l (static) 2:: new:592 old:516 diff:76 %:14
 noon8_32003_dp_slimgb (default) :: new:1084 old:1028 diff:56 %:5
 noon8_32003_dp_slimgb (default) :: new:1090 old:1028 diff:62 %:6
-
 noon8_32003_dp_slimgb (static) :: new:1078 old:1028 diff:50 %:4
 noon8_32003_dp_slimgb (static) :: new:1092 old:1028 diff:64 %:6
-
 noon9_32003_dp_slimgb (default) :: new:12419 old:11744 diff:675 %:5
 noon9_32003_dp_slimgb (default) :: new:12457 old:11744 diff:713 %:6
-
 noon9_32003_dp_slimgb (static) :: new:12371 old:11744 diff:627 %:5
 noon9_32003_dp_slimgb (static) :: new:12402 old:11744 diff:658 %:5
-
 noon9_32003_dp_std (default) :: new:3123 old:2982 diff:141 %:4
 noon9_32003_dp_std (default) :: new:3142 old:2982 diff:160 %:5
-
 noon9_32003_dp_std (static) :: new:3138 old:2982 diff:156 %:5
 noon9_32003_dp_std (static) :: new:3153 old:2982 diff:171 %:5
 
-rcyclic_17_32003_lp (default) :: new:1501 old:1302 diff:199 %:15
-rcyclic_17_32003_lp (default) :: new:1508 old:1302 diff:206 %:15
-
-rcyclic_17_32003_lp (static) :: new:1496 old:1302 diff:194 %:14
-rcyclic_17_32003_lp (static) :: new:1506 old:1302 diff:204 %:15
-
-bug_tr276 (default) :: new:1519 old:1283 diff:236 %:18
-bug_tr276 (default) :: new:1534 old:1283 diff:251 %:19
-
-bug_tr276 (static) :: new:1516 old:1283 diff:233 %:18
-bug_tr276 (static) :: new:1529 old:1283 diff:246 %:19
-
-det_minor (default) :: new:308 old:67 diff:241 %:359
-det_minor (default) :: new:312 old:67 diff:245 %:365
-
-det_minor (static) :: new:309 old:67 diff:242 %:361
-det_minor (static) :: new:312 old:67 diff:245 %:365
-
-Ex_L3 (default) :: new:4713 old:4518 diff:195 %:4
-Ex_L3 (default) :: new:4725 old:4518 diff:207 %:4
-
-Ex_L3 (static) :: new:4719 old:4518 diff:201 %:4
-Ex_L3 (static) :: new:4785 old:4518 diff:267 %:5
-
-finvar_l (default) 4:: new:8675 old:8300 diff:375 %:4
-finvar_l (default) 4:: new:8689 old:8300 diff:389 %:4
-
-finvar_l (static) 4:: new:8696 old:8300 diff:396 %:4
-finvar_l (static) 4:: new:8796 old:8300 diff:496 %:5
-
-gcd_univar_p_create (default) :: new:3837 old:3478 diff:359 %:10
-gcd_univar_p_create (default) :: new:3856 old:3478 diff:378 %:10
-
-gcd_univar_p_create (static) :: new:3829 old:3478 diff:351 %:10
-gcd_univar_p_create (static) :: new:3856 old:3478 diff:378 %:10
-
-hnoether_l (default) :: new:636 old:445 diff:191 %:42
-hnoether_l (default) :: new:645 old:445 diff:200 %:44
-
-hnoether_l (static) :: new:634 old:445 diff:189 %:42
-hnoether_l (static) :: new:636 old:445 diff:191 %:42
-
-locnormal (default) :: new:29838 old:23149 diff:6689 %:28
-locnormal (default) :: new:29867 old:23149 diff:6718 %:29
-
-locnormal (static) :: new:29850 old:23149 diff:6701 %:28
-locnormal (static) :: new:29977 old:23149 diff:6828 %:29
-
-modnormal (default) :: new:8813 old:8342 diff:471 %:5
-modnormal (default) :: new:8844 old:8342 diff:502 %:6
-
-modnormal (static) :: new:8692 old:8342 diff:350 %:4
-modnormal (static) :: new:8727 old:8342 diff:385 %:4
-
-monodromy_l (default) 2:: new:581 old:516 diff:65 %:12
-monodromy_l (default) 2:: new:587 old:516 diff:71 %:13
-
-monodromy_l (static) 2:: new:583 old:516 diff:67 %:12
-monodromy_l (static) 2:: new:592 old:516 diff:76 %:14
-
 paraplan (default) :: new:26748 old:21824 diff:4924 %:22
 paraplan (default) :: new:26756 old:21824 diff:4932 %:22
-
 paraplan (static) :: new:26660 old:21824 diff:4836 %:22
 paraplan (static) :: new:27276 old:21824 diff:5452 %:24
-
 primdec3 (default) :: new:11566 old:8782 diff:2784 %:31
 primdec3 (default) :: new:11638 old:8782 diff:2856 %:32
-
 primdec3 (static) :: new:11563 old:8782 diff:2781 %:31
 primdec3 (static) :: new:11609 old:8782 diff:2827 %:32
-
+rcyclic_17_32003_lp (default) :: new:1501 old:1302 diff:199 %:15
+rcyclic_17_32003_lp (default) :: new:1508 old:1302 diff:206 %:15
+rcyclic_17_32003_lp (static) :: new:1496 old:1302 diff:194 %:14
+rcyclic_17_32003_lp (static) :: new:1506 old:1302 diff:204 %:15
 resol1 (default) :: new:49157 old:40019 diff:9138 %:22
 resol1 (default) :: new:49413 old:40019 diff:9394 %:23
-
 resol1 (static) :: new:46860 old:40019 diff:6841 %:17
 resol1 (static) :: new:47076 old:40019 diff:7057 %:17
-
 resol6 (default) :: new:1295 old:1105 diff:190 %:17
 resol6 (default) :: new:1296 old:1105 diff:191 %:17
-
 resol6 (static) :: new:1214 old:1105 diff:109 %:9
 resol6 (static) :: new:1218 old:1105 diff:113 %:10
-
+SannfsBFCT (default) :: new:1144 old:322 diff:822 %:255
+SannfsBFCT (default) :: new:1156 old:322 diff:834 %:259
+SannfsBFCT (static) :: new:1185 old:322 diff:863 %:268
+SannfsBFCT (static) :: new:1239 old:322 diff:917 %:284
+sheafcoh_l (default) :: new:2228 old:2184 diff:44 %:2
+sheafcoh_l (default) :: new:2251 old:2184 diff:67 %:3
+sheafcoh_l (static) :: new:2340 old:2184 diff:156 %:7
+sheafcoh_l (static) :: new:2358 old:2184 diff:174 %:7
 triang_l (default) :: new:1085 old:990 diff:95 %:9
 triang_l (default) :: new:1098 old:990 diff:108 %:10
-
 triang_l (static) :: new:1104 old:990 diff:114 %:11
 triang_l (static) :: new:1114 old:990 diff:124 %:12
+TwoGB-g2-3 (default) :: new:397 old:294 diff:103 %:35
+TwoGB-g2-3 (default) :: new:403 old:294 diff:109 %:37
+TwoGB-g2-3 (static) :: new:405 old:294 diff:111 %:37
+TwoGB-g2-3 (static) :: new:412 old:294 diff:118 %:40
 ```
+## With Martin's changes: 
+
+ * Default_slimgb:
+```
+Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Sep 25 2013 18:57:21 #3df6c01 with
+> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){'','-lgmp'},NTL(5.5.2){'','-lntl'},FLINT(2.3){'',' -lflint -lmpfr -lmpir'},64bit,static readline,Plural,DBM,
+> dynamic modules,dynamic p_Procs,random=1380134818
+> built-in modules: { staticdemo}
+> AC_CONFIGURE_ARGS =  --enable-omalloc --with-omalloc-dir=/GITHUB/w/SW/B.slimgb/.. --with-omalloc-extra-dir=/GITHUB/w/SW/B.slimgb --enable-omalloc-trust,
+> CC = gcc,FLAGS : -g -O2  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops,
+> CXX = g++,FLAGS :  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space -funroll-loops,
+> DEFS : ,CPPFLAGS : ,
+> LDFLAGS :  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops -rdynamic -Wl,-undefined,dynamic_lookup,LIBS : -lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
+```
+
+ * 24 regressions (min/max after 3 rounds):
+
+```
+pAddManyVarsManyL_l :: new:1012 old:873 diff:139 %:15
+
+AnnFD-sl2-10 :: new:167 old:111 diff:56 %:50
+AnnFD-sl2-10 :: new:170 old:111 diff:59 %:53
+AnnFD-sl2-15 :: new:5153 old:3117 diff:2036 %:65
+AnnFD-sl2-15 :: new:5257 old:3117 diff:2140 %:68
+ask :: new:3455 old:3390 diff:65 %:1
+ask :: new:3500 old:3390 diff:110 %:3
+bfctAnn :: new:1067 old:363 diff:704 %:193
+bfctAnn :: new:1068 old:363 diff:705 %:194
+bfctOneGB :: new:140 old:89 diff:51 %:57
+bfctOneGB :: new:143 old:89 diff:54 %:60
+bug_tr276 :: new:1511 old:1283 diff:228 %:17
+bug_tr276 :: new:1522 old:1283 diff:239 %:18
+det_minor :: new:308 old:67 diff:241 %:359
+det_minor :: new:314 old:67 diff:247 %:368
+Ex_L3 :: new:4684 old:4518 diff:166 %:3
+Ex_L3 :: new:4754 old:4518 diff:236 %:5
+finvar_l 4:: new:8666 old:8300 diff:366 %:4
+finvar_l 4:: new:8783 old:8300 diff:483 %:5
+gcd_univar_p_create :: new:3813 old:3478 diff:335 %:9
+gcd_univar_p_create :: new:3836 old:3478 diff:358 %:10
+hnoether_l :: new:638 old:445 diff:193 %:43
+hnoether_l :: new:640 old:445 diff:195 %:43
+locnormal :: new:29786 old:23149 diff:6637 %:28
+locnormal :: new:29840 old:23149 diff:6691 %:28
+modnormal :: new:8805 old:8342 diff:463 %:5
+modnormal :: new:8869 old:8342 diff:527 %:6
+monodromy_l 2:: new:583 old:516 diff:67 %:12
+monodromy_l 2:: new:591 old:516 diff:75 %:14
+noon9_32003_dp_std :: new:3147 old:2982 diff:165 %:5
+noon9_32003_dp_std :: new:3159 old:2982 diff:177 %:5
+paraplan :: new:26640 old:21824 diff:4816 %:22
+paraplan :: new:26942 old:21824 diff:5118 %:23
+primdec3 :: new:11551 old:8782 diff:2769 %:31
+primdec3 :: new:11566 old:8782 diff:2784 %:31
+resol1 :: new:49195 old:40019 diff:9176 %:22
+resol1 :: new:49281 old:40019 diff:9262 %:23
+resol6 :: new:1286 old:1105 diff:181 %:16
+resol6 :: new:1296 old:1105 diff:191 %:17
+SannfsBFCT :: new:1146 old:322 diff:824 %:255
+SannfsBFCT :: new:1151 old:322 diff:829 %:257
+sheafcoh_l :: new:2229 old:2184 diff:45 %:2
+sheafcoh_l :: new:2240 old:2184 diff:56 %:2
+triang_l :: new:1087 old:990 diff:97 %:9
+triang_l :: new:1098 old:990 diff:108 %:10
+TwoGB-g2-3 :: new:399 old:294 diff:105 %:35
+TwoGB-g2-3 :: new:406 old:294 diff:112 %:38
+```
+
 
 # Older parts:
 
