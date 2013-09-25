@@ -184,6 +184,121 @@ TwoGB-g2-3 (default) :: new:403 old:294 diff:109 %:37
 TwoGB-g2-3 (static) :: new:405 old:294 diff:111 %:37
 TwoGB-g2-3 (static) :: new:412 old:294 diff:118 %:40
 ```
+### Memory(2) changes:
+
+ * SW > Master: 31
+ 
+```
+bern5_slimgb (default) :: new:19063848 old:12747336 diff:6316512 %:49
+bern5_slimgb (static) :: new:19063704 old:12747336 diff:6316368 %:49
+bfctSyz (default) :: new:2453504 old:2372856 diff:80648 %:3
+bfctSyz (static) :: new:2449408 old:2372856 diff:76552 %:3
+bug_40 (default) :: new:9449472 old:5308416 diff:4141056 %:78
+bug_40 (static) :: new:9424896 old:5308416 diff:4116480 %:77
+classify_l (default) :: new:5689344 old:5500752 diff:188592 %:3
+classify_l (static) :: new:5689080 old:5500752 diff:188328 %:3
+det_minor (default) :: new:14249984 old:12005376 diff:2244608 %:18
+det_minor (static) :: new:14245888 old:12005376 diff:2240512 %:18
+eliminate_8 (default) :: new:5857952 old:5491160 diff:366792 %:6
+eliminate_8 (static) :: new:5857952 old:5491160 diff:366792 %:6
+Ex_L9 (default) :: new:8802304 old:8486912 diff:315392 %:3
+finduni (default) :: new:29630464 old:4512640 diff:25117824 %:556
+finduni (static) :: new:29626368 old:4512640 diff:25113728 %:556
+irred_secondary_char0 (default) :: new:2465792 old:2390896 diff:74896 %:3
+jmsconst (default) :: new:3862900736 old:1488977920 diff:2373922816 %:159
+jmsconst (static) :: new:3862974464 old:1488977920 diff:2373996544 %:159
+modnormal (default) :: new:281083904 old:167747584 diff:113336320 %:67
+modnormal (static) :: new:281116672 old:167747584 diff:113369088 %:67
+monodromy_l (default) :: new:17588224 old:16851520 diff:736704 %:4
+monodromy_l (static) :: new:17534976 old:16851520 diff:683456 %:4
+monomial_l (default) :: new:6492160 old:6123520 diff:368640 %:6
+monomial_l (static) :: new:6598656 old:6123520 diff:475136 %:7
+pyobject (default) :: new:3444736 old:2256632 diff:1188104 %:52
+pyobject (static) :: new:3436544 old:2256632 diff:1179912 %:52
+pyobject_declarations (default) :: new:3444736 old:2256632 diff:1188104 %:52
+pyobject_declarations (static) :: new:3436544 old:2256632 diff:1179912 %:52
+pyobject_expressions (default) :: new:3444736 old:2256632 diff:1188104 %:52
+pyobject_expressions (static) :: new:3436544 old:2256632 diff:1179912 %:52
+pyobject_operations (default) :: new:3444736 old:2256632 diff:1188104 %:52
+pyobject_operations (static) :: new:3436544 old:2256632 diff:1179912 %:52
+pyobject_related_functions (default) :: new:3444736 old:2256632 diff:1188104 %:52
+pyobject_related_functions (static) :: new:3436544 old:2256632 diff:1179912 %:52
+python_eval (default) :: new:3444736 old:2256632 diff:1188104 %:52
+python_eval (static) :: new:3436544 old:2256632 diff:1179912 %:52
+python_import (default) :: new:3444736 old:2256632 diff:1188104 %:52
+python_import (static) :: new:3436544 old:2256632 diff:1179912 %:52
+python_run (default) :: new:3444736 old:2256632 diff:1188104 %:52
+python_run (static) :: new:3436544 old:2256632 diff:1179912 %:52
+resol2 (default) :: new:55713792 old:43094016 diff:12619776 %:29
+resol2 (static) :: new:55693312 old:43094016 diff:12599296 %:29
+resol3 (default) :: new:64161320 old:49455864 diff:14705456 %:29
+resol3 (default) :: new:64161328 old:49455864 diff:14705464 %:29
+resol3 (static) :: new:64161072 old:49455864 diff:14705208 %:29
+resol4 (default) :: new:36765696 old:15761408 diff:21004288 %:133
+resol4 (static) :: new:36757504 old:15761408 diff:20996096 %:133
+resol5 (default) :: new:72228864 old:55345152 diff:16883712 %:30
+resol5 (static) :: new:72040448 old:55345152 diff:16695296 %:30
+resol6 (default) :: new:30555632 old:28256264 diff:2299368 %:8
+resol6 (static) :: new:30555376 old:28256264 diff:2299112 %:8
+resol7 (default) :: new:78880640 old:57883480 diff:20997160 %:36
+resol7 (static) :: new:78880384 old:57883480 diff:20996904 %:36
+slim_invariant_elim (static) :: new:17104896 old:16314368 diff:790528 %:4
+std_l (default) :: new:2740224 old:2535424 diff:204800 %:8
+std_l (static) :: new:2736128 old:2535424 diff:200704 %:7
+TwoGB-g2-3 (default) :: new:4814736 old:4664240 diff:150496 %:3
+TwoGB-g2-3 (static) :: new:4814576 old:4664240 diff:150336 %:3
+zetaDL (default) :: new:13542000 old:9338880 diff:4203120 %:45
+zetaDL (static) :: new:13557760 old:9338880 diff:4218880 %:45
+
+``` 
+
+ * SW < Master: 21
+ 
+```
+AlgDep-qso3-dp (default) :: new:6475976 old:65174896 diff:-58698920 %:-90
+AlgDep-qso3-dp (static) :: new:6475800 old:65174896 diff:-58699096 %:-90
+bardet_probl_l (default) :: new:88956928 old:172810240 diff:-83853312 %:-48
+bardet_probl_l (static) :: new:88952832 old:172810240 diff:-83857408 %:-48
+bernsteinLift (default) :: new:2291240 old:4364112 diff:-2072872 %:-47
+bernsteinLift (static) :: new:2291240 old:4364112 diff:-2072872 %:-47
+brnoeth_l (default) :: new:8212480 old:10268672 diff:-2056192 %:-20
+brnoeth_l (static) :: new:8208384 old:10268672 diff:-2060288 %:-20
+brnoeth_s (default) :: new:36556800 old:44912640 diff:-8355840 %:-18
+brnoeth_s (static) :: new:36540416 old:44912640 diff:-8372224 %:-18
+cohn3_0_dp_std (default) :: new:17227776 old:34693120 diff:-17465344 %:-50
+cohn3_0_dp_std (static) :: new:17403904 old:34693120 diff:-17289216 %:-49
+Ex_L3 (default) :: new:18448384 old:39120896 diff:-20672512 %:-52
+Ex_L3 (static) :: new:18513920 old:39120896 diff:-20606976 %:-52
+finvar_l (default) :: new:7127040 old:8122368 diff:-995328 %:-12
+finvar_l (static) :: new:7090176 old:8122368 diff:-1032192 %:-12
+groebner_l (default) :: new:4489216 old:8626176 diff:-4136960 %:-47
+groebner_l (static) :: new:4485120 old:8626176 diff:-4141056 %:-48
+hairer_2_0_dp_std (default) :: new:22175744 old:26177536 diff:-4001792 %:-15
+hairer_2_0_dp_std (static) :: new:22179840 old:26177536 diff:-3997696 %:-15
+hnoether_l (default) :: new:149790848 old:252530688 diff:-102739840 %:-40
+hnoether_l (static) :: new:149811200 old:252530688 diff:-102719488 %:-40
+locnormal (default) :: new:48713728 old:55873536 diff:-7159808 %:-12
+locnormal (static) :: new:50679808 old:55873536 diff:-5193728 %:-9
+minor_l (default) :: new:21284384 old:40148944 diff:-18864560 %:-46
+minor_l (static) :: new:21284240 old:40148944 diff:-18864704 %:-46
+mult_general1 (default) :: new:4378704 old:6451336 diff:-2072632 %:-32
+mult_general1 (static) :: new:4378536 old:6451336 diff:-2072800 %:-32
+mult_skew1 (default) :: new:2281264 old:4354064 diff:-2072800 %:-47
+mult_skew1 (static) :: new:2281264 old:4354064 diff:-2072800 %:-47
+paraplan (default) :: new:76996608 old:100548608 diff:-23552000 %:-23
+paraplan_s (default) :: new:2542976 old:2646016 diff:-103040 %:-3
+paraplan_s (static) :: new:2542976 old:2646016 diff:-103040 %:-3
+paraplan (static) :: new:78155776 old:100548608 diff:-22392832 %:-22
+primdec3 (default) :: new:44195840 old:50196480 diff:-6000640 %:-11
+primdec3 (static) :: new:44617728 old:50196480 diff:-5578752 %:-11
+resol1 (default) :: new:151773184 old:214777856 diff:-63004672 %:-29
+resol1 (static) :: new:153870336 old:214777856 diff:-60907520 %:-28
+ringmod2m (default) :: new:2518216 old:2695816 diff:-177600 %:-6
+ringmod2m (static) :: new:2518216 old:2695816 diff:-177600 %:-6
+versal (default) :: new:17227776 old:34693120 diff:-17465344 %:-50
+```
+
+
 ## With Martin's changes: 
 
  * Default_slimgb:
