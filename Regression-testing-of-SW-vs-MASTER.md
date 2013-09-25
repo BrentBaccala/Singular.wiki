@@ -4,15 +4,18 @@
 
  * Master:
 
+```
 > Singular for x86_64-Linux version 3-1-7 (3170)  Sep 13 2013 14:43:29 #3a9ffaf with
 >> factory(@(#) factoryVersion = 3.1.6),libfac(3.1.6,December 2012),
 >> GMP(5.1),NTL(5.5.2),FLINT(2.3),64bit,static readline,Plural,DBM,
 >> dynamic modules,dynamic p_Procs,OM_CHECK=0,OM_TRACK=0,random=1380045847
 >> CC= gcc -g -O2 -pipe -DNDEBUG -DOM_NDEBUG -Dx86_64_Linux -DHAVE_CONFIG_H,
 >> CXX= g++ -O2 -w -fomit-frame-pointer -fno-rtti -I.. -I/GITHUB/w/MASTER -pipe -DNDEBUG -DOM_NDEBUG -Dx86_64_Linux -DHAVE_CONFIG_H (4.8.1 20130725 (prerelease))
+```
 
  * SW static:
 
+```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Sep 23 2013 20:21:20 #a50d4f8 with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){'','-lgmp'},NTL(5.5.2){'','-lntl'},FLINT(2.3){'',' -lflint -lmpfr -lmpir'},64bit,static readline,Plural,DBM,
 >> random=1379991316
@@ -22,9 +25,11 @@
 >> CXX = g++,FLAGS :  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space -funroll-loops,
 >> DEFS : ,CPPFLAGS : ,
 >> LDFLAGS :  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops,LIBS : -lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
+```
 
  * SW default:
 
+```
 > Singular for x86_64-Linux version spielwiese (3.1.3.sw, 64 bit) Sep 23 2013 20:14:58 #a50d4f8 with
 >> factory(@(#) factoryVersion = 3.1.3){'','-lfactory'}+libfac,GMP(5.1){'','-lgmp'},NTL(5.5.2){'','-lntl'},FLINT(2.3){'',' -lflint -lmpfr -lmpir'},64bit,static readline,Plural,DBM,
 >> dynamic modules,dynamic p_Procs,random=1379997823
@@ -34,7 +39,7 @@
 >> CXX = g++,FLAGS :  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-enforce-eh-specs -fconserve-space -funroll-loops,
 >> DEFS : ,CPPFLAGS : ,
 >> LDFLAGS :  -pipe -DOM_NDEBUG -DNDEBUG -O3 -Wno-unused-function -Wno-trigraphs -Wno-unused-parameter -Wno-unused-variable -fomit-frame-pointer -fwrapv -fvisibility=default -finline-functions -fno-exceptions -funroll-loops -rdynamic -Wl,-undefined,dynamic_lookup,LIBS : -lreadline -lncurses -lpthread -lrt  (ver: 4.8.1 20130725 (prerelease))
-
+```
 
 ## BM (all 2411 tests): 
  
