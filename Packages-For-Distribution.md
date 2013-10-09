@@ -14,4 +14,5 @@ Steps:
   * _doc_ (generated manual) - html manual pages + help index + ...?
 
 ps: note that _shared_ needs help-index from _doc_
+
 TODO: fix naming schemata for all the packages
