@@ -5,7 +5,7 @@ Check External Packages:
 * gfan (works on cygwin32/64)
 * polymake (does not support cygwin)
 * surf/surfer/surfex (not tested yet on cygwin)
-* TOPCOM (not tested yet on cygwin)
+* TOPCOM (works on cygwin64, not tested yet on cygwin32, however there's a bug in oldpolymake.lib::triangulations)
 * FLINT (works on cygwin32, does not work on cygwin64 due to failing mpir 2.6.0)
 * NTL (works on cygwin32/cygwin64, tested with 6.0.0)
 
