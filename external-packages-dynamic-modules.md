@@ -11,4 +11,6 @@ Check External Packages:
 
 TODO: check these packages on Linux32/64, Mac OS
 
-ps: [3rd party software used by Singular](http://www.singular.uni-kl.de/index.php/third-party-software/software-used-by-singular.html)
+ps: [3rd party software used by Singular](http://www.singular.uni-kl.de/index.php/third-party-software/software-used-by-singular.html) and [Preface](http://www.singular.uni-kl.de/Manual/3-1-6/sing_1.htm#SEC1)
+
+
