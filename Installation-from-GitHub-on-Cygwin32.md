@@ -91,7 +91,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
 6. Compile Singular:
 
-  We specify the location of FLINT and the location to install the Singular binaries:
+  We specify the location of NTL, FLINT and the location to install the Singular binaries:
    * `cd Sources`
    * `./autogen.sh`
    * `./configure --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
