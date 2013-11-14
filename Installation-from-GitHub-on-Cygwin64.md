@@ -91,10 +91,10 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
 6. Compile Singular:
 
-  We specify the location of FLINT and the location to install the Singular binaries. We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
+  We specify the location of FLINT and the location to install the Singular binaries.
    * `cd Sources`
    * `./autogen.sh`
-   * `./configure --with-ntl=/home/tmp --with-flint=/home/tmp --enable-gfanlib --prefix=/home/Singular4`
+   * `./configure --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
    * `make -j 2`
    * `make install`
 
