@@ -10,7 +10,6 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
   a. Version control system Git used to download Singular:
      * `sudo yum install git`
-     * `sudo yum install wget`
 
   b. Tools necessary to compile Singular:
      * `sudo yum install gcc`
