@@ -30,7 +30,6 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `mkdir Singular4`
 
    Create a directory for the Singular sources and a temporary directory for third party libraries we use here /home/git/Singular4 and /home/tmp:
-
    * `mkdir tmp`
    * `mkdir git`
    * `cd git`
