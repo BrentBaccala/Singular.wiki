@@ -101,7 +101,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 5. Run the Singular binary:
   (this should now be located in the folder Singular4 in your home directory)
 
-   * `cd`
+   * `cd /home`
    * `./Singular4/bin/Singular`
 
 
