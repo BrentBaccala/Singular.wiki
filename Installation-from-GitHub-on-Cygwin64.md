@@ -39,6 +39,8 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Although you can now compile Singular, we strongly recommend to install some more scientific packages (otherwise some features will not be available).
    
 3. Install NTL:
+
+   Download NTL:
    * `mkdir ntl`
    * `cd ntl`
    * `wget http://www.shoup.net/ntl/ntl-6.0.0.tar.gz`
@@ -52,6 +54,23 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `make install`
   
    Return to the folder Singular4
+   * `cd ../../`
+
+4. Install CDDLIB:
+
+   Download CDDLIB:
+   * `mkdir cddlib`
+   * `cd cddlib`
+   * `wget ftp://ftp.ifor.math.ethz.ch/pub/fukuda/cdd/cddlib-094g.tar.gz`
+   * `tar -xvf cddlib-094g.tar.gz`
+   * `cd cdlib-094g`
+
+   Compile cddlib and install into the folder tmp in your home directory:
+   * `./configure --prefix=/home/tmp`
+   * `make -j 2`
+   * `make install`
+
+   Return to the folder Singular4:
    * `cd ../../`
 
    
