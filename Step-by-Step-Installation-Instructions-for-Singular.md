@@ -10,7 +10,7 @@ Do this if you need a new feature introduced after the last release, or if you w
 
 * Step by step instructions for Windows systems:
   * [Cygwin64](Installation from GitHub on Cygwin64)
-  * Cygwin32
+  * [Cygwin32](Installation from GitHub on Cygwin32)
 
 * Step by step instructions for Mac systems
 
