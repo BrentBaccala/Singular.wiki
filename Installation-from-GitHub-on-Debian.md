@@ -72,5 +72,5 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 5. Run the Singular binary:
   
    This should be located in the folder Singular4 in your home directory.
-   * `cd /home`
+   * `cd`
    * `./Singular4/bin/Singular`
