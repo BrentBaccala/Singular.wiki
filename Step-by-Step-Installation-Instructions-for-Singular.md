@@ -9,8 +9,8 @@ Do this if you need a new feature introduced after the last release, or if you w
   * [Fedora based systems](Installation from GitHub on Fedora)
 
 * Step by step instructions for Windows systems:
+  * [Cygwin64](Installation from GitHub on Cygwin64)
   * Cygwin32
-  * Cygwin64
 
 * Step by step instructions for Mac systems
 
