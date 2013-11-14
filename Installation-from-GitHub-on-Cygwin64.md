@@ -54,7 +54,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `make install`
   
    Return to the folder Singular4
-   * `cd ../../`
+   * `cd ../../../`
 
 4. Install CDDLIB:
 
