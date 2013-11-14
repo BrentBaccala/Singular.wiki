@@ -14,7 +14,7 @@ Do this if you need a new feature introduced after the last release, or if you w
 
 * Step by step instructions for Mac systems
 
-### Compile from the source code of the last release
+### Compile from the source code of the latest release
 
 Do this if the binary release versions do not work for you.
 
@@ -28,7 +28,7 @@ Do this if the binary release versions do not work for you.
 
 * Step by step instructions for Mac systems
 
-### Install the binary of the last release
+### Install the binary of the latest release
 
 Do this if you just want to use Singular.
 
