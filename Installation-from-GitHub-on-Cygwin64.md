@@ -73,4 +73,38 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Return to the folder Singular4:
    * `cd ../../`
 
-   
+5. Install FLINT:
+
+   Create a directory and download FLINT:
+   * `mkdir flint`
+   * `cd flint`
+   * `git clone git://github.com/wbhart/flint2.git flint2`
+   * `cd flint2`
+
+   Compile flint and install into the folder tmp in your home directory
+   * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-shared --with-mpfr=/usr`
+   * `make -j 2`
+   * `make install`
+
+   Return to the folder Singular4
+   * `cd ../../`
+
+6. Compile Singular:
+
+  We specify the location of FLINT and the location to install the Singular binaries. We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
+   * `cd Sources`
+   * `./autogen.sh`
+   * `./configure --with-ntl=/home/tmp --with-flint=/home/tmp --enable-gfanlib --prefix=/home/Singular4`
+   * `make -j 2`
+   * `make install`
+
+5. Run the Singular binary:
+  (this should now be located in the folder Singular4 in your home directory)
+
+   * `cd`
+   * `./Singular4/bin/Singular`
+
+
+
+
+
