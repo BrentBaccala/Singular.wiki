@@ -5,7 +5,7 @@ There are three basic ways to obtain Singular:
 Do this if you need a new feature introduced after the last release, or if you want to develop for Singular.
 
 * Step by step instructions Linux systems
-  * Debian based systems (e.g. Ubuntu)
+  * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu)
   * Fedora based systems
 
 * Step by step instructions for Windows systems
