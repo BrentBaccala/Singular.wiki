@@ -29,7 +29,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `cd /home`
    * `mkdir Singular4`
 
-   Create a directory for the Singular sources and a temporary directory for third party libraries we use here /home/git/Singular4 and /home/tmp
+   Create a directory for the Singular sources and a temporary directory for third party libraries we use here /home/git/Singular4 and /home/tmp:
 
    * `mkdir tmp`
    * `mkdir git`
@@ -42,5 +42,22 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
    If you want to update to the latest version in the future use `git pull` and do step 6 (compiling Singular) again.
 
+   Although you can now compile Singular, we strongly recommend to install some more scientific packages (otherwise some features will not be available).
+   
+3. Install NTL:
+   * `mkdir ntl`
+   * `cd ntl`
+   * `wget http://www.shoup.net/ntl/ntl-6.0.0.tar.gz`
+   * `tar -xvf ntl-6.0.0.tar.gz`
+   * `cd ntl-6.0.0`
+   * `cd src`
+
+   Compile NTL and install into the folder tmp in your home directory:
+   * `./configure DEF_PREFIX=/home/tmp NTL_GMP_LIP=on`
+   * `make`
+   * `make install`
+  
+   Return to the folder Singular4
+   * `cd ../../`
 
    
