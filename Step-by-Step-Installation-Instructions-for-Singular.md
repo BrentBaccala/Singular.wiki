@@ -1,0 +1,39 @@
+There are three basic ways to obtain Singular:
+
+### Compile from the latest sources in GitHub
+   
+Do this if you need a new feature introduced after the last release, or if you want to develop for Singular.
+
+* Step by step instructions Linux systems
+  * Debian based systems (e.g. Ubuntu)
+  * Fedora based systems
+
+* Step by step instructions for Windows systems
+  * Cygwin32
+  * Cygwin64
+
+* Step by step instructions for Mac systems
+
+### Compile from the source code of the last release
+
+Do this if the binary release versions do not work for you.
+
+* Step by step instructions for Linux systems
+  * Debian based systems (e.g. Ubuntu)
+  * Fedora based systems
+
+* Step by step instructions for Windows systems
+  * Cygwin32
+  * Cygwin64
+
+* Step by step instructions for Mac systems
+
+### Install the binary of the last release
+
+Do this if you just want to use Singular.
+
+* Step by step instructions for Linux systems
+
+* Step by step instructions for Windows systems
+
+* Step by step instructions for Mac systems
