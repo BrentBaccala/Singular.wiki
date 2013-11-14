@@ -64,7 +64,9 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
 4. Compile Singular:
 
-   We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory.) We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
+   We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory).
+
+   We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
 
    * `cd Sources`
    * `./autogen.sh`
