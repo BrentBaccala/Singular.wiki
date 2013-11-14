@@ -23,5 +23,24 @@ This version of the instructions was tested on Windows 7 with Singular 4.
       * `libmpfr-devel`
       * `mpfr`
 
-   
+2. Clone Singular from the git repository:
+
+   Create a directory for the Singular binaries we use here Singular4 in your home directory:
+   * `cd /home`
+   * `mkdir Singular4`
+
+   Create a directory for the Singular sources and a temporary directory for third party libraries we use here /home/git/Singular4 and /home/tmp
+
+   * `mkdir tmp`
+   * `mkdir git`
+   * `cd git`
+   * `mkdir Singular4`
+   * `cd Singular4`
+
+   Download Singular from the git repository:
+   * `git clone https://github.com/Singular/Sources.git`
+
+   If you want to update to the latest version in the future use `git pull` and do step 6 (compiling Singular) again.
+
+
    
