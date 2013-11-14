@@ -5,7 +5,7 @@ These pages are oriented towards developers. See [the Singular web site](http://
 [[Step by Step Installation Instructions for Singular]]
 
 # Development notes
-* [[Building Singular from source]]
+* [[Building Singular from source]] (short version for experts)
 * [[Development model]]
 * [[How To Contribute]]
 * [Oleksandr's talk from the second Singular-GAP meeting](http://www.singular.uni-kl.de/gap-meeting-2012/SW.Aug.12.motsak.2.pdf)
