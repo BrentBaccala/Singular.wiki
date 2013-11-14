@@ -63,7 +63,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `cd cddlib`
    * `wget ftp://ftp.ifor.math.ethz.ch/pub/fukuda/cdd/cddlib-094g.tar.gz`
    * `tar -xvf cddlib-094g.tar.gz`
-   * `cd cdlib-094g`
+   * `cd cddlib-094g`
 
    Compile cddlib and install into the folder tmp in your home directory:
    * `./configure --prefix=/home/tmp`
