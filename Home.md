@@ -2,6 +2,8 @@ Welcome to the Singular wiki!
 
 These pages are oriented towards developers. See [the Singular web site](http://www.singular.uni-kl.de) for more information about Singular.
 
+[[Step by Step Installation Instructions for Singular]]
+
 # Development notes
 * [[Building Singular from source]]
 * [[Development model]]
