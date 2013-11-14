@@ -6,7 +6,7 @@ Do this if you need a new feature introduced after the last release, or if you w
 
 * Step by step instructions Linux systems
   * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu)
-  * Fedora based systems
+  * [Fedora based systems](Installation from GitHub on Fedora)
 
 * Step by step instructions for Windows systems
   * Cygwin32
