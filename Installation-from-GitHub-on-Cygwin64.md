@@ -12,7 +12,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
    b. Tools necessary to compile Singular:
 
-      `gcc-core`, `gcc-g++`, `automake`, `make`, `libtool`, `libreadline7`
+      `gcc-core`, `gcc-g++`, `automake`, `make`, `libtool`, `libreadline7`, `libreadline-devel`
 
    c. Scientific libraries used by Singular:
 
