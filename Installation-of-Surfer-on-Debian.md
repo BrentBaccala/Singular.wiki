@@ -2,7 +2,17 @@ To install the plotting tools Surf and Surfer, which can be call from Singular a
 
 The instructions require sudo permission.
 
-1. Download Surfer (includes Surf sources):
+1. Install the packages required to build Surfer:
+   (we assume that you have installed the packages required to build Singular)
+   * `sudo apt-get install gtkmm-2.4`
+   * `sudo apt-get install libjpeg62-dev`
+   * `sudo apt-get install libtiff`
+   * `sudo apt-get install libtiff4-dev`
+   * `sudo apt-get install zlib1g-dev`
+   * `sudo apt-get install libx11-dev`
+   * `sudo apt-get install flex`
+
+2. Download Surfer (includes Surf sources):
    * `cd $HOME/git/Singular4`
    * `mkdir surfer`
    * `cd surfer`
@@ -10,7 +20,7 @@ The instructions require sudo permission.
    * `tar -xvf surfer.tar.bz2`
    * `tar -xvf surf-for-surfer.tar.gz`
 
-2. Compile and install Surf:
+3. Compile and install Surf:
    (after this step you can use Surf to plot curves and surfaces)
    * `cd surf-1.0.5`
    * `./configure --disable-gui`
@@ -18,13 +28,13 @@ The instructions require sudo permission.
    * `sudo make install`
    * `cd ..`
 
-3. Compile and install Surfer:
+4. Compile and install Surfer:
    * `./configure`
    * `make`
    * `sudo make install`
    * `cd ..`
    
-4. Check whether Surfer works by doing in Singular:
+5. Check whether Surfer works by doing in Singular:
    (of course Surfer can also be used as a stand-alone program)
    * `LIB "surf.lib";`
    * `ring R = 0,(x,y,z),dp;`
