@@ -2,8 +2,8 @@ To compile and install the plotting tools Surf and Surfer, which can be call fro
 
 The instructions have been tested on Ubuntu 13.04. They require sudo permission.
 
-1. Install the packages required to build Surfer:
-   (we assume that you have installed the packages required to build Singular)
+1. Install the packages required to build Surfer
+   (we assume that you have installed the packages required to build Singular):
    * `sudo apt-get install gtkmm-2.4`
    * `sudo apt-get install libjpeg62-dev`
    * `sudo apt-get install libtiff`
