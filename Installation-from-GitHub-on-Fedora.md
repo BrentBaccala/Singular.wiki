@@ -25,6 +25,10 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
      * `sudo yum install cddlib-devel`
      * `sudo yum install ntl-devel`
 
+d. Third party math software called by Singular:
+     * `sudo yum install graphviz` (visualization of graphs)
+
+
 2. Clone Singular from the git repository:
 
    Create a directory for the Singular binaries, we use here `Singular4` in your home directory:
