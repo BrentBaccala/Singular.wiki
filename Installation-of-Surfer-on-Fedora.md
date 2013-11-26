@@ -2,11 +2,11 @@ This page describes the installation of Surf and Surfer from the latest sources 
 
 Surf and Surfer can be call from Singular after loading the library `surf.lib`.
 
-This version of the instructions was tested on Fedora19. It requires sudo permission.
+This version of the instructions was tested on Fedora19. It requires sudo permissions.
 
 1. Install the packages required to build Surfer
    (we assume that you have installed the packages required to build Singular):
-   * `sudo yum install gtkmm-2.4`
+   * `sudo yum install gtkmm24-docs`
    * `sudo yum install libjpeg62-devel`
    * `sudo yum install libtiff`
    * `sudo yum install libtiff4-devel`
