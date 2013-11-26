@@ -7,7 +7,7 @@ This version of the instructions was tested on Fedora19. It requires sudo permis
 1. Install the packages required to build Surfer
    (we assume that you have installed the packages required to build Singular):
    * `sudo yum install gtkmm24-docs`
-   * `sudo yum install libjpeg-turbo.i686`
+   * `sudo yum install libjpeg-devel`
    * `sudo yum install libtiff`
    * `sudo yum install libtiff-devel`
    * aaaa`sudo yum install zlib-devel`
