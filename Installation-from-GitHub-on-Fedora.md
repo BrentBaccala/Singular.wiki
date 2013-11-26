@@ -77,3 +77,5 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    This should be located in the folder Singular4 in your home directory.
    * `cd`
    * `./Singular4/bin/Singular`
+
+6. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Fedora).
