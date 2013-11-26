@@ -20,8 +20,8 @@ The instructions have been tested on Ubuntu 13.04. They require sudo permission.
    * `tar -xvf surfer.tar.bz2`
    * `tar -xvf surf-for-surfer.tar.gz`
 
-3. Compile and install Surf:
-   (after this step you can use Surf to plot curves and surfaces)
+3. Compile and install Surf
+   (after this step you can use Surf to plot curves and surfaces):
    * `cd surf-1.0.5`
    * `./configure --disable-gui`
    * `make`
