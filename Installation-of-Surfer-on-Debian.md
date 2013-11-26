@@ -1,6 +1,8 @@
-To compile and install the plotting tools Surf and Surfer, which can be call from Singular after loading the library `surf.lib` proceed as follows:
+This page describes the installation of Surf and Surfer from the latest sources on Debian based systems (e.g. Ubuntu).
 
-The instructions have been tested on Ubuntu 13.04. They require sudo permission.
+Surf and Surfer can be call from Singular after loading the library `surf.lib`.
+
+This version of the instructions was tested on Ubuntu 13.04. It requires sudo permission.
 
 1. Install the packages required to build Surfer
    (we assume that you have installed the packages required to build Singular):
