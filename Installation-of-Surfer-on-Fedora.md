@@ -7,11 +7,11 @@ This version of the instructions was tested on Fedora19. It requires sudo permis
 1. Install the packages required to build Surfer
    (we assume that you have installed the packages required to build Singular):
    * `sudo yum install gtkmm24-docs`
-   * `sudo yum install libjpeg62-devel`
+   * `sudo yum install libjpeg-turbo.i686`
    * `sudo yum install libtiff`
-   * `sudo yum install libtiff4-devel`
-   * `sudo yum install zlib1g-devel`
-   * `sudo yum install libx11-devel`
+   * `sudo yum install libtiff-devel`
+   * aaaa`sudo yum install zlib-devel`
+   * `sudo yum install libX11-devel`
    * `sudo yum install flex`
 
 2. Download Surfer (includes Surf sources):
