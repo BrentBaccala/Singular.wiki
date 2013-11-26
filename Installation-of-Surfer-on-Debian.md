@@ -28,13 +28,20 @@ The instructions have been tested on Ubuntu 13.04. They require sudo permission.
    * `sudo make install`
    * `cd ..`
 
-4. Compile and install Surfer:
+4. Check whether Surf works by doing in Singular:
+   (of course Surf can also be used as a stand-alone program)
+   * `LIB "surf.lib";`
+   * `ring R = 0,(x,y),dp;`
+   * `ideal J = x^3-y^2;`
+   * `plot(J);`
+
+5. Compile and install Surfer:
    * `./configure`
    * `make`
    * `sudo make install`
    * `cd ..`
    
-5. Check whether Surfer works by doing in Singular:
+6. Check whether Surfer works by doing in Singular:
    (of course Surfer can also be used as a stand-alone program)
    * `LIB "surf.lib";`
    * `ring R = 0,(x,y,z),dp;`
