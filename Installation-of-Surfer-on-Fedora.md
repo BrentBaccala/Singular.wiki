@@ -10,7 +10,7 @@ This version of the instructions was tested on Fedora19. It requires sudo permis
    * `sudo yum install libjpeg-devel`
    * `sudo yum install libtiff`
    * `sudo yum install libtiff-devel`
-   * aaaa`sudo yum install zlib-devel`
+   * `sudo yum install zlib-devel`
    * `sudo yum install libX11-devel`
    * `sudo yum install flex`
 
