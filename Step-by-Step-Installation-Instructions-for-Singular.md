@@ -5,12 +5,12 @@ There are three basic ways to obtain Singular:
 Do this if you need a new feature introduced after the last release, or if you want to develop for Singular.
 
 * Step by step instructions Linux systems:
-  * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile Surf and Surfer
-  * [Fedora based systems](Installation from GitHub on Fedora)
+  * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile NTL, Flint, Cddlib, Surf and Surfer.
+  * [Fedora based systems](Installation from GitHub on Fedora), includes instructions to compile NTL, Flint and Cddlib.
 
 * Step by step instructions for Windows systems:
-  * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile Surf and Surfer
-  * [Cygwin64](Installation from GitHub on Cygwin64)
+  * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile NTL, Flint, Cddlib, Surf and Surfer.
+  * [Cygwin64](Installation from GitHub on Cygwin64), includes instructions to compile NTL, Flint and Cddlib.
 
 * Step by step instructions for Mac systems
 
