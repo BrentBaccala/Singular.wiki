@@ -42,7 +42,6 @@ This version of the instructions was tested in Windows7.
    * `plot(J);`
 
 5. Compile and install Surfer:
-   * `export CPPFLAGS="-I/usr/include/gtkmm-2.4 -I/usr/include/glibmm-2.4 -I/lib/glibmm-2.4/include -I/usr/include/glib-2.0 -I/lib/glib-2.0/include -I/usr/include/sigc++-2.0 -I/lib/sigc++-2.0/include -I/usr/include/giomm-2.4 -I/usr/include/gdkmm-2.4 -I/lib/gdkmm-2.4"`
    * Open the file `Makefile.am` from the surfer directory, add the line `pgdir = $(pkgdatadir)` after the line pg_DATA = gallery.tar, and save.
    * `aclocal`
    * `./configure`
