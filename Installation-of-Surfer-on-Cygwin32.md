@@ -37,7 +37,6 @@ This version of the instructions was tested in Windows7.
    * `cd ..`
 
 4. Check whether Surf works by doing in Singular:
-   
    * start the Cygwin XServer by `startx`
    * start a Window-Mangager by `fvwm`
    * Do in Singular (of course Surf can also be used as a stand-alone program):
