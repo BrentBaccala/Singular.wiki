@@ -37,11 +37,14 @@ This version of the instructions was tested in Windows7.
    * `cd ..`
 
 4. Check whether Surf works by doing in Singular:
-   (of course Surf can also be used as a stand-alone program)
-   * `LIB "surf.lib";`
-   * `ring R = 0,(x,y),dp;`
-   * `ideal J = x^3-y^2;`
-   * `plot(J);`
+   
+   * start the Cygwin XServer by `startx`
+   * start a Window-Mangager by `fvwm`
+   * Do in Singular (of course Surf can also be used as a stand-alone program):
+     * `LIB "surf.lib";`
+     * `ring R = 0,(x,y),dp;`
+     * `ideal J = x^3-y^2;`
+     * `plot(J);`
 
 5. Compile and install Surfer:
    * Open the file `Makefile.am` from the surfer directory, add the line `pgdir = $(pkgdatadir)` after the line `pg_DATA = gallery.tar`, and save.
@@ -52,8 +55,8 @@ This version of the instructions was tested in Windows7.
    * `cd ..`
    
 6. Check whether Surfer works:
-   * start the Cygwin XServer by `startx`
-   * start a Window-Mangager by `fvwm`
+   * start the Cygwin XServer by `startx` if not done yet
+   * start a Window-Mangager by `fvwm` if not done yet
    * run Surfer by `surfer`
 
 7. Check whether Surfer works in Singular:
