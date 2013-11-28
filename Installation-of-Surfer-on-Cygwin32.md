@@ -9,12 +9,14 @@ This version of the instructions was tested in Windows7.
    a. Tools from the standard Cygwin repository:
       * Run `setup-x86.exe`
       * Install the following packages (you will be asked to resolve dependencies, answer yes):
+
         `libjpeg-devel`, `libtiff5`, `libtiff-devel`, `libX11-devel`, `flex`, `zlib`, `libglib2.0-devel`, `libsigc2.0-devel`, `libgtk2.0-devel`, `pkg-config` `xinit`, `fvwm`
    
    b. Tools from the Cygwinports repository:
       * Run `setup-x86.exe -K http://cygwinports.org/ports.gpg`
       * Add to the list of download servers and select `ftp://ftp.cygwinports.org/pub/cygwinports`
       * Install the following package (you will be asked to resolve dependencies, answer yes):
+
         `libgtkmm2.4-devel`
         
 
