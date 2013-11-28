@@ -33,7 +33,7 @@ This version of the instructions was tested in Windows7.
    * `cd surf-1.0.5`
    * `./configure --disable-gui`
    * `make`
-   * `sudo make install`
+   * `make install`
    * `cd ..`
 
 4. Check whether Surf works by doing in Singular:
@@ -50,7 +50,7 @@ This version of the instructions was tested in Windows7.
    * `aclocal`
    * `./configure`
    * `make`
-   * `sudo make install`
+   * `make install`
    * `cd ..`
    
 6. Check whether Surfer works:
