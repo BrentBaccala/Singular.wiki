@@ -46,9 +46,9 @@ This version of the instructions was tested in Windows7.
      * `plot(J);`
 
 5. Compile and install Surfer:
-   * Open the file `Makefile.am` from the surfer directory, add the line `pgdir = $(pkgdatadir)` after the line `pg_DATA = gallery.tar`, and save.
    * `aclocal`
    * `./configure`
+   * Open the file `Makefile.am` from the surfer directory, add the line `pgdir = $(pkgdatadir)` after the line `pg_DATA = gallery.tar`, and save.
    * `make`
    * `make install`
    * `cd ..`
