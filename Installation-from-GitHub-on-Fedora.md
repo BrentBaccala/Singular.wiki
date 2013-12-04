@@ -24,9 +24,10 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
      * `sudo yum install mpfr-devel`
      * `sudo yum install cddlib-devel`
      * `sudo yum install ntl-devel`
-
+     
   d. Third party math software called by Singular:
      * `sudo yum install graphviz` (visualization of graphs)
+     * `sudo yum install 4ti2` (Markov bases, graver bases, ... for toric ideals)
 
 2. Clone Singular from the git repository:
 
