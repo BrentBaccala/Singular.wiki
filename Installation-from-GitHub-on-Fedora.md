@@ -82,6 +82,6 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    * `cd`
    * `./Singular4/bin/Singular`
 
-6. If you want to create a Debian package to distribute Singular follow these [instructions](Creating a Singular Fedora package).
+6. If you want to create an RPM package to distribute Singular follow these [instructions](Creating a Singular Fedora package).
 
 
