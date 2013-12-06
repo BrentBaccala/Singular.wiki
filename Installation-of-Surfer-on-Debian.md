@@ -1,6 +1,6 @@
 This page describes the installation of Surf and Surfer from the latest sources on Debian based systems (e.g. Ubuntu).
 
-Surf and Surfer can be call from Singular after loading the library `surf.lib`.
+Surf and Surfer can then be call from Singular after loading the library `surf.lib`.
 
 This version of the instructions was tested on Ubuntu 13.04. It requires sudo permission.
 
