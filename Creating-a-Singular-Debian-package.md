@@ -1,4 +1,4 @@
-To create a Singular Debian package proceed as follows. This instruction was tested with version `3.1.3.sw`. Replace this in the following by the current version string. We assume that you followed the instructions to compile Singular.
+To create a Singular Debian package proceed as follows. This instruction was tested with version `3.1.3.sw`. Replace this in the following by the current version string. We assume that you followed the [instructions to compile Singular](Installation from GitHub on Debian).
 
 1. Install the necessary packages:
    * `sudo apt-get install devscripts`
