@@ -9,4 +9,4 @@ To create a Singular Fedora package proceed as follows. These instructions were 
    * `make dist`
 
 3. Build the package:
-   * rpmbuild -tb singular-4.0.0.tar.gz
+   * `rpmbuild -tb singular-3.1.3.sw.tar.gz`
