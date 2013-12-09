@@ -58,11 +58,9 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    * `cd flint2`
 
   Compile Flint and install into the folder tmp in your home directory
-   * `./configure --with-gmp=/usr --prefix=$HOME/tmp --with-mpfr=/usr`
+   * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
-   * `sudo cp $HOME/tmp/lib/libflint.so /usr/lib` 
-     (if you do not have sudo permission add the line `export LD_LIBRARY_PATH="$HOME/tmp/lib"` to the file `.bashrc` in you home directory, instead)   
 
    Return to the folder Singular4
    * `cd ../../`
