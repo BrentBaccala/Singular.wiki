@@ -33,7 +33,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd`
    * `mkdir Singular4`
 
-   Create a directory for the Singular sources, we use here `git/Singular4` in your home directory:
+   Create a directory for the Singular sources and temporary stuff, we use here `git/Singular4` in your home directory (if tmp exists, make sure that it does not contain any old stuff):
    * `mkdir tmp`
    * `mkdir git`
    * `cd git`
@@ -59,8 +59,6 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
-   * `sudo cp $HOME/tmp/lib/libflint.so /usr/lib` 
-     (if you do not have sudo permission add the line `export LD_LIBRARY_PATH="$HOME/tmp/lib"` to the file `.bashrc` in you home directory, instead)
 
    Return to the folder Singular4
    * `cd ../../`
