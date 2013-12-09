@@ -58,7 +58,7 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    * `cd flint2`
 
   Compile Flint and install into the folder tmp in your home directory
-   * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
+   * `./configure --with-gmp=/usr --prefix=$HOME/tmp --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
 
@@ -70,6 +70,7 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory).
 
    We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
+   * export LD_LIBRARY_PATH="$HOME/tmp/lib"
    * `cd Sources`
    * `./autogen.sh`
    * `./configure --with-flint=$HOME/tmp --enable-gfanlib --prefix=$HOME/Singular4`
