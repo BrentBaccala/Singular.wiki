@@ -71,7 +71,8 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
    We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
    * `sudo cp $HOME/tmp/lib/libflint.so /usr/lib` 
-     (if you do not have sudo permission add the line `export LD_LIBRARY_PATH="$HOME/tmp/lib"` to the file `.bashrc` in you home directory, instead)   * `cd Sources`
+     (if you do not have sudo permission add the line `export LD_LIBRARY_PATH="$HOME/tmp/lib"` to the file `.bashrc` in you home directory, instead)   
+   * `cd Sources`
    * `./autogen.sh`
    * `./configure --with-flint=$HOME/tmp --enable-gfanlib --prefix=$HOME/Singular4`
    * `make -j 2`
