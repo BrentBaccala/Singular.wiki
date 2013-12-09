@@ -8,6 +8,9 @@ Do this if you need a new feature introduced after the last release, or if you w
   * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile Flint, Surf and Surfer.
   * [Fedora based systems](Installation from GitHub on Fedora), includes instructions to compile Flint.
 
+* Shell scripts for doing the process automatically:
+  * [Debian based systems](http://www.mathematik.uni-kl.de/~boehm/Singular/installSingularDebian.sh)
+
 * Step by step instructions for Windows systems:
   * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile NTL, Flint, cddlib, Surf and Surfer.
   * [Cygwin64](Installation from GitHub on Cygwin64), includes instructions to compile NTL, Flint and cddlib.
