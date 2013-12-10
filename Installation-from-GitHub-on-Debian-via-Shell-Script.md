@@ -1,5 +1,4 @@
-The [shell script for Debian based systems](http://www.mathematik.uni-kl.de/~boehm/Singular/installSingularDebian.sh) will do the following (once it finishes you can start Singular by doing in your home directory `Singular4/bin/Singular`):
-
+The [shell script for Debian based systems](http://www.mathematik.uni-kl.de/~boehm/Singular/installSingularDebian.sh) (run at your own risk) will do the following (once it finishes you can start Singular by doing in your home directory `Singular4/bin/Singular`):
 
 
 * Install the required packages.
