@@ -75,7 +75,7 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    * `cd 4ti2-1.6`
 
    Compile 4ti2:
-   * `.\configure`
+   * `./configure`
    * `make`
    * `sudo make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
 
