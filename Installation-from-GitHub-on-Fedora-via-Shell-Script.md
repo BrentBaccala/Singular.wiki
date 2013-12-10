@@ -1,7 +1,7 @@
 The [shell script for Fedora based systems](http://www.mathematik.uni-kl.de/~boehm/Singular/installSingularFedora.sh) (run at your own risk) will do the following (once it finishes you can start Singular by doing in your home directory `Singular4/bin/Singular`):
 
 
-* Install the required packages.
+* Install the required packages (requires sudo).
 
 * If not exist, create inside you home directory directories:
   * `Singular4`
