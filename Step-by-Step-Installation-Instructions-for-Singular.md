@@ -5,7 +5,7 @@ There are three basic ways to obtain Singular:
 Do this if you need a new feature introduced after the last release, or if you want to develop for Singular.
 
 * Step by step instructions Linux systems:
-  * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile Flint, 4ti2, Surf and Surfer.
+  * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile Flint, 4ti2, Surf, and Surfer.
   * [Fedora based systems](Installation from GitHub on Fedora), includes instructions to compile Flint and 4ti2.
 
 * Shell scripts for doing the process automatically on Linux systems:
@@ -13,8 +13,8 @@ Do this if you need a new feature introduced after the last release, or if you w
   * [Fedora based systems](Installation from GitHub on Fedora via Shell Script)
 
 * Step by step instructions for Windows systems:
-  * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile NTL, Flint, cddlib, Surf and Surfer.
-  * [Cygwin64](Installation from GitHub on Cygwin64), includes instructions to compile NTL, Flint and cddlib.
+  * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile NTL, Flint, 4ti2, cddlib, Surf, and Surfer.
+  * [Cygwin64](Installation from GitHub on Cygwin64), includes instructions to compile NTL, Flint, 4ti2, and cddlib.
 
 * Step by step instructions for Mac systems
 
