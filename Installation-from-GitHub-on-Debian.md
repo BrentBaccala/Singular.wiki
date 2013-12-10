@@ -70,6 +70,8 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd 4ti2`
    * `wget http://www.4ti2.de/version_1.6/4ti2-1.6.tar.gz`
    * `cd 4ti2-1.6`
+
+   Compile 4ti2:
    * `.\configure`
    * `make`
    * `sudo make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
