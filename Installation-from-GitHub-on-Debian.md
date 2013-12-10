@@ -63,7 +63,18 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    Return to the folder Singular4
    * `cd ../../`
 
-4. Compile Singular:
+4. Download and install 4ti2 (used by some Singular commands for lattice computations):
+
+   Create a directory and download 4ti2:
+   * `mkdir 4ti2`
+   * `cd 4ti2`
+   * `wget http://www.4ti2.de/version_1.6/4ti2-1.6.tar.gz`
+   * `cd 4ti2-1.6`
+   * `.\configure`
+   * `make`
+   * `sudo make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
+
+5. Compile Singular:
 
    We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory). 
 
@@ -74,14 +85,14 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `make -j 2`
    * `make install`
 
-5. Run the Singular binary:
+6. Run the Singular binary:
   
    This should be located in the folder Singular4 in your home directory.
    * `cd`
    * `./Singular4/bin/Singular`
 
-6. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Debian).
+7. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Debian).
 
-7. If you want to create a Debian package to distribute Singular follow these [instructions](Creating a Singular Debian package).
+8. If you want to create a Debian package to distribute Singular follow these [instructions](Creating a Singular Debian package).
 
 
