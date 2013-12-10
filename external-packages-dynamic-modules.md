@@ -1,6 +1,6 @@
 Check External Packages:
 * python (does not work on cygwin32/64) 
-* normaliz (works on cygwin32/64, tested with normaliz version 2.10.1)
+* normaliz (works on cygwin32/64, ONLY normaliz version 2.7 is compatible with current libraries)
 * 4ti2 (works on cygwin32/64, tested with 4ti2 1.6)
 * gfan (works on cygwin32/64)
 * polymake (does not support cygwin)
