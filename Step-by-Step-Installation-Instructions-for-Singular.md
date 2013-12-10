@@ -9,8 +9,8 @@ Do this if you need a new feature introduced after the last release, or if you w
   * [Fedora based systems](Installation from GitHub on Fedora), includes instructions to compile Flint and 4ti2.
 
 * Shell scripts for doing the process automatically on Linux systems:
-  * [Debian based systems](Installation from GitHub on Debian via Shell Script)
-  * [Fedora based systems](Installation from GitHub on Fedora via Shell Script)
+  * [Debian based systems](Installation from GitHub on Debian via Shell Script) (Singular, Flint, 4ti2)
+  * [Fedora based systems](Installation from GitHub on Fedora via Shell Script) (Singular, Flint, 4ti2)
 
 * Step by step instructions for Windows systems:
   * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile NTL, Flint, 4ti2, cddlib, Surf, and Surfer.
