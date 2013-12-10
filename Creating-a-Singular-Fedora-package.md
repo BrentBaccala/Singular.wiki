@@ -4,7 +4,7 @@ To create a Singular Fedora package proceed as follows. These instructions were 
    * `sudo yum install rpm-build`
    * `sudo yum install byacc`
 
-2. Create the source tar-file, name properly and unpack:
+2. Create the source tar-file:
    * `cd $HOME/git/Singular4/Sources`
    * `make dist`
 
