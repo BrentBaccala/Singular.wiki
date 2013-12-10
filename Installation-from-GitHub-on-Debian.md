@@ -60,7 +60,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `make -j 2`
    * `make install`
 
-   Return to the folder Singular4
+   Return to the folder Singular4:
    * `cd ../../`
 
 4. Download and install 4ti2 (used by some Singular commands for lattice computations):
@@ -76,7 +76,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `make`
    * `sudo make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
 
-   Return to the folder Singular4
+   Return to the folder Singular4:
    * `cd ../../`
 
 5. Compile Singular:
