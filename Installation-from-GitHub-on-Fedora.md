@@ -71,6 +71,7 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    * `mkdir 4ti2`
    * `cd 4ti2`
    * `wget http://www.4ti2.de/version_1.6/4ti2-1.6.tar.gz`
+   * `tar xvfz 4ti2-1.6.tar.gz`
    * `cd 4ti2-1.6`
 
    Compile 4ti2:
