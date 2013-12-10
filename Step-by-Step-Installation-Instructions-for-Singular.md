@@ -10,6 +10,7 @@ Do this if you need a new feature introduced after the last release, or if you w
 
 * Shell scripts for doing the process automatically on Linux systems:
   * [Debian based systems](http://www.mathematik.uni-kl.de/~boehm/Singular/installSingularDebian.sh)
+  * [Fedora based systems](http://www.mathematik.uni-kl.de/~boehm/Singular/installSingularFedora.sh)
 
 * Step by step instructions for Windows systems:
   * [Cygwin32](Installation from GitHub on Cygwin32), includes instructions to compile NTL, Flint, cddlib, Surf and Surfer.
