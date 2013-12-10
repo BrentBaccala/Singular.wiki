@@ -17,6 +17,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
      * `sudo apt-get install autogen`
      * `sudo apt-get install libtool`
      * `sudo apt-get install libreadline6-dev`
+     * `sudo apt-get install libglpk-dev`
 
   c. Scientific libraries used by Singular:
      * `sudo apt-get install libgmp-dev`
