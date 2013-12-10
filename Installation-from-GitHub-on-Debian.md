@@ -76,6 +76,9 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `make`
    * `sudo make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
 
+   Return to the folder Singular4
+   * `cd ../../`
+
 5. Compile Singular:
 
    We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory). 
