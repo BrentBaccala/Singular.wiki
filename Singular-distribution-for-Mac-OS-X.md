@@ -13,14 +13,16 @@ contains a recent (static) build of Singular for Mac OS X, with the following  l
 * tbb: 42_20131003oss
 * mathicgb, mathic, memtailor
 
-We also include the following standalone 3rd party tools, which are used via Singular libraries:
+Note that this package is quite big since it provides most of 3rd party tools, which may be used by Singular libraries.
+
+The following standalone 3rd party tools are included:
 
 * 4ti2: 1.6
 * Normaliz: 2.7
 * TOPCOM: 0.17.4
 * cddlib: 094g
 * gfan: 0.5
-* surf, surfer, display: static with native GTK+ without X11
+* surf, surfer, display: static native build for Mac OS X without any need for X11!
 
 Purpose: Singular.app will start Singular within a new Terminal window
 
