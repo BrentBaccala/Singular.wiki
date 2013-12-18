@@ -30,6 +30,6 @@ Note2: for staring Singular inside an X11 terminal (X11 is required for this) pl
 
 ps: `Singular.app` can be moved to any (writeable) location, but please do not rename it into anything else than ESingular.app.
 
-ps: MAC OS X: 10.6+, ARCH: x86_64
+ps: polymake-related functionality was not built-in since there exists no static build of libpolymake at the moment. 
 
-ps: polymake-related functionality has been excluded since there exists no static build of libpolymake at the moment. 
+ps: MAC OS X: 10.6+, ARCH: x86_64
