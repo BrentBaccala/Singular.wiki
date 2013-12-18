@@ -22,6 +22,12 @@ We also include the following standalone 3rd party tools, which are used via Sin
 * gfan: 0.5
 * surf, surfer, display: static with native GTK+ without X11
 
+Purpose: Singular.app will start Singular within a new Terminal window
+
+Note: in order to start Singular within EMacs (which is thus required) just rename Singular.app into ESingular.app. Please do not rename the application bundle into anything else.
+
+Note2: for staring Singular inside an X11 terminal (X11 is required for this) please navigate inside Singular.app to Contents/bin and start TSingular
+
 ps: `Singular.app` can be moved to any (writeable) location
 
 ps2: MAC OS X: 10.6+, ARCH: x86_64
