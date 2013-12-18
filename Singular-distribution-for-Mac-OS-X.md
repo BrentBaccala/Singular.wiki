@@ -27,7 +27,7 @@ Purpose: Singular.app will start Singular within a new Terminal window
 
 Note: in order to start Singular within EMacs (which is thus required) just rename Singular.app into ESingular.app. 
 
-Note2: for staring Singular inside an X11 terminal (X11 is required for this) please navigate inside Singular.app to Contents/bin and start TSingular
+Note2: for runing Singular inside an X11 terminal (X11 is required for this) - one can use  `Singular.app/Contents/bin/TSingular`
 
 ps: `Singular.app` can be moved to any (writeable) location, but please do not rename it into anything else than ESingular.app.
 
