@@ -1,4 +1,4 @@
-We distribute Singular in a form of an [Apple Disk Images](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format): [Singular.dmg](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg) containing an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle): `Singular.app`, which
+We distribute Singular in a form of an [Apple Disk Image](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format): [Singular.dmg](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg) containing an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle): `Singular.app`, which
 contains a recent (static) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
 
 * ncurses: 5.9-20131116
