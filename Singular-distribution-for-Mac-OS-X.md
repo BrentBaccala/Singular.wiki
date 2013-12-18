@@ -21,7 +21,7 @@ The following standalone 3rd party tools are included:
 * TOPCOM: 0.17.4
 * cddlib: 094g
 * gfan: 0.5
-* surf, surfer, display: static native build for Mac OS X without any need for X11!
+* surf, surfer, [display](https://gist.github.com/malex984/8031689#file-display-cc): static native build for Mac OS X without any need for X11!
 
 Purpose: Singular.app will start Singular within a new Terminal window
 
