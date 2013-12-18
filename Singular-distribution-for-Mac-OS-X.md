@@ -22,3 +22,6 @@ We also include the following standalone 3rd party tools, which are used via Sin
 * gfan: 0.5
 * surf, surfer, display: static with native GTK+ without X11
 
+ps: `Singular.app` can be moved to any (writeable) location
+
+ps2: MAC OS X: 10.6+, ARCH: x86_64
