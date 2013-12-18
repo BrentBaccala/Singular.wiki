@@ -1,11 +1,11 @@
 We distribute Singular in a form of an [Apple Disk Image](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format): [Singular.dmg](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg) with an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`, which
-contains a recent (static) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
+contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
 
 * ncurses: 5.9-20131116
 * readline: 6.2
 * Python: 2.7.5
 * mpfr: 3.1.2
-* mpir: 2.6.0
+* mpir: 2.6.0 (used instead of GMP everywhere)
 * flint: 2.4-beta1
 * ntl: 6.0.0
 * cddlib: 094g
