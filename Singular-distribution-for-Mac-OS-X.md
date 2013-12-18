@@ -9,8 +9,8 @@ contains a recent (static, all-in-one) build of Singular for Mac OS X, with the 
 * flint: 2.4-beta1
 * ntl: 6.0.0
 * cddlib: 094g
-* tbb: 42_20131003oss
-* mathicgb, mathic, memtailor
+* tbb: 42_20131003oss (custom static build)
+* mathicgb, mathic, memtailor (outdated)
 
 Note that this package is quite big since it provides most of 3rd party tools, which may be used by Singular libraries.
 
@@ -33,4 +33,4 @@ ps: `Singular.app` can be moved to any (writeable) location, but please do not r
 
 ps: polymake-related functionality was not built-in since there exists no static build of libpolymake at the moment. 
 
-ps: MAC OS X: 10.6+, ARCH: x86_64
+ps: MAC OS X: 10.6+, ARCH: x86_64, GCC: 4.8
