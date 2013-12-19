@@ -30,7 +30,6 @@ Do this if the binary release versions do not work for you.
   * Cygwin32
   * Cygwin64
 
-* Step by step instructions for Mac systems
 
 ### Install the binary of the latest release
 
@@ -40,4 +39,4 @@ Do this if you just want to use Singular.
 
 * Step by step instructions for Windows systems
 
-* Step by step instructions for Mac systems
+* [Step by step instructions for Mac systems](https://github.com/Singular/Sources/wiki/Singular-distribution-for-Mac-OS-X)
