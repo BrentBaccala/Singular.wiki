@@ -27,7 +27,7 @@ Do this if the binary release versions do not work for you.
   * [Fedora based systems](Installation from sources in Fedora)
 
 * Step by step instructions for Windows systems:
-  * Cygwin32
+  * [Cygwin32](Installation from sources in Cygwin32)
   * Cygwin64
 
 
