@@ -1,3 +1,5 @@
+These are the generic installation instructions for experts, see [Step by Step Installation Instructions for Singular](Step by Step Installation Instructions for Singular) for step by step instructions.
+
 # Build the development branch of Singular as follows:
 
 1. as prerequisite autotools (>=2.62), [gmp](http://ftp.gnu.org/gnu/gmp/) (>= 4.2), are needed, furthermore we recommend to use [NTL](http://www.shoup.net/ntl/) (>= 5.0) configured with NTL_GMP_LIP=on (for further details see [NTL Documentation](http://www.shoup.net/ntl/doc/tour-gmp.html)), [FLINT](http://www.flintlib.org/) (>=2.4) which depends on [MPFR](http://www.mpfr.org/mpfr-current/) (>=3.0.0)  , and readline 
