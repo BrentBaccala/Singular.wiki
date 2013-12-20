@@ -18,7 +18,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
       `libgmp-devel`, `libmpfr-devel`, `mpfr`
 
-2. Clone Singular from the git repository:
+2. Download Singular:
 
    Create a directory for the Singular binaries we use here Singular4 in your home directory:
    * `cd /home`
@@ -26,15 +26,14 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
    Create a directory for the Singular sources and a temporary directory for third party libraries we use here /home/git/Singular4 and /home/tmp:
    * `mkdir tmp`
-   * `mkdir git`
-   * `cd git`
+   * `mkdir sources`
+   * `cd sources`
    * `mkdir Singular4`
    * `cd Singular4`
 
    Download Singular from the git repository:
-   * `git clone https://github.com/Singular/Sources.git`
-
-   If you want to update to the latest version in the future use `git pull` and do step 6 (compiling Singular) again.
+   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/singular-4.0.0.tar.gz`
+   * `tar xvfz singular-4.0.0.tar.gz`
 
    Although you can now compile Singular, we strongly recommend to install some more scientific packages (otherwise some features will not be available).
    
@@ -78,8 +77,9 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Create a directory and download FLINT:
    * `mkdir flint`
    * `cd flint`
-   * `git clone git://github.com/wbhart/flint2.git flint2`
-   * `cd flint2`
+   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
+   * `tar xvfz flint-2.4-beta1.tar.gz`
+   * `cd flint-2.4`
 
    Compile flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-shared --with-mpfr=/usr`
@@ -109,8 +109,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 7. Compile Singular:
 
   We specify the location of NTL, FLINT and the location to install the Singular binaries:
-   * `cd Sources`
-   * `./autogen.sh`
+   * `cd singular-4.0.0`
    * `./configure --without-python --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
    * `make -j 2`
    * `make install`
