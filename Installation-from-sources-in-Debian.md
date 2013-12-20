@@ -43,7 +43,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
    Download Singular and unpack:
    * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/singular-4.0.0.tar.gz`
-   * `flint-2.4-beta1.tar.gz singular-4.0.0.tar.gz`
+   * `tar xvfz singular-4.0.0.tar.gz`
    
    Although you can now compile Singular, we strongly recommend to install FLINT (otherwise some features will not be available).
 
