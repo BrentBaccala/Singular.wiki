@@ -28,7 +28,7 @@ Do this if the binary release versions do not work for you.
 
 * Step by step instructions for Windows systems:
   * [Cygwin32](Installation from sources in Cygwin32)
-  * Cygwin64
+  * [Cygwin64](Installation from sources in Cygwin64)
 
 
 ### Install the binary of the latest release
