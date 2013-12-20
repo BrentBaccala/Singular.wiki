@@ -1,4 +1,8 @@
-These are the generic installation instructions for experts, see [Step by Step Installation Instructions for Singular](Step by Step Installation Instructions for Singular) for step by step instructions.
+These are the generic installation instructions for experts, see 
+
+[Step by Step Installation Instructions for Singular](Step by Step Installation Instructions for Singular) 
+
+for step by step instructions.
 
 # Build the development branch of Singular as follows:
 
