@@ -54,7 +54,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd flint`
    * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
    * `tar xvfz flint-2.4-beta1.tar.gz`
-   * `cd flint2`
+   * `cd flint-2.4`
 
   Compile Flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
@@ -86,7 +86,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory). 
 
    We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
-   * `cd Sources`
+   * `cd singular-4.0.0`
    * `./autogen.sh`
    * `./configure --with-flint=$HOME/tmp --enable-gfanlib --prefix=$HOME/Singular4`
    * `make -j 2`
