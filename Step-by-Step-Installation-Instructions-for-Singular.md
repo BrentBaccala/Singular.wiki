@@ -24,7 +24,7 @@ Do this if the binary release versions do not work for you.
 
 * Step by step instructions for Linux systems:
   * [Debian based systems](Installation from sources in Debian) (e.g. Ubuntu)
-  * Fedora based systems
+  * [Fedora based systems](Installation from sources in Fedora)
 
 * Step by step instructions for Windows systems:
   * Cygwin32
