@@ -8,7 +8,10 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
   (requires root privileges, if you do not have root access, ask your administator to install these packages, you may check with `dpkg -l <package name>` whether the package is installed already)
 
-  a. Tools necessary to compile Singular:
+  a. Version control system Git used to download Singular:
+     * `sudo apt-get install git`
+
+  b. Tools necessary to compile Singular:
      * `sudo apt-get install build-essential`
      * `sudo apt-get install autoconf`
      * `sudo apt-get install autogen`
@@ -16,13 +19,13 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
      * `sudo apt-get install libreadline6-dev`
      * `sudo apt-get install libglpk-dev`
 
-  b. Scientific libraries used by Singular:
+  c. Scientific libraries used by Singular:
      * `sudo apt-get install libgmp-dev`
      * `sudo apt-get install libmpfr-dev`
      * `sudo apt-get install libcdd-dev`
      * `sudo apt-get install libntl-dev`
  
-  c. Third party math software called by Singular:
+  d. Third party math software called by Singular:
      * `sudo apt-get install graphviz` (visualization of graphs)
 
 2. Clone Singular from the git repository:
