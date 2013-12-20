@@ -26,6 +26,10 @@ Do this if the binary release versions do not work for you.
   * [Debian based systems](Installation from sources in Debian) (e.g. Ubuntu)
   * [Fedora based systems](Installation from sources in Fedora)
 
+* Shell scripts for doing the process automatically on Linux systems:
+  * [Debian based systems](Installation from sources on Debian via Shell Script) (Singular, Flint, 4ti2)
+  * [Fedora based systems](Installation from sources on Fedora via Shell Script) (Singular, Flint, 4ti2)
+
 * Step by step instructions for Windows systems:
   * [Cygwin32](Installation from sources in Cygwin32)
   * [Cygwin64](Installation from sources in Cygwin64)
