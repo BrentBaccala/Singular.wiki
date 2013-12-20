@@ -1,6 +1,6 @@
 This page describes the installation of Singular from the sources of the latest release on Debian based systems (e.g. Ubuntu).
 
-Use this if you want the last release an cannot use binaries. Do not use this if you want to contribute to Singular.
+Use this if you want the latest release and cannot use binaries. Do not use this if you want to contribute to Singular.
 
 This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
