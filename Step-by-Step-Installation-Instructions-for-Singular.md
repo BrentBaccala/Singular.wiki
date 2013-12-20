@@ -23,7 +23,7 @@ Do this if you need a new feature introduced after the last release, or if you w
 Do this if the binary release versions do not work for you.
 
 * Step by step instructions for Linux systems:
-  * Debian based systems (e.g. Ubuntu)
+  * [Debian based systems](Installation from sources in Debian) (e.g. Ubuntu)
   * Fedora based systems
 
 * Step by step instructions for Windows systems:
