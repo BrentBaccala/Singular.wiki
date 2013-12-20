@@ -41,8 +41,9 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `mkdir Singular4`
    * `cd Singular4`
 
-   Download Singular:
+   Download Singular and unpack:
    * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/singular-4.0.0.tar.gz`
+   * `flint-2.4-beta1.tar.gz singular-4.0.0.tar.gz`
    
    Although you can now compile Singular, we strongly recommend to install FLINT (otherwise some features will not be available).
 
@@ -52,6 +53,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `mkdir flint`
    * `cd flint`
    * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
+   * `tar xvfz flint-2.4-beta1.tar.gz`
    * `cd flint2`
 
   Compile Flint and install into the folder tmp in your home directory
