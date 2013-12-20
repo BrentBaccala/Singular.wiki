@@ -27,7 +27,6 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
      
   d. Third party math software called by Singular:
      * `sudo yum install graphviz` (visualization of graphs)
-     * `sudo yum install 4ti2` (Markov bases, graver bases, ... for toric ideals)
 
 2. Clone Singular from the git repository:
 
@@ -37,15 +36,14 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
    Create a directory for the Singular sources, we use here `git/Singular4` in your home directory:
    * `mkdir tmp`
-   * `mkdir git`
-   * `cd git`
+   * `mkdir sources`
+   * `cd sources`
    * `mkdir Singular4`
    * `cd Singular4`
 
    Download Singular from the git repository:
-   * `git clone https://github.com/Singular/Sources.git`
-   
-   If you want to update to the latest version in the future use `git pull` and do step 4 (compiling Singular) again.
+   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/singular-4.0.0.tar.gz`
+   * `tar xvfz singular-4.0.0.tar.gz`
 
    Although you can now compile Singular, we strongly recommend to install FLINT (otherwise some features will not be available).
 
@@ -54,8 +52,9 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
-   * `git clone git://github.com/wbhart/flint2.git flint2`
-   * `cd flint2`
+   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
+   * `tar xvfz flint-2.4-beta1.tar.gz`
+   * `cd flint-2.4`
 
   Compile Flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
@@ -87,7 +86,7 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
    We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory).
 
    We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
-   * `cd Sources`
+   * `cd singular-4.0.0`
    * `./autogen.sh`
    * `./configure --with-flint=$HOME/tmp --enable-gfanlib --prefix=$HOME/Singular4`
    * `make -j 2`
