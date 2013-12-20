@@ -1,6 +1,6 @@
-This page describes the installation of Singular from the latest sources from GitHub on Windows 32-bit systems using Cygwin.
+This page describes the installation of Singular from the latest sources from GitHub on Windows systems in the 32-bit version of Cygwin.
 
-Use this if you need a feature introduced after the last release or if you want to develop for Singular.
+Use this if you want the latest release and cannot use binaries. Do not use this if you want to contribute to Singular.
 
 This version of the instructions was tested on Windows 7 with Singular 4.
 
