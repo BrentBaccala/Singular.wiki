@@ -1,6 +1,6 @@
-This page describes the installation of Singular from the latest sources from GitHub on Debian based systems (e.g. Ubuntu).
+This page describes the installation of Singular from the sources of the latest release on Debian based systems (e.g. Ubuntu).
 
-Use this if you need a feature introduced after the last release or if you want to develop for Singular.
+Use this if you want the last release an cannot use binaries. Do not use this if you want to contribute to Singular.
 
 This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
@@ -28,24 +28,22 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
   d. Third party math software called by Singular:
      * `sudo apt-get install graphviz` (visualization of graphs)
 
-2. Clone Singular from the git repository:
+2. Download Singular:
 
    Create a directory for the Singular binaries, we use here `Singular4` in your home directory:
    * `cd`
    * `mkdir Singular4`
 
-   Create a directory for the Singular sources and temporary stuff, we use here `git/Singular4` in your home directory (if tmp exists, make sure that it does not contain any old stuff):
+   Create a directory for the Singular sources and temporary stuff, we use here `sources/Singular4` in your home directory (if tmp exists, make sure that it does not contain any old stuff):
    * `mkdir tmp`
-   * `mkdir git`
-   * `cd git`
+   * `mkdir sources`
+   * `cd sources`
    * `mkdir Singular4`
    * `cd Singular4`
 
-   Download Singular from the git repository:
-   * `git clone https://github.com/Singular/Sources.git`
+   Download Singular:
+   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/singular-4.0.0.tar.gz`
    
-   If you want to update to the latest version in the future use `git pull` and do step 4 (compiling Singular) again.
-
    Although you can now compile Singular, we strongly recommend to install FLINT (otherwise some features will not be available).
 
 3. Download and build Flint:
@@ -53,7 +51,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
-   * `git clone git://github.com/wbhart/flint2.git flint2`
+   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
    * `cd flint2`
 
   Compile Flint and install into the folder tmp in your home directory
@@ -99,7 +97,4 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `./Singular4/bin/Singular`
 
 7. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Debian).
-
-8. If you want to create a Debian package to distribute Singular follow these [instructions](Creating a Singular Debian package).
-
 
