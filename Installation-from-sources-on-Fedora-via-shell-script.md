@@ -11,9 +11,9 @@ The [shell script for Fedora based systems](http://www.mathematik.uni-kl.de/~boe
   * `sources/Singular4/4ti2`
 
 * Download if not exists:
-  * Singular into the directory `singular-4.0.0` in `git/Singular4`
-  * Flint into the directory `flint2` in `git/Singular4/flint`
-  * 4ti2 into `git/Singular4/4ti2/4ti2-1.6`
+  * Singular into the directory `singular-4.0.0` in `sources/Singular4`
+  * Flint into the directory `flint-2.4` in `sources/Singular4/flint`
+  * 4ti2 into `sources/Singular4/4ti2/4ti2-1.6`
 
 * If a file `tmp/lib/libflint.so` exists, delete it to make Singular include flint statically
 
