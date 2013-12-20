@@ -1,4 +1,4 @@
-This page describes the installation of Singular from the sources of the latest release on Fedory based systems.
+This page describes the installation of Singular from the sources of the latest release on Fedora based systems.
 
 Use this if you want the latest release and cannot use binaries. Do not use this if you want to contribute to Singular.
 
