@@ -1,5 +1,8 @@
-We distribute Singular in a form of an [Apple Disk Image](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format): [Singular.dmg](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg) with an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`, which
-contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
+We distribute Singular in a form of an [Apple Disk Image](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) with an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
+
+Download link: ** [Singular.dmg](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg) **
+
+Note that `Singular.app` contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
 
 * ncurses: 5.9-20131116
 * readline: 6.2
@@ -12,7 +15,7 @@ contains a recent (static, all-in-one) build of Singular for Mac OS X, with the 
 * tbb: 42_20131003oss (custom static build)
 * mathicgb, mathic, memtailor (outdated)
 
-Note that this package is quite big since it provides most of 3rd party tools, which may be used by Singular libraries.
+Moreover this package is quite big since it includes most of 3rd party tools, which may be used by Singular libraries.
 
 The following standalone 3rd party tools are included:
 
