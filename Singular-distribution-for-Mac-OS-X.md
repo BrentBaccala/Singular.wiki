@@ -1,6 +1,6 @@
 We distribute Singular in a form of an [Apple Disk Image](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) with an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
 
-Download link: ** [Singular.dmg](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg) **
+Download link: [**Singular.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg)
 
 Note that `Singular.app` contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
 
