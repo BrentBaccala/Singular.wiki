@@ -1,3 +1,7 @@
+**This is a beta release for testers**
+
+***
+
 We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular.dmg` with an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
 
 Download link: [**Singular.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg)
