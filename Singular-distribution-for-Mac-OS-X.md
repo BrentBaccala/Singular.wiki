@@ -4,7 +4,9 @@
 
 We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular.dmg` with an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
 
-Download link: [**Singular.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg)
+Download links: 
+* pure 64 bit: [**Singular.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg)
+* 32 bit Singular + 64 bit tools: [**Singular32.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular32.dmg)
 
 Note that `Singular.app` contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
 
@@ -40,4 +42,4 @@ ps: `Singular.app` can be moved to any (writeable) location, but please do not r
 
 ps: polymake-related functionality was not built-in since there exists no static build of libpolymake at the moment. 
 
-ps: MAC OS X: 10.6+, ARCH: x86_64, GCC: 4.8
+ps: MAC OS X: 10.6+, ARCH: x86_64 & i386, GCC: 4.8
