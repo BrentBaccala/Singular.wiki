@@ -38,7 +38,7 @@ Note: in order to start Singular within EMacs (which is thus required) just rena
 
 Note2: for runing Singular inside an X11 terminal (X11 is required for this) - one can use  `Singular.app/Contents/bin/TSingular`
 
-ps: `Singular.app` can be moved to any (writeable) location, but please do not rename it into anything else than ESingular.app.
+ps: `Singular.app` can be moved to any (writeable) location (e.g. /Applications), but please do not rename it into anything else than ESingular.app. **Note that dragging an application into your Dock does NOT copy it but creates a link to its _original_ location!**  
 
 ps: polymake-related functionality was not built-in since there exists no static build of libpolymake at the moment. 
 
