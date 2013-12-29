@@ -1,4 +1,6 @@
-**This is a beta release for testers**
+**This is a beta release for testers**. 
+
+_Note that in this release MPIR was used instead of GMP!_
 
 ***
 
