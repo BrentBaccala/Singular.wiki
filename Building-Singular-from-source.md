@@ -55,3 +55,14 @@ CXXFLAGS+="-fprofile-arcs -ftest-coverage -g"
 1. collect coverage data into `coverage.cov` with `lcov -c -b . -d . -o coverage.cov`
 1. optionally remove unnecessary directories: `lcov -r coverage.cov '/usr/include/*' > coverage2.cov`
 1. generate HTML overview pages under `GenHtmlDir/` with `genhtml -o GenHtmlDir coverage.cov` 
+
+For instance, a recent test coverage for Singular 
+(_static 64-bit build with optimization, gfanlib, pyobjects, countedref using NTL, MPIR (as GMP), FLINT, readline, git id: e86e21bd*, on Linux, with GCC 4.8.2_) 
+on our testsuite (with _~2420 tests_) and unittests is 
+[Lines: 65.6 %, Functions: 58.5 %](http://www.mathematik.uni-kl.de/~motsak/lcov/)
+
+
+
+
+
+ (20131219)
