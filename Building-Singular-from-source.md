@@ -57,12 +57,8 @@ CXXFLAGS+="-fprofile-arcs -ftest-coverage -g"
 1. generate HTML overview pages under `GenHtmlDir/` with `genhtml -o GenHtmlDir coverage.cov` 
 
 For instance, a recent test coverage for Singular 
-(_static 64-bit build with optimization, gfanlib, pyobjects, countedref using NTL, MPIR (as GMP), FLINT, readline, git id: e86e21bd*, on Linux, with GCC 4.8.2_) 
+(_static 64-bit build with optimization, gfanlib, pyobjects, countedref using NTL, MPIR (as GMP), FLINT, readline, git id: e86e21bd*, on Linux, with GCC 4.8.2_20131219) 
 on our testsuite (with _~2420 tests_) and unittests is 
 [Lines: 65.6 %, Functions: 58.5 %](http://www.mathematik.uni-kl.de/~motsak/lcov/)
 
-
-
-
-
- (20131219)
+See also [**Use gcov and lcov to know your test coverage**](http://qiaomuf.wordpress.com/2011/05/26/use-gcov-and-lcov-to-know-your-test-coverage/)
