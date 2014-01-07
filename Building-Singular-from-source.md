@@ -43,15 +43,15 @@ Note that no dynamic modules will be built and installed!
 
 # Coverage testing with `lcov` (thanks to Jakob Kroeger)
 
-1. make sure that `gcov` is present and install a recent lcov (maybe >= 1.10?) 
+1. make sure that `gcov` is present and install a recent lcov (>= 1.10) 
 1. configure and build `Spielwiese` (IN SOURCE TREE!) together with the following FLAGS:
 ```
 LDFLAGS+="-lgcov" 
 CFLAGS+="-fprofile-arcs -ftest-coverage -g"
 CXXFLAGS+="-fprofile-arcs -ftest-coverage -g"
 ```
-1. if necessary clean-up lcov-state-files with: `lcov -z -d .`
+1. if necessary clean-up lcov-state-files with: `lcov -z -b . -d . `
 1. run tests (e.g. `Tst/regress.cmd -s Singular/Singular Tst/Short.lst`)
-1. collect coverage data into `coverage.cov` with `lcov --capture -d . -o coverage.cov`
-1. generate HTML overview pages under `genhtml/` with `genhtml -o genhtml coverage.cov`
-
+1. collect coverage data into `coverage.cov` with `lcov -c -b . -d . -o coverage.cov`
+1. optionally remove unnecessary directories: `lcov -r coverage.cov '/usr/include/*' > coverage2.cov`
+1. generate HTML overview pages under `GenHtmlDir/` with `genhtml -o GenHtmlDir coverage.cov` 
