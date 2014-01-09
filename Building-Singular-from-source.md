@@ -50,9 +50,9 @@ LDFLAGS+="-lgcov"
 CFLAGS+="-fprofile-arcs -ftest-coverage -g"
 CXXFLAGS+="-fprofile-arcs -ftest-coverage -g"
 ```
-1. if necessary clean-up lcov-state-files with: `lcov -z -b . -d . `
+1. if necessary clean-up lcov-state-files with: `lcov -z -d . `
 1. run tests (e.g. `Tst/regress.cmd -s Singular/Singular Tst/Short.lst`)
-1. collect coverage data into `coverage.cov` with `lcov -c -b . -d . -o coverage.cov`
+1. collect coverage data into `coverage.cov` with `lcov -c -d . -o coverage.cov`
 1. optionally remove unnecessary directories: `lcov -r coverage.cov '/usr/include/*' > coverage2.cov`
 1. generate HTML overview pages under `GenHtmlDir/` with `genhtml -o GenHtmlDir coverage.cov` 
 
