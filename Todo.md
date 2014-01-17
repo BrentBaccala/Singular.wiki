@@ -1,6 +1,6 @@
 # Further separation of sub-packages within *kernel* 
 
-Possible sub-packages
+Possible sub-packages (higher level mathematical algorithms): 
 
  * *numeric* (`mpr_{base,inout,numeric}.{cc,h}`) done 
  * *GB engine* with GB + syzygies, resolutions, ratgbring and tgb (aka slimgb) 
@@ -14,11 +14,11 @@ Possible sub-packages
 ### Plan: 
 
 1. find related files/parts of code for each package
-  * ?
+1. assign people
 1. separate packages:
   * one-by-one
-  * simplest first
   * keep Singular functional all the time
+  * simplest (most independent) first
 
 ## Current Singular4 package/library inclusion/usage diagram:
 ![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/files/S4.png)
