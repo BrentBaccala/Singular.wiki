@@ -11,7 +11,8 @@ Possible sub-packages (higher level mathematical algorithms):
  * *FGLM*
  * *maps*
 
-These sub-packages are to be placed instead of `...` under `libSingular/Math` on the Singular4 diagram below.
+These sub-packages are to be placed instead of `...` under `libSingular/Math` on the Singular4 
+[diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
 
 ### Plan/TODOs: 
 
