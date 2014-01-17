@@ -15,8 +15,9 @@ Current Singular4 package/library inclusion/usage diagram:
  * *Fast Maps*?
 
 ### Plan: 
- # find related files/parts of code for each package
- # separate packages:
+
+# find related files/parts of code for each package
+# separate packages:
   * one-by-one
   * simplest first
   * keep Singular functional all the time
