@@ -11,6 +11,8 @@ Possible sub-packages (higher level mathematical algorithms):
  * *FGLM*
  * *maps*
 
+These sub-packages are to be located at the place of `...` on the Singular4 diagram below.
+
 ### Plan/TODOs: 
 
 1. find related files/parts of code for each package
