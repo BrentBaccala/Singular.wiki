@@ -16,8 +16,9 @@ Current Singular4 package/library inclusion/usage diagram:
 
 ### Plan: 
 
-# find related files/parts of code for each package
-# separate packages:
+1. find related files/parts of code for each package
+  * ?
+1. separate packages:
   * one-by-one
   * simplest first
   * keep Singular functional all the time
