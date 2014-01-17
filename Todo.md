@@ -3,7 +3,7 @@
 Possible sub-packages (higher level mathematical algorithms): 
 
  * *numeric* (`mpr_{base,inout,numeric}.{cc,h}`) done 
- * *GB engine* with GB + syzygies, resolutions, ratgbring and tgb (aka slimgb) 
+ * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`) 
  * *combinatorics* with `hilb`, `vdim` (+Newton-polygon?)
  * *spectrum* with `semic`, `splist`
  * *linear algebra* with eigenval, Minor 
