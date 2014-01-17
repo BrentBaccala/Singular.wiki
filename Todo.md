@@ -1,10 +1,6 @@
-# TODOs:
+# Further separation of sub-packages within *kernel* 
 
-Current Singular4 package/library inclusion/usage diagram:
-
-![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/files/S4.png)
-
-## Further separation of packages from *kernel*: 
+Possible sub-packages
 
  * *numeric* (`mpr_{base,inout,numeric}.{cc,h}`) done 
  * *GB engine* with GB + syzygies, resolutions, ratgbring and tgb (aka slimgb) 
@@ -23,3 +19,5 @@ Current Singular4 package/library inclusion/usage diagram:
   * simplest first
   * keep Singular functional all the time
 
+## Current Singular4 package/library inclusion/usage diagram:
+![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/files/S4.png)
