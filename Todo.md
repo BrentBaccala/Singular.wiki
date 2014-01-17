@@ -1,7 +1,7 @@
-# New instructions:
+# TODOs:
 
-1. please see [[New-TODOs]]
-1. Coordinate work with other _active_ people via the developers mailing list
+![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/files/S4.png)
+
 
 # Ideas for Singular on top of _libpolys_
 
