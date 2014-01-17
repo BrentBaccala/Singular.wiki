@@ -4,11 +4,12 @@ Possible sub-packages
 
  * *numeric* (`mpr_{base,inout,numeric}.{cc,h}`) done 
  * *GB engine* with GB + syzygies, resolutions, ratgbring and tgb (aka slimgb) 
- * *enumerative geometry* with `hilb`, `vdim`, Newton-polygon, semic, spectrum, splist
+ * *combinatorics* with `hilb`, `vdim` (+Newton-polygon?)
+ * *spectrum* with `semic`, `splist`
  * *linear algebra* with eigenval, Minor 
  * Groebner *walks*
  * *FGLM*
- * *Fast Maps*?
+ * *maps*
 
 ### Plan: 
 
