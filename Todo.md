@@ -11,7 +11,7 @@ Possible sub-packages (higher level mathematical algorithms):
  * *FGLM*
  * *maps*
 
-### Plan: 
+### Plan/TODOs: 
 
 1. find related files/parts of code for each package
 1. assign people
