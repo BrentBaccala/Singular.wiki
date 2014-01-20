@@ -7,7 +7,7 @@ _Note that in this release MPIR was used instead of GMP!_
 We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular.dmg` with an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
 
 Download links: 
-* pure 64 bit: [**Singular.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular.dmg)
+* pure 64 bit: [**Singular4_64.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular4_64.dmg)
 * 32 bit Singular + 64 bit tools: [**Singular32.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular32.dmg)
 
 Note that `Singular.app` contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
