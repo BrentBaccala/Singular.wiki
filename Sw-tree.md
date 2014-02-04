@@ -1,65 +1,10 @@
 ```
 <root>
 ├── bin
-│   ├── change_cost
 │   ├── ESingular
-│   ├── gen_test
 │   ├── libpolys-config
 │   ├── libsingular-config
-│   ├── LLL
-│   ├── MOD
-│   │   ├── bigintm_g.la
-│   │   ├── bigintm_g.so -> bigintm_g.so.0.0.0
-│   │   ├── bigintm_g.so.0 -> bigintm_g.so.0.0.0
-│   │   ├── bigintm_g.so.0.0.0
-│   │   ├── bigintm.la
-│   │   ├── bigintm.so -> bigintm.so.0.0.0
-│   │   ├── bigintm.so.0 -> bigintm.so.0.0.0
-│   │   ├── bigintm.so.0.0.0
-│   │   ├── syzextra_g.la
-│   │   ├── syzextra_g.so -> syzextra_g.so.0.0.0
-│   │   ├── syzextra_g.so.0 -> syzextra_g.so.0.0.0
-│   │   ├── syzextra_g.so.0.0.0
-│   │   ├── syzextra.la
-│   │   ├── syzextra.so -> syzextra.so.0.0.0
-│   │   ├── syzextra.so.0 -> syzextra.so.0.0.0
-│   │   └── syzextra.so.0.0.0
-│   ├── p_Procs_FieldGeneral_g.la
-│   ├── p_Procs_FieldGeneral_g.so -> p_Procs_FieldGeneral_g.so.0.0.0
-│   ├── p_Procs_FieldGeneral_g.so.0 -> p_Procs_FieldGeneral_g.so.0.0.0
-│   ├── p_Procs_FieldGeneral_g.so.0.0.0
-│   ├── p_Procs_FieldGeneral.la
-│   ├── p_Procs_FieldGeneral.so -> p_Procs_FieldGeneral.so.0.0.0
-│   ├── p_Procs_FieldGeneral.so.0 -> p_Procs_FieldGeneral.so.0.0.0
-│   ├── p_Procs_FieldGeneral.so.0.0.0
-│   ├── p_Procs_FieldIndep_g.la
-│   ├── p_Procs_FieldIndep_g.so -> p_Procs_FieldIndep_g.so.0.0.0
-│   ├── p_Procs_FieldIndep_g.so.0 -> p_Procs_FieldIndep_g.so.0.0.0
-│   ├── p_Procs_FieldIndep_g.so.0.0.0
-│   ├── p_Procs_FieldIndep.la
-│   ├── p_Procs_FieldIndep.so -> p_Procs_FieldIndep.so.0.0.0
-│   ├── p_Procs_FieldIndep.so.0 -> p_Procs_FieldIndep.so.0.0.0
-│   ├── p_Procs_FieldIndep.so.0.0.0
-│   ├── p_Procs_FieldQ_g.la
-│   ├── p_Procs_FieldQ_g.so -> p_Procs_FieldQ_g.so.0.0.0
-│   ├── p_Procs_FieldQ_g.so.0 -> p_Procs_FieldQ_g.so.0.0.0
-│   ├── p_Procs_FieldQ_g.so.0.0.0
-│   ├── p_Procs_FieldQ.la
-│   ├── p_Procs_FieldQ.so -> p_Procs_FieldQ.so.0.0.0
-│   ├── p_Procs_FieldQ.so.0 -> p_Procs_FieldQ.so.0.0.0
-│   ├── p_Procs_FieldQ.so.0.0.0
-│   ├── p_Procs_FieldZp_g.la
-│   ├── p_Procs_FieldZp_g.so -> p_Procs_FieldZp_g.so.0.0.0
-│   ├── p_Procs_FieldZp_g.so.0 -> p_Procs_FieldZp_g.so.0.0.0
-│   ├── p_Procs_FieldZp_g.so.0.0.0
-│   ├── p_Procs_FieldZp.la
-│   ├── p_Procs_FieldZp.so -> p_Procs_FieldZp.so.0.0.0
-│   ├── p_Procs_FieldZp.so.0 -> p_Procs_FieldZp.so.0.0.0
-│   ├── p_Procs_FieldZp.so.0.0.0
 │   ├── Singular
-│   ├── Singularg
-│   ├── solve_IP
-│   ├── toric_ideal
 │   └── TSingular
 ├── include
 │   ├── factory
@@ -70,14 +15,23 @@
 │   │   ├── libfac
 │   │   │   └── libfac.h
 │   │   └── templates
+│   │       ├── ftmpl_afactor.h
 │   │       ├── ftmpl_array.h
 │   │       ├── ftmpl_factor.h
 │   │       ├── ftmpl_list.h
 │   │       └── ftmpl_matrix.h
-│   ├── findexec
-│   │   ├── feFopen.h
-│   │   ├── feResource.h
-│   │   └── omFindExec.h
+│   ├── gfanlib
+│   │   ├── gfanlib.h
+│   │   ├── gfanlib_matrix.h
+│   │   ├── gfanlib_polyhedralfan.h
+│   │   ├── gfanlib_polymakefile.h
+│   │   ├── gfanlib_q.h
+│   │   ├── gfanlib_symmetriccomplex.h
+│   │   ├── gfanlib_symmetry.h
+│   │   ├── gfanlib_vector.h
+│   │   ├── gfanlib_zcone.h
+│   │   ├── gfanlib_zfan.h
+│   │   └── gfanlib_z.h
 │   ├── omalloc
 │   │   ├── mylimits.h
 │   │   ├── omAllocDecl.h
@@ -101,8 +55,16 @@
 │   │   ├── omStats.h
 │   │   ├── omStructs.h
 │   │   └── omTables.h
+│   ├── resources
+│   │   ├── feFopen.h
+│   │   ├── feResource.h
+│   │   ├── omFindExec.h
+│   │   └── resourcesconfig.h
 │   └── singular
 │       ├── coeffs
+│       │   ├── AE.h
+│       │   ├── AEp.h
+│       │   ├── AEQ.h
 │       │   ├── bigintmat.h
 │       │   ├── coeffs.h
 │       │   ├── Enumerator.h
@@ -114,14 +76,15 @@
 │       │   ├── mpr_complex.h
 │       │   ├── mpr_global.h
 │       │   ├── numbers.h
+│       │   ├── OPAE.h
+│       │   ├── OPAEp.h
+│       │   ├── OPAEQ.h
 │       │   ├── rintegers.h
 │       │   ├── rmodulo2m.h
 │       │   ├── rmodulon.h
 │       │   ├── shortfl.h
 │       │   └── si_gmp.h
 │       ├── kernel
-│       │   ├── bbcone.h
-│       │   ├── bbfan.h
 │       │   ├── digitech.h
 │       │   ├── eigenval.h
 │       │   ├── f5c.h
@@ -134,7 +97,6 @@
 │       │   ├── fglmgauss.h
 │       │   ├── fglm.h
 │       │   ├── fglmvec.h
-│       │   ├── gfan.h
 │       │   ├── GMPrat.h
 │       │   ├── hutil.h
 │       │   ├── ideals.h
@@ -145,9 +107,7 @@
 │       │   ├── kstdfac.h
 │       │   ├── kutil.h
 │       │   ├── linearAlgebra.h
-│       │   ├── longrat.h
 │       │   ├── mod2.h
-│       │   ├── modulop.h
 │       │   ├── multicnt.h
 │       │   ├── nc.h
 │       │   ├── npolygon.h
@@ -170,6 +130,7 @@
 │       │   ├── walkMain.h
 │       │   ├── walkProc.h
 │       │   └── walkSupport.h
+│       ├── libpolysconfig.h
 │       ├── misc
 │       │   ├── auxiliary.h
 │       │   ├── int64vec.h
@@ -217,182 +178,378 @@
 │       │   └── weight.h
 │       ├── reporter
 │       │   └── reporter.h
-│       └── Singular
-│           ├── attrib.h
-│           ├── bigintm.h
-│           ├── blackbox.h
-│           ├── Cache.h
-│           ├── CacheImplementation.h
-│           ├── cntrlc.h
-│           ├── countedref.h
-│           ├── distrib.h
-│           ├── eigenval_ip.h
-│           ├── fehelp.h
-│           ├── feOpt.h
-│           ├── feOptTab.h
-│           ├── fglm.h
-│           ├── gms.h
-│           ├── grammar.h
-│           ├── idrec.h
-│           ├── interpolation.h
-│           ├── ipconv.h
-│           ├── ipid.h
-│           ├── ipprint.h
-│           ├── ipshell.h
-│           ├── janet.h
-│           ├── libparse.h
-│           ├── libsingular.h
-│           ├── linearAlgebra_ip.h
-│           ├── links
-│           │   ├── dbm_sl.h
-│           │   ├── ndbm.h
-│           │   ├── pipeLink.h
-│           │   ├── s_buff.h
-│           │   ├── sing_dbm.h
-│           │   └── ssiLink.h
-│           ├── lists.h
-│           ├── locals.h
-│           ├── maps_ip.h
-│           ├── Minor.h
-│           ├── MinorInterface.h
-│           ├── MinorProcessor.h
-│           ├── minpoly.h
-│           ├── misc_ip.h
-│           ├── mmalloc.h
-│           ├── newstruct.h
-│           ├── omSingularConfig.h
-│           ├── pcv.h
-│           ├── pyobject_setup.h
-│           ├── run.h
-│           ├── sdb.h
-│           ├── silink.h
-│           ├── sing_win.h
-│           ├── slInit.h
-│           ├── stype.h
-│           ├── subexpr.h
-│           ├── table.h
-│           ├── tok.h
-│           └── walk.h
+│       ├── Singular
+│       │   ├── attrib.h
+│       │   ├── blackbox.h
+│       │   ├── Cache.h
+│       │   ├── CacheImplementation.h
+│       │   ├── cntrlc.h
+│       │   ├── countedref.h
+│       │   ├── distrib.h
+│       │   ├── eigenval_ip.h
+│       │   ├── fehelp.h
+│       │   ├── feOpt.h
+│       │   ├── feOptTab.h
+│       │   ├── fglm.h
+│       │   ├── gms.h
+│       │   ├── grammar.h
+│       │   ├── idrec.h
+│       │   ├── interpolation.h
+│       │   ├── ipconv.h
+│       │   ├── ipid.h
+│       │   ├── ipprint.h
+│       │   ├── ipshell.h
+│       │   ├── janet.h
+│       │   ├── libparse.h
+│       │   ├── libsingular.h
+│       │   ├── linearAlgebra_ip.h
+│       │   ├── links
+│       │   │   ├── dbm_sl.h
+│       │   │   ├── ndbm.h
+│       │   │   ├── pipeLink.h
+│       │   │   ├── s_buff.h
+│       │   │   ├── silink.h
+│       │   │   ├── simpleipc.h
+│       │   │   ├── sing_dbm.h
+│       │   │   ├── slInit.h
+│       │   │   └── ssiLink.h
+│       │   ├── lists.h
+│       │   ├── locals.h
+│       │   ├── maps_ip.h
+│       │   ├── Minor.h
+│       │   ├── MinorInterface.h
+│       │   ├── MinorProcessor.h
+│       │   ├── minpoly.h
+│       │   ├── misc_ip.h
+│       │   ├── mmalloc.h
+│       │   ├── mod_lib.h
+│       │   ├── newstruct.h
+│       │   ├── omSingularConfig.h
+│       │   ├── pcv.h
+│       │   ├── pyobject_setup.h
+│       │   ├── rlimit.h
+│       │   ├── run.h
+│       │   ├── sdb.h
+│       │   ├── sing_win.h
+│       │   ├── si_signals.h
+│       │   ├── stype.h
+│       │   ├── subexpr.h
+│       │   ├── table.h
+│       │   ├── tok.h
+│       │   └── walk.h
+│       └── singularconfig.h
 ├── lib
-│   ├── libfactory-3.1.3.so
+│   ├── libfactory-4.0.0.so
 │   ├── libfactory.a
-│   ├── libfactory_g-3.1.3.so
-│   ├── libfactory_g.a
-│   ├── libfactory_g.la
-│   ├── libfactory_g.so -> libfactory_g-3.1.3.so
 │   ├── libfactory.la
-│   ├── libfactory.so -> libfactory-3.1.3.so
-│   ├── libfindexec.a
-│   ├── libfindexec_g.a
-│   ├── libfindexec_g.la
-│   ├── libfindexec_g.so -> libfindexec_g.so.0.0.0
-│   ├── libfindexec_g.so.0 -> libfindexec_g.so.0.0.0
-│   ├── libfindexec_g.so.0.0.0
-│   ├── libfindexec.la
-│   ├── libfindexec.so -> libfindexec.so.0.0.0
-│   ├── libfindexec.so.0 -> libfindexec.so.0.0.0
-│   ├── libfindexec.so.0.0.0
+│   ├── libfactory.so -> libfactory-4.0.0.so
+│   ├── libomalloc-0.9.6.so
 │   ├── libomalloc.a
-│   ├── libomalloc_g.a
-│   ├── libomalloc_g.la
-│   ├── libomalloc_g.so -> libomalloc_g.so.0.0.0
-│   ├── libomalloc_g.so.0 -> libomalloc_g.so.0.0.0
-│   ├── libomalloc_g.so.0.0.0
 │   ├── libomalloc.la
-│   ├── libomalloc.so -> libomalloc.so.0.0.0
-│   ├── libomalloc.so.0 -> libomalloc.so.0.0.0
-│   ├── libomalloc.so.0.0.0
+│   ├── libomalloc.so -> libomalloc-0.9.6.so
+│   ├── libpolys-4.0.0.so
+│   ├── libpolys.a
+│   ├── libpolys.la
+│   ├── libpolys.so -> libpolys-4.0.0.so
+│   ├── libresources-4.0.0.so
+│   ├── libresources.a
+│   ├── libresources.la
+│   ├── libresources.so -> libresources-4.0.0.so
+│   ├── libSingular-4.0.0.so
+│   ├── libSingular.a
+│   ├── libSingular.la
+│   ├── libSingular.so -> libSingular-4.0.0.so
+│   └── pkgconfig
+│       ├── factory.pc
+│       ├── libpolys.pc
+│       ├── omalloc.pc
+│       ├── resources.pc
+│       └── Singular.pc
+├── libexec
 │   └── singular
-│       ├── libcoeffs.a
-│       ├── libcoeffs_g.a
-│       ├── libcoeffs_g.la
-│       ├── libcoeffs_g.so -> libcoeffs_g.so.0.0.0
-│       ├── libcoeffs_g.so.0 -> libcoeffs_g.so.0.0.0
-│       ├── libcoeffs_g.so.0.0.0
-│       ├── libcoeffs.la
-│       ├── libcoeffs.so -> libcoeffs.so.0.0.0
-│       ├── libcoeffs.so.0 -> libcoeffs.so.0.0.0
-│       ├── libcoeffs.so.0.0.0
-│       ├── libkernel.a
-│       ├── libkernel_g.a
-│       ├── libkernel_g.la
-│       ├── libkernel_g.so -> libkernel_g.so.0.0.0
-│       ├── libkernel_g.so.0 -> libkernel_g.so.0.0.0
-│       ├── libkernel_g.so.0.0.0
-│       ├── libkernel.la
-│       ├── libkernel.so -> libkernel.so.0.0.0
-│       ├── libkernel.so.0 -> libkernel.so.0.0.0
-│       ├── libkernel.so.0.0.0
-│       ├── libmisc.a
-│       ├── libmisc_g.a
-│       ├── libmisc_g.la
-│       ├── libmisc_g.so -> libmisc_g.so.0.0.0
-│       ├── libmisc_g.so.0 -> libmisc_g.so.0.0.0
-│       ├── libmisc_g.so.0.0.0
-│       ├── libmisc.la
-│       ├── libmisc.so -> libmisc.so.0.0.0
-│       ├── libmisc.so.0 -> libmisc.so.0.0.0
-│       ├── libmisc.so.0.0.0
-│       ├── libnumeric.a
-│       ├── libnumeric_g.a
-│       ├── libnumeric_g.la
-│       ├── libnumeric_g.so -> libnumeric_g.so.0.0.0
-│       ├── libnumeric_g.so.0 -> libnumeric_g.so.0.0.0
-│       ├── libnumeric_g.so.0.0.0
-│       ├── libnumeric.la
-│       ├── libnumeric.so -> libnumeric.so.0.0.0
-│       ├── libnumeric.so.0 -> libnumeric.so.0.0.0
-│       ├── libnumeric.so.0.0.0
-│       ├── libpolys.a
-│       ├── libpolys_g.a
-│       ├── libpolys_g.la
-│       ├── libpolys_g.so -> libpolys_g.so.0.0.0
-│       ├── libpolys_g.so.0 -> libpolys_g.so.0.0.0
-│       ├── libpolys_g.so.0.0.0
-│       ├── libpolys.la
-│       ├── libpolys.so -> libpolys.so.0.0.0
-│       ├── libpolys.so.0 -> libpolys.so.0.0.0
-│       ├── libpolys.so.0.0.0
-│       ├── libreporter.a
-│       ├── libreporter_g.a
-│       ├── libreporter_g.la
-│       ├── libreporter_g.so -> libreporter_g.so.0.0.0
-│       ├── libreporter_g.so.0 -> libreporter_g.so.0.0.0
-│       ├── libreporter_g.so.0.0.0
-│       ├── libreporter.la
-│       ├── libreporter.so -> libreporter.so.0.0.0
-│       ├── libreporter.so.0 -> libreporter.so.0.0.0
-│       ├── libreporter.so.0.0.0
-│       ├── libSingular.a
-│       ├── libSingular_g.a
-│       ├── libSingular_g.la
-│       ├── libSingular_g.so -> libSingular_g.so.0.0.0
-│       ├── libSingular_g.so.0 -> libSingular_g.so.0.0.0
-│       ├── libSingular_g.so.0.0.0
-│       ├── libSingular.la
-│       ├── libSingular.so -> libSingular.so.0.0.0
-│       ├── libSingular.so.0 -> libSingular.so.0.0.0
-│       └── libSingular.so.0.0.0
+│       └── MOD
+│           ├── change_cost
+│           ├── gen_test
+│           ├── LLL
+│           ├── p_Procs_FieldGeneral.la
+│           ├── p_Procs_FieldGeneral.so
+│           ├── p_Procs_FieldIndep.la
+│           ├── p_Procs_FieldIndep.so
+│           ├── p_Procs_FieldQ.la
+│           ├── p_Procs_FieldQ.so
+│           ├── p_Procs_FieldZp.la
+│           ├── p_Procs_FieldZp.so
+│           ├── pyobject.a
+│           ├── pyobject.la
+│           ├── pyobject.so
+│           ├── singularsurf
+│           ├── solve_IP
+│           ├── syzextra.a
+│           ├── syzextra.la
+│           ├── syzextra.so
+│           └── toric_ideal
 └── share
-    ├── emacs
-    │   ├── BUGS
-    │   ├── ChangeLog
-    │   ├── cmpl.pl
-    │   ├── COPYING
-    │   ├── ESingular.emacs21
-    │   ├── lib.pl
-    │   ├── Makefile.in
-    │   ├── NEWS
-    │   ├── singular.el
-    │   ├── singular.el.decl
-    │   └── singular.xpm
-    ├── gftables
-    │   ├── 10201
-    │   ├── ...
-    │   └── 961
+    ├── applications
+    │   ├── Singular.desktop
+    │   └── Singular-manual.desktop
+    ├── factory
+    │   └── gftables
+    │       ├── 10201
+    │       ├── 1024
+    │       ├── 10609
+    │       ├── 11449
+    │       ├── 11881
+    │       ├── 121
+    │       ├── 12167
+    │       ├── 125
+    │       ├── 12769
+    │       ├── 128
+    │       ├── 1331
+    │       ├── 1369
+    │       ├── 14641
+    │       ├── 15625
+    │       ├── 16
+    │       ├── 16129
+    │       ├── 16384
+    │       ├── 16807
+    │       ├── 1681
+    │       ├── 169
+    │       ├── 17161
+    │       ├── 1849
+    │       ├── 18769
+    │       ├── 19321
+    │       ├── 19683
+    │       ├── 2048
+    │       ├── 2187
+    │       ├── 2197
+    │       ├── 2209
+    │       ├── 22201
+    │       ├── 22801
+    │       ├── 2401
+    │       ├── 243
+    │       ├── 24389
+    │       ├── 24649
+    │       ├── 25
+    │       ├── 256
+    │       ├── 26569
+    │       ├── 27
+    │       ├── 27889
+    │       ├── 2809
+    │       ├── 28561
+    │       ├── 289
+    │       ├── 29791
+    │       ├── 29929
+    │       ├── 3125
+    │       ├── 32
+    │       ├── 32041
+    │       ├── 32761
+    │       ├── 32768
+    │       ├── 343
+    │       ├── 3481
+    │       ├── 361
+    │       ├── 36481
+    │       ├── 3721
+    │       ├── 37249
+    │       ├── 38809
+    │       ├── 39601
+    │       ├── 4
+    │       ├── 4096
+    │       ├── 44521
+    │       ├── 4489
+    │       ├── 49
+    │       ├── 4913
+    │       ├── 49729
+    │       ├── 5041
+    │       ├── 50653
+    │       ├── 512
+    │       ├── 51529
+    │       ├── 52441
+    │       ├── 529
+    │       ├── 5329
+    │       ├── 54289
+    │       ├── 57121
+    │       ├── 58081
+    │       ├── 59049
+    │       ├── 6241
+    │       ├── 625
+    │       ├── 63001
+    │       ├── 64
+    │       ├── 6561
+    │       ├── 6859
+    │       ├── 6889
+    │       ├── 729
+    │       ├── 7921
+    │       ├── 8
+    │       ├── 81
+    │       ├── 8192
+    │       ├── 841
+    │       ├── 9
+    │       ├── 9409
+    │       └── 961
+    ├── icons
+    │   └── Singular.png
+    ├── man
+    │   └── man1
+    │       ├── ESingular.1
+    │       ├── Singular.1
+    │       └── TSingular.1
     └── singular
+        ├── emacs
+        │   ├── ChangeLog
+        │   ├── cmd-cmpl.el
+        │   ├── COPYING
+        │   ├── ex-cmpl.el
+        │   ├── hlp-cmpl.el
+        │   ├── lib-cmpl.el
+        │   ├── NEWS
+        │   ├── singular.el
+        │   └── singular.xpm
         └── LIB
             ├── absfact.lib
-            ├── ........lib
+            ├── ainvar.lib
+            ├── aksaka.lib
+            ├── alexpoly.lib
+            ├── algebra.lib
+            ├── all.lib
+            ├── arcpoint.lib
+            ├── assprimeszerodim.lib
+            ├── atkins.lib
+            ├── bfun.lib
+            ├── brnoeth.lib
+            ├── central.lib
+            ├── cisimplicial.lib
+            ├── classify_aeq.lib
+            ├── classifyceq.lib
+            ├── classifyci.lib
+            ├── classify.lib
+            ├── compregb.lib
+            ├── control.lib
+            ├── crypto.lib
+            ├── curvepar.lib
+            ├── decodegb.lib
+            ├── decomp.lib
+            ├── deform.lib
+            ├── derham.lib
+            ├── divisors.lib
+            ├── dmodapp.lib
+            ├── dmod.lib
+            ├── dmodloc.lib
+            ├── dmodvar.lib
+            ├── ehv.lib
+            ├── elim.lib
+            ├── ellipticcovers.lib
+            ├── equising.lib
+            ├── ffsolve.lib
+            ├── findifs.lib
+            ├── finitediff.lib
+            ├── finvar.lib
+            ├── fpadim.lib
+            ├── freegb.lib
+            ├── general.lib
+            ├── gitfan.lib
+            ├── gkdim.lib
+            ├── gmspoly.lib
+            ├── gmssing.lib
+            ├── graphics.lib
+            ├── grobcov.lib
+            ├── groups.lib
+            ├── grwalk.lib
+            ├── help.cnf
+            ├── hnoether.lib
+            ├── homolog.lib
+            ├── hyperel.lib
+            ├── inout.lib
+            ├── integralbasis.lib
+            ├── intprog.lib
+            ├── involut.lib
+            ├── jacobson.lib
+            ├── JMBTest.lib
+            ├── JMSConst.lib
+            ├── kskernel.lib
+            ├── latex.lib
+            ├── linalg.lib
+            ├── lll.lib
+            ├── locnormal.lib
+            ├── makedbm.lib
+            ├── matrix.lib
+            ├── modnormal.lib
+            ├── modstd.lib
+            ├── mondromy.lib
+            ├── monomialideal.lib
+            ├── mprimdec.lib
+            ├── mregular.lib
+            ├── multigrading.lib
+            ├── ncalg.lib
+            ├── ncall.lib
+            ├── ncdecomp.lib
+            ├── ncfactor.lib
+            ├── nchomolog.lib
+            ├── ncpreim.lib
+            ├── nctools.lib
+            ├── noether.lib
+            ├── normaliz.lib
+            ├── normal.lib
+            ├── ntsolve.lib
+            ├── numerAlg.lib
+            ├── numerDecom.lib
+            ├── orbitparam.lib
+            ├── parallel.lib
+            ├── paraplanecurves.lib
+            ├── perron.lib
+            ├── phindex.lib
+            ├── pointid.lib
+            ├── polybori.lib
+            ├── poly.lib
+            ├── polymake.lib
+            ├── presolve.lib
+            ├── primdecint.lib
+            ├── primdec.lib
+            ├── primitiv.lib
+            ├── purityfiltration.lib
+            ├── qhmoduli.lib
+            ├── qmatrix.lib
+            ├── random.lib
+            ├── ratgb.lib
+            ├── realclassify.lib
+            ├── realizationMatroids.lib
+            ├── realrad.lib
+            ├── reesclos.lib
+            ├── resbinomial.lib
+            ├── resgraph.lib
+            ├── resjung.lib
+            ├── resolve.lib
+            ├── resources.lib
+            ├── reszeta.lib
+            ├── ringgb.lib
+            ├── ring.lib
+            ├── rinvar.lib
+            ├── rootsmr.lib
+            ├── rootsur.lib
+            ├── sagbi.lib
+            ├── schreyer.lib
+            ├── schubert.lib
+            ├── sheafcoh.lib
+            ├── signcond.lib
+            ├── sing4ti2.lib
+            ├── sing.lib
+            ├── solve.lib
+            ├── spcurve.lib
+            ├── spectrum.lib
+            ├── standard.lib
+            ├── stratify.lib
+            ├── surfacesignature.lib
+            ├── surfex.lib
+            ├── surf.lib
+            ├── symodstd.lib
+            ├── tasks.lib
+            ├── teachstd.lib
+            ├── template.lib
+            ├── toric.lib
+            ├── triang.lib
+            ├── tropical.lib
+            ├── tst.lib
+            ├── weierstr.lib
             └── zeroset.lib
 ```
+
+37 directories, 513 files
