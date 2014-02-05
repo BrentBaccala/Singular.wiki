@@ -22,7 +22,9 @@ These sub-packages are to be placed instead of `...` under `libSingular/kernel` 
   * one-by-one
   * keep Singular functional all the time
   * simplest (most independent) first
-1. the left-overs (`kernelUtils`) should not contain significant mathematical parts (at the end)
+1. the left-overs (`kernelUtils`) should not contain significant mathematical parts (at the end):
+  * polys.{h,cc} (with `ring currRing`)
+  * ...???
 
 ## Current Singular4 package/library inclusion/usage diagram:
 ![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/files/S4.png)
