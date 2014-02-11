@@ -41,7 +41,7 @@ Note that no dynamic modules will be built and installed!
 1. `make install` (or `make -jN install`, where N as above), and _yes_ it should really be `install`!
 1. everything will be put to the newly created directory "$Architecture-$OS/" (e.g. x86_64-Linux, ix86-Linux etc.)
 
-# Coverage testing with `lcov` (thanks to Jakob Kroeger)
+# Coverage testing with `lcov` (thanks to Jakob Kroeker)
 
 1. make sure that `gcov` is present and install a recent lcov (>= 1.10) 
 1. configure and build `Spielwiese` (IN SOURCE TREE!) together with the following FLAGS:
