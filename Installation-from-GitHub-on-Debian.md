@@ -53,7 +53,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
-   * `git clone git://github.com/wbhart/flint2.git flint2`
+   * `git clone https://github.com/wbhart/flint2.git flint2`
    * `cd flint2`
 
   Compile Flint and install into the folder tmp in your home directory
