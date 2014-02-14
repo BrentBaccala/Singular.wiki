@@ -62,10 +62,10 @@ If you have written a Singular library and would like this to become part of Sin
        1.  Create a test file: 
 
            It will usually go into `Sources/Tst/Short`. The filename extension is `tst`. It should have the following shape:
-           * LIB "tst.lib";
-           * tst_init();
+           * `LIB "tst.lib";`
+           * `tst_init();`
            * Put your test commands here. They should reflect the complete functionality of your function. Do not forget boundary cases.
-           * tst_status(1);$
+           * `tst_status(1);$`
 
        2. Create the reference output:
            * Be sure that the commands in your test file return the correct results.
