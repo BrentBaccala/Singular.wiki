@@ -6,7 +6,29 @@ If you have written a Singular library and would like this to become part of Sin
 
 2. Create an account on [GitHub](https://github.com/), if you do not already have one, and log in.
 
-3. Go to [https://github.com/Singular/Sources](https://github.com/Singular/Sources) and create a fork of Singular by clicking the fork button.
+3. Go to [https://github.com/Singular/Sources](https://github.com/Singular/Sources) and create a fork of Singular by clicking the fork button. If you only want to contribute a library the steps 1.a. (install git) and 2. (clone Singular) are sufficient.
 
-4. In your local installation of Singular (created in Step 1, we assume that you used the paths described there) do the following:
-   * `cd`
+4. Link your local installation of Singular (created in Step 1, we assume that you used the paths described there) to your personal fork of Singular on GitHub:
+
+   a. Go to the directory where you cloned Singular:
+      * `cd`
+      * `cd git\Singular4\Sources`
+
+   b. Add your personal fork of Singular as a repository:
+      * `git remote add `
+      * `git remote add myorigin https://github.com/yourgitusername/Sources.git`
+        where you replace `yourgitusername` by your git user name.
+
+5. Update your local repository:
+
+   This step you may want to do every time before you do any changes in your local repository.
+   
+   `git pull --rebase origin spielwiese`
+
+6. Update you git repository:
+
+   This step you may want to do every regularily to have a backup of your work.
+
+   `git push myorigin spielwiese`
+
+7. Do you changes or additions in the directory `Sources`. New libaries, for example, go into the directory `Sources\Singular\LIB`.
