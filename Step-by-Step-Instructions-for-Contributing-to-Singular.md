@@ -19,9 +19,9 @@ If you have written a Singular library and would like this to become part of Sin
         where you replace `yourgitusername` by your git user name.
 
 5. Update your local repository:
-
-   This step you may want to do every time before you do changes in your local repository.   
    * `git pull --rebase origin spielwiese`
+
+     This step you may want to do every time before you do changes in your local repository.   
 
 6. Update your personal github repository:
    * `git push myorigin spielwiese`
