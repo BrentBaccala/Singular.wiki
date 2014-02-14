@@ -59,16 +59,16 @@ If you have written a Singular library and would like this to become part of Sin
 
     b. If you have added a new function you should also add a new test.
        
-       1. Install uuencode, for example in Debian you do
-          * `sudo apt-get install uuencode`
-
-       2.  Create a test file: 
+       1.  Create a test file: 
 
            It will usually go into `Sources/Tst/Short`. The filename extension is `tst`. It should have the following shape:
            * `LIB "tst.lib";`
            * `tst_init();`
            * Put your test commands here. They should reflect the complete functionality of your function. Do not forget boundary cases.
            * `tst_status(1);$`
+
+       2. Install uuencode, for example in Debian you do
+          * `sudo apt-get install uuencode`
 
        3. Create the reference output:
            * Be sure that the commands in your test file return the correct results.
@@ -81,7 +81,7 @@ If you have written a Singular library and would like this to become part of Sin
            It will create two files `nameoftestfile.res.gz.uu` containing the output of your test commands in compressed form and `nameoftestfile.stat` with statistics. You should commit (see step 8) these two files and your test file.
 
     c. Run the test file and check for errors:
-       * `regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile` where `nameoftestfile` is the name of the your new test file.
+       * `regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the your new test file.
 
     If you did more serious changes in the system, you can run all test on our continuous integration server. You will need an account there. Please contact us if you want to do that.
 
