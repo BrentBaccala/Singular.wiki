@@ -2,7 +2,7 @@ We describe the basic steps necessary to take part in the development of Singula
 
 If you have written a Singular library and would like this to become part of Singular you can of course also email it to any member of the Singular team. However we encourage you to use the procedure described below, since this makes adding and reviewing future changes to your library much more easy.
 
-1. Follow the [the instructions to download and compile Singular from the latest sources in GitHub](Step by Step Installation Instructions for Singular#Compile from the latest sources in GitHub). If you only want to contribute a library the steps 1.a. (install git) and 2. (clone Singular) are sufficient.
+1. Follow [the instructions to download and compile Singular from the latest sources in GitHub](Step by Step Installation Instructions for Singular#Compile from the latest sources in GitHub). If you only want to contribute a library the steps 1.a. (install git) and 2. (clone Singular) are sufficient.
 
 2. Create an account on [GitHub](https://github.com/), if you do not already have one, and log in.
 
@@ -28,7 +28,7 @@ If you have written a Singular library and would like this to become part of Sin
 
 7. Do your changes or additions in the directory `Sources`. New libaries, for example, go into the directory `Sources/Singular/LIB`.
 
-8. Commit you changes locally (do this separately for unrelated changes):
+8. Commit your changes locally (do this separately for changes which are not related):
 
    a. View your changes:
       * `git status -uno`
@@ -74,7 +74,7 @@ If you have written a Singular library and would like this to become part of Sin
            * Be sure that the commands in your test file return the correct results.
            * `cd`
            * `cd git/Sources/Singular4/Tst`
-           * `regress.cmd -s $HOME/Singular4/bin/Singular -g Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the your new test file.
+           * `regress.cmd -s $HOME/Singular4/bin/Singular -g Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the your new test file. The first path specifies the Singular binary used to execute your code.
 
            This you only do once, unless the behaviour of your function has changed.
 
