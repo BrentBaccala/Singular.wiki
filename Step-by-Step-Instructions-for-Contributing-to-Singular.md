@@ -9,9 +9,11 @@ If you have written a Singular library and would like this to become part of Sin
 3. Go to [https://github.com/Singular/Sources](https://github.com/Singular/Sources) and create a fork of Singular by clicking the fork button. If you only want to contribute a library the steps 1.a. (install git) and 2. (clone Singular) are sufficient.
 
 4. Link your local installation of Singular (created in Step 1, we assume that you used the paths described there) to your personal fork of Singular on GitHub:
+
    a. Go to the directory where you cloned Singular:
       * `cd`
       * `cd git/Singular4/Sources`
+
    b. Add your personal fork of Singular as a repository:
       * `git remote add myorigin https://github.com/yourgitusername/Sources.git`
         where you replace `yourgitusername` by your git user name.
@@ -20,25 +22,30 @@ If you have written a Singular library and would like this to become part of Sin
    This step you may want to do every time before you do changes in your local repository.   
    * `git pull --rebase origin spielwiese`
 
-6. Update your github repository:
+6. Update your personal github repository:
    * `git push myorigin spielwiese`
 
 7. Do your changes or additions in the directory `Sources`. New libaries, for example, go into the directory `Sources/Singular/LIB`.
 
 8. Commit you changes locally (do this separately for unrelated changes):
+
    a. View your changes:
       * `git status -uno`
+
    b. Add your changes to git:
       * `git add directory/filename` if you changed or added the file `directory/filename`
 
    c. Commit your changes:
       * `git commit -m "yourmessage"` where `yourmessage` describes your changes.
 
-9. Upload your changes to your github repository:
+9. Upload your changes to your personal github repository:
+
    a. Update your local repository:
       * `git pull --rebase origin spielwiese`
 
         If your local repository has changes which conflict with changes by another person, you will have to merge the changes. Please refer to a git howto, if this happens.
+
+   b. Upload your changes:
       * `git push myorigin spielwiese`
 
         This step you may want to do regularily to have a backup of your work. Note that this only uploads changes which have been committed in step 8.
