@@ -12,7 +12,7 @@ If you have written a Singular library and would like this to become part of Sin
 
    a. Go to the directory where you cloned Singular:
       * `cd`
-      * `cd git\Singular4\Sources`
+      * `cd git/Singular4/Sources`
 
    b. Add your personal fork of Singular as a repository:
       * `git remote add myorigin https://github.com/yourgitusername/Sources.git`
@@ -22,13 +22,41 @@ If you have written a Singular library and would like this to become part of Sin
 
    This step you may want to do every time before you do changes in your local repository.
    
-   `git pull --rebase origin spielwiese`
+   * `git pull --rebase origin spielwiese`
 
-6. Update you git repository:
+6. Update your github repository:
 
-   This step you may want to do every regularily to have a backup of your work.
+   * `git push myorigin spielwiese`
 
-   `git push myorigin spielwiese`
+7. Do your changes or additions in the directory `Sources`. New libaries, for example, go into the directory `Sources/Singular/LIB`.
 
-7. Do you changes or additions in the directory `Sources`. New libaries, for example, go into the directory `Sources\Singular\LIB`.
-http://www.singular.uni-kl.de/index.php/new-libraries.html
+8. Commit you changes locally (do this separately for unrelated changes):
+
+   a. View your changes:
+      * `git status -uno`
+
+   a. Add your changes to git:
+      * `git add directory/filename` if you changed or added the file `directory/filename`
+
+   b. Commit your changes:
+      * `git commit -m "yourmessage"` where `yourmessage` describes your changes.
+
+9. Upload your changes to your github repository:
+
+   a. Update your local repository:
+      * `git pull --rebase origin spielwiese`
+    
+        If your local repository has changes which conflict with changes by another person, you will have to merge the changes. Please refer to a git howto, if this happens.
+
+      * `git push myorigin spielwiese`
+
+        This step you may want to do regularily to have a backup of your work. Note that this only uploads changes which have been committed in step 8.
+
+10. Create a pull request to ask for transfer of your changes to the main Singular repository:
+
+    * log into GitHub
+    * click on you username
+    * click on `Sources` in the lefthand list (popular repositories)
+    * click on `compare` in the header of the list of files to see your changes.
+    * click `Create pull request` to open a pull request. Write a message which describes your changes and click `Send pull request` to finish.
+    * some people may start discussing with you about your changes. In this case you should be notified via email. You will also receive an email when your changes have been merged into the main Singular repository.
