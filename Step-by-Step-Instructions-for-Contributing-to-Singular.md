@@ -53,7 +53,26 @@ If you have written a Singular library and would like this to become part of Sin
 
 10. Test your changes:
 
-    Every functionality should be covered by a test file. If you do changes to existing functions then you possibly can find the corresponding test files by `git grep nameofcommand` where `nameofcommand` is the name of the command you changed. If you have added a new function you should also add a new test. It will usually go into `Sources/Tst/Short`. Test files usually look as follows:
+    Every functionality should be covered by a test file. 
+
+    a. If you do changes to existing functions then you possibly can find the corresponding test files by `git grep nameofcommand` where `nameofcommand` is the name of the command you changed. They will be in the directory `Sources/Tst`. 
+
+    b. If you have added a new function you should also add a new test.
+
+       i.  Create a test file of the following form. It will usually go into `Sources/Tst/Short`. 
+           *
+           *
+
+       ii. Create the reference output:
+           * Be sure that the commands in your test file return the correct results.
+           * `cd`
+           * `cd git/Sources/Singular4/Tst`
+           * `regress.cmd -s $HOME/Singular4/bin/Singular -g Short/nameoftestfile` where `nameoftestfile` is the name of the your new test file.
+
+           This you only do once, unless the behaviour of your function has changed.
+
+    c. Run the test file and check for errors:
+       * regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile` where `nameoftestfile` is the name of the your new test file.
 
     If you did more serious changes in the system, you can run all test on our continuous integration server. You will need an account there. Please contact us if you want to do that.
 
