@@ -59,7 +59,9 @@ If you have written a Singular library and would like this to become part of Sin
 
     b. If you have added a new function you should also add a new test.
 
-       1.  Create a test file of the following form. It will usually go into `Sources/Tst/Short`. 
+       1.  Create a test file: 
+
+           It will usually go into `Sources/Tst/Short`. The filename extension is `tst`. It should have the following shape:
            * LIB "tst.lib";
            * tst_init();
            * Put your test commands here. They should reflect the complete functionality of your function. Do not forget boundary cases.
@@ -69,7 +71,7 @@ If you have written a Singular library and would like this to become part of Sin
            * Be sure that the commands in your test file return the correct results.
            * `cd`
            * `cd git/Sources/Singular4/Tst`
-           * `regress.cmd -s $HOME/Singular4/bin/Singular -g Short/nameoftestfile` where `nameoftestfile` is the name of the your new test file.
+           * `regress.cmd -s $HOME/Singular4/bin/Singular -g Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the your new test file.
 
            This you only do once, unless the behaviour of your function has changed.
 
