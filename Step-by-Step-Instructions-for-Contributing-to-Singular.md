@@ -59,11 +59,11 @@ If you have written a Singular library and would like this to become part of Sin
 
     b. If you have added a new function you should also add a new test.
 
-       i.  Create a test file of the following form. It will usually go into `Sources/Tst/Short`. 
-           *
-           *
+       1.  Create a test file of the following form. It will usually go into `Sources/Tst/Short`. 
+           * A
+           * B
 
-       ii. Create the reference output:
+       2. Create the reference output:
            * Be sure that the commands in your test file return the correct results.
            * `cd`
            * `cd git/Sources/Singular4/Tst`
