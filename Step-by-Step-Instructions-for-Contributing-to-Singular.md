@@ -58,8 +58,11 @@ If you have written a Singular library and would like this to become part of Sin
     a. If you do changes to existing functions then you possibly can find the corresponding test files by `git grep nameofcommand` where `nameofcommand` is the name of the command you changed. They will be in the directory `Sources/Tst`. 
 
     b. If you have added a new function you should also add a new test.
+       
+       1. Install uuencode, for example in Debian you do
+          * `sudo apt-get install uuencode`
 
-       1.  Create a test file: 
+       2.  Create a test file: 
 
            It will usually go into `Sources/Tst/Short`. The filename extension is `tst`. It should have the following shape:
            * `LIB "tst.lib";`
@@ -67,7 +70,7 @@ If you have written a Singular library and would like this to become part of Sin
            * Put your test commands here. They should reflect the complete functionality of your function. Do not forget boundary cases.
            * `tst_status(1);$`
 
-       2. Create the reference output:
+       3. Create the reference output:
            * Be sure that the commands in your test file return the correct results.
            * `cd`
            * `cd git/Sources/Singular4/Tst`
