@@ -81,7 +81,7 @@ If you have written a Singular library and would like this to become part of Sin
            It will create two files `nameoftestfile.res.gz.uu` containing the output of your test commands in compressed form and `nameoftestfile.stat` with statistics. You should commit (see step 8) these two files and your test file.
 
     c. Run the test file and check for errors:
-       * `regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the your new test file.
+       * `regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the test file.
 
     If you did more serious changes in the system, you can run all tests on our continuous integration server. You will need an account there. Please contact us if you want to do that.
 
