@@ -1,0 +1,1 @@
+We describe the basic steps necessary to take part in the development of Singular:
