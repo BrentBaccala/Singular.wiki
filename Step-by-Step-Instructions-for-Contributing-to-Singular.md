@@ -51,7 +51,13 @@ If you have written a Singular library and would like this to become part of Sin
 
         This step you may want to do regularily to have a backup of your work. Note that this only uploads changes which have been committed in step 8.
 
-10. Create a pull request to ask for transfer of your changes to the main Singular repository:
+10. Test your changes:
+
+    Every functionality should be covered by a test file. If you do changes to existing functions then you possibly can find the corresponding test files by `git grep nameofcommand` where `nameofcommand` is the name of the command you changed. If you have added a new function you should also add a new test. It will usually go into `Sources/Tst/Short`. Test files usually look as follows:
+
+    If you did more serious changes in the system, you can run all test on our continuous integration server. You will need an account there. Please contact us if you want to do that.
+
+11. Create a pull request to ask for transfer of your changes to the main Singular repository:
     * log into GitHub
     * click on you username
     * click on `Sources` in the lefthand list (popular repositories)
