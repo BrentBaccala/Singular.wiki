@@ -75,6 +75,8 @@ If you have written a Singular library and would like this to become part of Sin
 
            This you only do once, unless the behaviour of your function has changed.
 
+           It will create two files `nameoftestfile.res.gz.uu` containing the output of your test commands in compressed form and `nameoftestfile.stat` with statistics. You should commit (see step 8) these two files and your test file.
+
     c. Run the test file and check for errors:
        * `regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile` where `nameoftestfile` is the name of the your new test file.
 
