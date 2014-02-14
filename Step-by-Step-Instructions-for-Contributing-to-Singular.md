@@ -1,4 +1,4 @@
-We describe the basic steps necessary to take part in the development of Singular. This applies both to contributions of Singular libraries and changes to the Source code of Singular itself. 
+We describe the basic steps necessary to take part in the development of Singular. This applies both to contributions of [libraries](http://www.singular.uni-kl.de/index.php/new-libraries.html) (written in the Singular language) and changes to the C Source code of Singular itself. 
 
 If you have written a Singular library and would like this to become part of Singular you can of course also email it to any member of the Singular team. However we encourage you to use the procedure described below, since this makes adding and reviewing future changes to your library much more easy.
 
@@ -15,13 +15,12 @@ If you have written a Singular library and would like this to become part of Sin
       * `cd git\Singular4\Sources`
 
    b. Add your personal fork of Singular as a repository:
-      * `git remote add `
       * `git remote add myorigin https://github.com/yourgitusername/Sources.git`
         where you replace `yourgitusername` by your git user name.
 
 5. Update your local repository:
 
-   This step you may want to do every time before you do any changes in your local repository.
+   This step you may want to do every time before you do changes in your local repository.
    
    `git pull --rebase origin spielwiese`
 
@@ -32,3 +31,4 @@ If you have written a Singular library and would like this to become part of Sin
    `git push myorigin spielwiese`
 
 7. Do you changes or additions in the directory `Sources`. New libaries, for example, go into the directory `Sources\Singular\LIB`.
+http://www.singular.uni-kl.de/index.php/new-libraries.html
