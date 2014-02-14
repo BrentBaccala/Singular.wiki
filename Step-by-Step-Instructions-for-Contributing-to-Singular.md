@@ -91,4 +91,4 @@ If you have written a Singular library and would like this to become part of Sin
     * click on `Sources` in the lefthand list (popular repositories)
     * click on `compare` in the header of the list of files to see your changes.
     * click `Create pull request` to open a pull request. Write a message which describes your changes and click `Send pull request` to finish.
-    * some people may start discussing with you about your changes. In this case you should be notified via email. You will also receive an email when your changes have been merged into the main Singular repository.
+    * some people may start discussing with you in the instant messaging system of github about your changes. In this case you should be notified via email. You will also receive an email when your changes have been merged into the main Singular repository.
