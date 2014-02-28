@@ -1,6 +1,6 @@
 # Further separation of sub-packages within *kernel* 
 
-Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 2 commits:
+Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 3 commits:
  1. separate sources:
    1. create a new directory (e.g. [/kernel/somepackage](https://github.com/Singular/Sources/tree/spielwiese/kernel/sample)) in kernel for your sub-package
    1. move the necessary *sources* there with ```git mv``` (NOTE: please don't change them!)
@@ -16,7 +16,7 @@ Note: use *sample* subpackage as an example for new kernel subpackages. It is re
    1. update ```libsomepackage_la_include_HEADERS``` and ```libsomepackage_la_includedir```
    1. commit
    1. adapt all the includes (e.g. change ```#include <kernel/someheader.h>``` to ```#include <kernel/somepackage/someheader.h>``` in [/kernel/*](https://github.com/Singular/Sources/tree/spielwiese/kernel), [/Singular/*.{c,cc,h}](https://github.com/Singular/Sources/tree/spielwiese/Singular) and [/dyn_modules/*/*.{cc,h}](https://github.com/Singular/Sources/tree/spielwiese/dyn_modules) 
-
+   1. commit and test it on TC
 
 Possible sub-packages (higher level mathematical algorithms): 
 
