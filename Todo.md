@@ -10,8 +10,8 @@ Possible sub-packages (higher level mathematical algorithms):
     * {hdegree,hilb}.cc 
     * hutil.{cc,h}
  * *linear algebra*: 
-    * eigenval.{h,cc}, linearAlgebra.{cc,h}, ```Singular/eigenval_ip.{h,cc}```
-    * ```Singular/{Minor,MinorInterface,MinorProcessor,linearAlgebra_ip}.{h,cc}``` (??)
+    * eigenval.{h,cc}, linearAlgebra.{cc,h}
+    * ```Singular/{Minor,MinorInterface,MinorProcessor}.{h,cc}``` (??)
  * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
  * *FGLM*: fglmcomb.cc  fglmgauss.cc  fglmgauss.h  fglm.h  fglmhom.cc  fglmvec.cc  fglmvec.h  fglmzero.cc
  * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`):
@@ -26,20 +26,21 @@ Possible sub-packages (higher level mathematical algorithms):
     * units.{cc,h} (??)
     * Singular/janet.{cc,h}
  * *maps*: fast_maps.{cc,h}
- * misc -- candidates for ```kernelUtils``` (TODO): 
+ * misc -- candidates for ```kernelUtils``` or to be moved into Singular (TODO!): 
     * {digitech,fast_mult,ideals}.{cc,h}
     * misc.cc, timer.{cc,h}
     * polys.{cc,h}, tmult.cc
     * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
-    * for Windows: htmlhelp.{h,lib}, ```Singular/sing_win.cc```
+    * for Windows: htmlhelp.{h,lib} (?!)
     * preimage.{h,cc} (high level algorithm)    
     * mod2.h, structs.h (?!)
-    * ```Singular/fehelp.cc``` (?)
-    * ```Singular/links: ndbm.{cc,h}, sing_dbm.cc``` (???)
  * ~~*numeric*~~ (O: done -- to be used as an example)
     *  `mpr_{base,inout,numeric}.{cc,h}`
 
-TODO: Find parts of Singular which should be moved to kernel: e.g. Cache.h  CacheImplementation.h, Minor*, linearAlgebra_ip.*, janet.*, interpolation.*, fe*, eigenval_ip.* 
+TODO: Find parts of Singular which should be moved to kernel: e.g.
+  * Cache.h,CacheImplementation.h, Minor*, 
+  * janet.*, 
+  * interpolation.*,  
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
