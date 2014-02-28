@@ -44,7 +44,7 @@ Possible sub-packages (higher level mathematical algorithms):
     * units.{cc,h} (??)
     * Singular/janet.{cc,h}
  * *maps*: fast_maps.{cc,h}
- * misc -- candidates for ```kernelUtils``` or to be moved into Singular (TODO!): 
+ * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
     * {digitech,fast_mult,ideals}.{cc,h}
     * misc.cc, timer.{cc,h}
     * polys.{cc,h}, tmult.cc
