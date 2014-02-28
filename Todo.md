@@ -2,7 +2,7 @@
 
 Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 2 commits:
  1. separate sources:
-   1. create a new directory (e.g. ```/kernel/somepackage```) in kernel for your sub-package
+   1. create a new directory (e.g. [/kernel/somepackage](https://github.com/Singular/Sources/tree/spielwiese/kernel/sample)) in kernel for your sub-package
    1. move the necessary *sources* there with ```git mv``` (NOTE: please don't change them!)
    1. update ```SOURCES``` in [/kernel/Makefile.am](https://github.com/Singular/Sources/blob/spielwiese/kernel/Makefile.am) (i.e. remove moved sources from the list)
    1. copy [/kernel/sample/Makefile.am](https://github.com/Singular/Sources/blob/spielwiese/kernel/sample/Makefile.am) and adapt it:
