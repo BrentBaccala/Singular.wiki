@@ -25,7 +25,7 @@ Possible sub-packages (higher level mathematical algorithms):
     * tgb.cc  tgbgauss.cc  tgbgauss.h  tgb.h  tgb_internal.h
     * units.{cc,h} (??)
  * *maps*: fast_maps.{cc,h}
- * misc (TODO): 
+ * misc -- candidates for ```kernelUtils``` (TODO): 
     * {digitech,fast_mult,ideals}.{cc,h}
     * misc.cc, timer.{cc,h}
     * polys.{cc,h}, tmult.cc
@@ -35,7 +35,8 @@ Possible sub-packages (higher level mathematical algorithms):
     * mod2.h, structs.h (?!)
     * ```Singular/fehelp.cc``` (?)
     * ```Singular/links: ndbm.{cc,h}, sing_dbm.cc``` (???)
- * ~~*numeric* (`mpr_{base,inout,numeric}.{cc,h}`)~~ (O: done)
+ * ~~*numeric*~~ (O: done -- to be used as an example)
+    *  `mpr_{base,inout,numeric}.{cc,h}`
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
