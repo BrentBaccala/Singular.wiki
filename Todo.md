@@ -1,5 +1,24 @@
 # Further separation of sub-packages within *kernel* 
 
+Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 2 commits:
+ 1. separate sources:
+   1. create a new directory (e.g. ```/kernel/somepackage```) in kernel for your sub-package
+   1. move the necessary *sources* there with ````git mv``` (NOTE: please don't change them!)
+   1. update ```SOURCES``` in ```/kernel/Makefile.am``` (i.e. remove moved sources from the list)
+   1. copy ```/kernel/sample/Makefile.am``` and adapt it:
+     * replace *sample* with your sub-package name (e.g. _libsample_ with _libsomepackage_)
+     * update ```libsomepackage_la_SOURCES``` list
+   1. change ```/configure.ac``` and ```/kernel/Makefile.am``` similar to [SAMPLE](https://github.com/Singular/Sources/commit/3074ad70db777694b401b1cd3980f74301b0339d) (NOTE: use your sub-package name *somepackage* instead of *sample*)
+   1. commit and test it on TC
+ 1. separate headers
+   1. move the necessary *headers* to your sub-package directory with ```git mv``` (NOTE: please don't change them!)
+   1. update ```KERNELHEADERS``` in ```/kernel/Makefile.am``` (i.e. remove moved headers from the list)
+   1. update ```libsomepackage_la_include_HEADERS``` and ```libsomepackage_la_includedir```
+   1. commit
+   1. adapt all the includes (e.g. change ```#include <kernel/someheader.h>``` to ```#include <kernel/somepackage/someheader.h>``` in ```/kernel```, ```/Singular``` and ```/dyn_modules``` 
+
+
+
 Possible sub-packages (higher level mathematical algorithms): 
 
  * *spectrum* with `semic`, `splist`: 
@@ -36,23 +55,6 @@ Possible sub-packages (higher level mathematical algorithms):
     * mod2.h, structs.h (?!)
  * ~~*numeric*~~ (O: done)
     *  `mpr_{base,inout,numeric}.{cc,h}`
-
-Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 2 commits:
- 1. separate sources:
-   1. create a new directory (e.g. ```/kernel/somepackage```) in kernel for your sub-package
-   1. move the necessary *sources* there with ````git mv``` (NOTE: please don't change them!)
-   1. update ```SOURCES``` in ```/kernel/Makefile.am``` (i.e. remove moved sources from the list)
-   1. copy ```/kernel/sample/Makefile.am``` and adapt it:
-     * replace *sample* with your sub-package name (e.g. _libsample_ with _libsomepackage_)
-     * update ```libsomepackage_la_SOURCES``` list
-   1. change ```/configure.ac``` and ```/kernel/Makefile.am``` similar to [SAMPLE](https://github.com/Singular/Sources/commit/3074ad70db777694b401b1cd3980f74301b0339d) (NOTE: use your sub-package name *somepackage* instead of *sample*)
-   1. commit and test it on TC
- 1. separate headers
-   1. move the necessary *headers* to your sub-package directory with ```git mv``` (NOTE: please don't change them!)
-   1. update ```KERNELHEADERS``` in ```/kernel/Makefile.am``` (i.e. remove moved headers from the list)
-   1. update ```libsomepackage_la_include_HEADERS``` and ```libsomepackage_la_includedir```
-   1. commit
-   1. adapt all the includes (e.g. change ```#include <kernel/someheader.h>``` to ```#include <kernel/somepackage/someheader.h>``` in ```/kernel```, ```/Singular``` and ```/dyn_modules``` 
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
