@@ -37,7 +37,19 @@ Possible sub-packages (higher level mathematical algorithms):
  * ~~*numeric*~~ (O: done)
     *  `mpr_{base,inout,numeric}.{cc,h}`
 
-Note: use *sample* subpackage (3074ad70db777694b401b1cd3980f74301b0339d) as an example for new kernel subpackages.
+Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 2 commits:
+ 1. separate sources:
+   1. create a new subdirectory
+   1. move the necessary *sources* there with `git mv` (NOTE: please don't change them!)
+   1. update *SOURCES* in ```kernel/Makefile.am```
+   1. copy ```/kernel/sample/Makefile.am``` and adapt *SOURCES* and replace *sample* with your sub-package name
+   1. change ```/configure.ac``` and ```/kernel/Makefile.am``` similar to [3074ad70db777694b401b1cd3980f74301b0339d](https://github.com/Singular/Sources/commit/3074ad70db777694b401b1cd3980f74301b0339d)) (use your sub-package name)
+   1. commit and test it on TC
+ 1. separate headers
+   1. move the necessary *headers* there with ```git mv``` (NOTE: please don't change them!)
+   1. update *HEADERS* in ```kernel/Makefile.am```
+   1. commit
+   1. adapt all the includes (e.g. change ```#include <kernel/someheader.h>``` to ```#include <kernel/somepackage/someheader.h>``` in ```/kernel```, ```/Singular``` and ```/dynmodules``` 
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
