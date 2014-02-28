@@ -3,14 +3,14 @@
 Possible sub-packages (higher level mathematical algorithms): 
 
  * *spectrum* with `semic`, `splist`: 
-    * {semic, spectrum,splist}.{cc,h}, 
+    * {semic,spectrum,splist}.{cc,h}, 
     * GMPrat.cc (due to```HAVE_SPECTRUM```), KMatrix.h, 
     * {npolygon,multicnt}.{h,cc}
  * *combinatorics* with `hilb`, `vdim`: 
     * {hdegree,hilb}.cc 
     * hutil.{cc,h}
  * *linear algebra*: 
-    * eigenval.{h,cc}, linearAlgebra.{cc,h}
+    * eigenval.{h,cc}, linearAlgebra.{cc,h}, ```Singular/eigenval_ip.{h,cc}```
     * ```Singular/{Minor,MinorInterface,MinorProcessor,linearAlgebra_ip}.{h,cc}``` (??)
  * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
  * *FGLM*: fglmcomb.cc  fglmgauss.cc  fglmgauss.h  fglm.h  fglmhom.cc  fglmvec.cc  fglmvec.h  fglmzero.cc
@@ -24,6 +24,7 @@ Possible sub-packages (higher level mathematical algorithms):
     * syz0.cc  syz1.cc  syz2.cc  syz3.cc  syz.cc  syz.h
     * tgb.cc  tgbgauss.cc  tgbgauss.h  tgb.h  tgb_internal.h
     * units.{cc,h} (??)
+    * Singular/janet.{cc,h}
  * *maps*: fast_maps.{cc,h}
  * misc -- candidates for ```kernelUtils``` (TODO): 
     * {digitech,fast_mult,ideals}.{cc,h}
@@ -37,6 +38,8 @@ Possible sub-packages (higher level mathematical algorithms):
     * ```Singular/links: ndbm.{cc,h}, sing_dbm.cc``` (???)
  * ~~*numeric*~~ (O: done -- to be used as an example)
     *  `mpr_{base,inout,numeric}.{cc,h}`
+
+TODO: Find parts of Singular which should be moved to kernel: e.g. Cache.h  CacheImplementation.h, Minor*, linearAlgebra_ip.*, janet.*, interpolation.*, fe*, eigenval_ip.* 
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
