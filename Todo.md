@@ -37,13 +37,14 @@ Possible sub-packages (higher level mathematical algorithms):
  * ~~*numeric*~~ (O: done -- to be used as an example)
     *  `mpr_{base,inout,numeric}.{cc,h}`
 
+These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
+[diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
+
 TODO: Find parts of Singular which should be moved to kernel: e.g.
   * Cache.h,CacheImplementation.h, Minor*, 
   * janet.*, 
   * interpolation.*,  
 
-These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
-[diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
 
 ### Plan/TODOs: 
 
