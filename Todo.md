@@ -5,7 +5,7 @@ Note: use *sample* subpackage as an example for new kernel subpackages. It is re
    1. create a new directory (e.g. ```/kernel/somepackage```) in kernel for your sub-package
    1. move the necessary *sources* there with ```git mv``` (NOTE: please don't change them!)
    1. update ```SOURCES``` in ```/kernel/Makefile.am``` (i.e. remove moved sources from the list)
-   1. copy ```/kernel/sample/Makefile.am``` and adapt it:
+   1. copy [/kernel/sample/Makefile.am](https://github.com/Singular/Sources/blob/spielwiese/kernel/sample/Makefile.am) and adapt it:
      * replace *sample* with your sub-package name (e.g. _libsample_ with _libsomepackage_)
      * update ```libsomepackage_la_SOURCES``` list
    1. change ```/configure.ac``` and ```/kernel/Makefile.am``` similar to [SAMPLE](https://github.com/Singular/Sources/commit/3074ad70db777694b401b1cd3980f74301b0339d) (NOTE: use your sub-package name *somepackage* instead of *sample*)
