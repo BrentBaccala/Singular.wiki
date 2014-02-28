@@ -2,14 +2,40 @@
 
 Possible sub-packages (higher level mathematical algorithms): 
 
- * *numeric* (`mpr_{base,inout,numeric}.{cc,h}`) done 
- * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`) 
- * *combinatorics* with `hilb`, `vdim` (+Newton-polygon?)
- * *spectrum* with `semic`, `splist`
- * *linear algebra* with eigenval, Minor 
- * Groebner *walks*
- * *FGLM*
- * *maps*
+ * *spectrum* with `semic`, `splist`: 
+    * {semic, spectrum,splist}.{cc,h}, 
+    * GMPrat.cc (due to```HAVE_SPECTRUM```), KMatrix.h, 
+    * {npolygon,multicnt}.{h,cc}
+ * *combinatorics* with `hilb`, `vdim`: 
+    * {hdegree,hilb}.cc 
+    * hutil.{cc,h}
+ * *linear algebra*: 
+    * eigenval.{h,cc}, linearAlgebra.{cc,h}
+    * ```Singular/{Minor,MinorInterface,MinorProcessor,linearAlgebra_ip}.{h,cc}``` (??)
+ * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
+ * *FGLM*: fglmcomb.cc  fglmgauss.cc  fglmgauss.h  fglm.h  fglmhom.cc  fglmvec.cc  fglmvec.h  fglmzero.cc
+ * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`):
+    * F4.cc  F4.h  f5c.cc  f5c.h  f5data.cc  f5data.h  f5gb.cc  f5gb.h  f5lists.cc  f5lists.h
+    * gr_kstd2.cc, nc.*, sca.cc, shiftgb.{cc,h}
+    * khstd.{h,cc}, kInline.h, kpolys.cc, kspoly.cc
+    * kstd1.cc  kstd1.h  kstd2.cc  kstdfac.cc  kstdfac.h
+    * kutil.{cc,h}, stairc.h
+    * ratgring.{cc,h} (TODO ```HAVE_RATGRING``` seems to be forgotten)
+    * syz0.cc  syz1.cc  syz2.cc  syz3.cc  syz.cc  syz.h
+    * tgb.cc  tgbgauss.cc  tgbgauss.h  tgb.h  tgb_internal.h
+    * units.{cc,h} (??)
+ * *maps*: fast_maps.{cc,h}
+ * misc (TODO): 
+    * {digitech,fast_mult,ideals}.{cc,h}
+    * misc.cc, timer.{cc,h}
+    * polys.{cc,h}, tmult.cc
+    * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
+    * for Windows: htmlhelp.{h,lib}, ```Singular/sing_win.cc```
+    * preimage.{h,cc} (high level algorithm)    
+    * mod2.h, structs.h (?!)
+    * ```Singular/fehelp.cc``` (?)
+    * ```Singular/links: ndbm.{cc,h}, sing_dbm.cc``` (???)
+ * ~~*numeric* (`mpr_{base,inout,numeric}.{cc,h}`)~~ (O: done)
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
