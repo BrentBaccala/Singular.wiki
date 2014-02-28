@@ -34,8 +34,10 @@ Possible sub-packages (higher level mathematical algorithms):
     * for Windows: htmlhelp.{h,lib} (?!)
     * preimage.{h,cc} (high level algorithm)    
     * mod2.h, structs.h (?!)
- * ~~*numeric*~~ (O: done -- to be used as an example)
+ * ~~*numeric*~~ (O: done)
     *  `mpr_{base,inout,numeric}.{cc,h}`
+
+Note: use *sample* subpackage (3074ad70db777694b401b1cd3980f74301b0339d) as an example for new kernel subpackages.
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
