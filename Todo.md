@@ -8,6 +8,7 @@ Note: use *sample* subpackage as an example for new kernel subpackages. It is re
    1. copy [/kernel/sample/Makefile.am](https://github.com/Singular/Sources/blob/spielwiese/kernel/sample/Makefile.am) and adapt it:
      * replace *sample* with your sub-package name (e.g. _libsample_ with _libsomepackage_)
      * update ```libsomepackage_la_SOURCES``` list
+     * `git add` this new Makefile.am
    1. change [/configure.ac](https://github.com/Singular/Sources/blob/spielwiese/configure.ac) and [/kernel/Makefile.am](https://github.com/Singular/Sources/blob/spielwiese/kernel/Makefile.am) similar to [SAMPLE](https://github.com/Singular/Sources/commit/3074ad70db777694b401b1cd3980f74301b0339d) (NOTE: use your sub-package name *somepackage* instead of *sample*)
    1. commit and test it on TC
  1. separate headers
