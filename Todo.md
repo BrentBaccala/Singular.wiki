@@ -63,6 +63,7 @@ O: Moved the following files from `/Singular/` to `/kernel/`:
   * Cache.h, CacheImplementation.h, Minor*
   * janet.*
   * interpolation.*
+  * minpoly.*
 
 
 ### Plan/TODOs: 
