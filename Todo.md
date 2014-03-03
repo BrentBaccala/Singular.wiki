@@ -30,7 +30,7 @@ Possible sub-packages (higher level mathematical algorithms):
     * hutil.{cc,h}
  * *linear algebra*: 
     * eigenval.{h,cc}, linearAlgebra.{cc,h}
-    * ```Singular/{Minor,MinorInterface,MinorProcessor}.{h,cc}``` (TODO: O)
+    * {Minor,MinorInterface,MinorProcessor}.{h,cc}
  * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
  * *FGLM*: fglmcomb.cc  fglmgauss.cc  fglmgauss.h  fglm.h  fglmhom.cc  fglmvec.cc  fglmvec.h  fglmzero.cc
  * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`):
@@ -59,10 +59,10 @@ Possible sub-packages (higher level mathematical algorithms):
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
 
-TODO: Find parts of Singular which should be moved to kernel: e.g.
-  * Cache.h,CacheImplementation.h, Minor*, (TODO: O) 
-  * ~~janet.*,~~  (O: done)
-  * interpolation.*, (TODO: O) 
+O: Moved the following files from `/Singular/` to `/kernel/`:
+  * Cache.h, CacheImplementation.h, Minor*
+  * janet.*
+  * interpolation.*
 
 
 ### Plan/TODOs: 
