@@ -32,7 +32,9 @@ Possible sub-packages (higher level mathematical algorithms):
     * eigenval.{h,cc}, linearAlgebra.{cc,h}
     * {Minor,MinorInterface,MinorProcessor}.{h,cc}
  * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
- * *FGLM*: fglmcomb.cc  fglmgauss.cc  fglmgauss.h  fglm.h  fglmhom.cc  fglmvec.cc  fglmvec.h  fglmzero.cc
+ * *FGLM*: (TODO: O!)
+    * fglmgauss.h  fglm.h  fglmvec.h  
+    * fglmcomb.cc  fglmgauss.cc  fglmhom.cc  fglmvec.cc  fglmzero.cc
  * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`):
     * F4.cc  F4.h  f5c.cc  f5c.h  f5data.cc  f5data.h  f5gb.cc  f5gb.h  f5lists.cc  f5lists.h
     * gr_kstd2.cc, nc.*, sca.cc, shiftgb.{cc,h}
