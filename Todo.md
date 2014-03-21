@@ -1,6 +1,6 @@
 # Further separation of sub-packages within *kernel* 
 
-Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 3 commits:
+Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 3 commits (see *fglm*: d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3):
  1. separate sources:
    1. create a new directory (e.g. [/kernel/somepackage](https://github.com/Singular/Sources/tree/spielwiese/kernel/sample)) in kernel for your sub-package
    1. move the necessary *sources* there with ```git mv``` (NOTE: please don't change them!)
@@ -32,9 +32,6 @@ Possible sub-packages (higher level mathematical algorithms):
     * eigenval.{h,cc}, linearAlgebra.{cc,h}
     * {Minor,MinorInterface,MinorProcessor}.{h,cc}
  * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
- * *FGLM*: (TODO: O!)
-    * fglmgauss.h  fglm.h  fglmvec.h  
-    * fglmcomb.cc  fglmgauss.cc  fglmhom.cc  fglmvec.cc  fglmzero.cc
  * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`):
     * F4.cc  F4.h  f5c.cc  f5c.h  f5data.cc  f5data.h  f5gb.cc  f5gb.h  f5lists.cc  f5lists.h
     * gr_kstd2.cc, nc.*, sca.cc, shiftgb.{cc,h}
@@ -57,6 +54,8 @@ Possible sub-packages (higher level mathematical algorithms):
     * mod2.h, structs.h (?!)
  * ~~*numeric*~~ (O: done)
     *  `mpr_{base,inout,numeric}.{cc,h}`
+ * ~~*FGLM*~~ (O: done with d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3)
+    * fglmgauss.h  fglm.h  fglmvec.h fglmcomb.cc  fglmgauss.cc  fglmhom.cc  fglmvec.cc  fglmzero.cc
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
