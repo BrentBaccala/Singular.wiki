@@ -21,14 +21,6 @@ Note: use *sample* subpackage as an example for new kernel subpackages. It is re
 
 Possible sub-packages (higher level mathematical algorithms): 
 
- * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
-    * {digitech,fast_mult,ideals}.{cc,h}
-    * misc.cc, timer.{cc,h}
-    * polys.{cc,h}, tmult.cc
-    * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
-    * for Windows: htmlhelp.{h,lib} (?!)
-    * preimage.{h,cc} (high level algorithm)    
-    * mod2.h, structs.h (?!)
  * ~~*Numeric*~~ (O: done)
     *  `mpr_{base,inout,numeric}.{cc,h}`
  * ~~*FGLM*~~ (O: done with d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3)
@@ -57,6 +49,13 @@ Possible sub-packages (higher level mathematical algorithms):
     * tgb.cc  tgbgauss.cc  tgbgauss.h  tgb.h  tgb_internal.h
     * units.{cc,h} (??)
     * janet.{cc,h}
+ * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
+    * {digitech,fast_mult,ideals}.{cc,h}
+    * misc.cc, timer.{cc,h}
+    * polys.{cc,h}, tmult.cc
+    * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
+    * preimage.{h,cc} (high level algorithm)    
+    * mod2.h, structs.h (?!)
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
@@ -66,6 +65,9 @@ O: Moved the following files from `/Singular/` to `/kernel/`:
   * janet.*
   * interpolation.*
   * minpoly.*
+
+O: Moved the following from `/kernel/` to `/Singular/`:
+  * for Windows: htmlhelp.{h,lib}
 
 
 ### Plan/TODOs: 
