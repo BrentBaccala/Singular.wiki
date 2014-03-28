@@ -21,18 +21,33 @@ Note: use *sample* subpackage as an example for new kernel subpackages. It is re
 
 Possible sub-packages (higher level mathematical algorithms): 
 
- * *spectrum* with `semic`, `splist`: 
+ * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
+    * {digitech,fast_mult,ideals}.{cc,h}
+    * misc.cc, timer.{cc,h}
+    * polys.{cc,h}, tmult.cc
+    * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
+    * for Windows: htmlhelp.{h,lib} (?!)
+    * preimage.{h,cc} (high level algorithm)    
+    * mod2.h, structs.h (?!)
+ * ~Maps~ (Done by Adi): 
+    * fast_maps.{cc,h}
+ * ~~*numeric*~~ (O: done)
+    *  `mpr_{base,inout,numeric}.{cc,h}`
+ * ~~*FGLM*~~ (O: done with d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3)
+    * fglmgauss.h  fglm.h  fglmvec.h fglmcomb.cc  fglmgauss.cc  fglmhom.cc  fglmvec.cc  fglmzero.cc
+ * ~Spectrum~ (Done by Adi):
     * {semic,spectrum,splist}.{cc,h}, 
     * GMPrat.cc (due to```HAVE_SPECTRUM```), KMatrix.h, 
     * {npolygon,multicnt}.{h,cc}
- * *combinatorics* with `hilb`, `vdim`: 
+ * ~Combinatorics with `hilb`, `vdim`~ (Done by Adi): 
     * {hdegree,hilb}.cc 
     * hutil.{cc,h}
- * *linear algebra*: 
+ * ~Linear algebra~ (Done by Adi):
     * eigenval.{h,cc}, linearAlgebra.{cc,h}
     * {Minor,MinorInterface,MinorProcessor}.{h,cc}
- * Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}
- * *GB engine* with GB + syzygies, resolutions, ratgbring, F5 (`sba`?) and `slimgb` (also known as `F4` and `tgb`):
+ * ~Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}~ (Done by Adi)
+
+ * ~GBEngine with GB + syzygies, resolutions, ratgbring, sba (aka F5) and slimgb (aka F4 and tgb)~ (Done by Adi):
     * F4.cc  F4.h  f5c.cc  f5c.h  f5data.cc  f5data.h  f5gb.cc  f5gb.h  f5lists.cc  f5lists.h
     * gr_kstd2.cc, nc.*, sca.cc, shiftgb.{cc,h}
     * khstd.{h,cc}, kInline.h, kpolys.cc, kspoly.cc
@@ -43,19 +58,6 @@ Possible sub-packages (higher level mathematical algorithms):
     * tgb.cc  tgbgauss.cc  tgbgauss.h  tgb.h  tgb_internal.h
     * units.{cc,h} (??)
     * janet.{cc,h}
- * *maps*: fast_maps.{cc,h}
- * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
-    * {digitech,fast_mult,ideals}.{cc,h}
-    * misc.cc, timer.{cc,h}
-    * polys.{cc,h}, tmult.cc
-    * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
-    * for Windows: htmlhelp.{h,lib} (?!)
-    * preimage.{h,cc} (high level algorithm)    
-    * mod2.h, structs.h (?!)
- * ~~*numeric*~~ (O: done)
-    *  `mpr_{base,inout,numeric}.{cc,h}`
- * ~~*FGLM*~~ (O: done with d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3)
-    * fglmgauss.h  fglm.h  fglmvec.h fglmcomb.cc  fglmgauss.cc  fglmhom.cc  fglmvec.cc  fglmzero.cc
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
