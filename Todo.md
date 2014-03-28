@@ -29,25 +29,24 @@ Possible sub-packages (higher level mathematical algorithms):
     * for Windows: htmlhelp.{h,lib} (?!)
     * preimage.{h,cc} (high level algorithm)    
     * mod2.h, structs.h (?!)
- * ~Maps~ (Done by Adi): 
-    * fast_maps.{cc,h}
- * ~~*numeric*~~ (O: done)
+ * ~~*Numeric*~~ (O: done)
     *  `mpr_{base,inout,numeric}.{cc,h}`
  * ~~*FGLM*~~ (O: done with d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3)
     * fglmgauss.h  fglm.h  fglmvec.h fglmcomb.cc  fglmgauss.cc  fglmhom.cc  fglmvec.cc  fglmzero.cc
- * ~Spectrum~ (Done by Adi):
+ * ~~*Maps*~~ (Done by Adi): 
+    * fast_maps.{cc,h}
+ * ~~*Spectrum*~~ (Done by Adi):
     * {semic,spectrum,splist}.{cc,h}, 
     * GMPrat.cc (due to```HAVE_SPECTRUM```), KMatrix.h, 
     * {npolygon,multicnt}.{h,cc}
- * ~Combinatorics with `hilb`, `vdim`~ (Done by Adi): 
+ * ~~*Combinatorics* with `hilb`, `vdim`~~ (Done by Adi): 
     * {hdegree,hilb}.cc 
     * hutil.{cc,h}
- * ~Linear algebra~ (Done by Adi):
+ * ~~Linear algebra~~ (Done by Adi):
     * eigenval.{h,cc}, linearAlgebra.{cc,h}
     * {Minor,MinorInterface,MinorProcessor}.{h,cc}
- * ~Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}~ (Done by Adi)
-
- * ~GBEngine with GB + syzygies, resolutions, ratgbring, sba (aka F5) and slimgb (aka F4 and tgb)~ (Done by Adi):
+ * ~~Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}~~ (Done by Adi)
+ * ~~GBEngine with GB + syzygies, resolutions, ratgbring, sba (aka F5) and slimgb (aka F4 and tgb)~~ (Done by Adi):
     * F4.cc  F4.h  f5c.cc  f5c.h  f5data.cc  f5data.h  f5gb.cc  f5gb.h  f5lists.cc  f5lists.h
     * gr_kstd2.cc, nc.*, sca.cc, shiftgb.{cc,h}
     * khstd.{h,cc}, kInline.h, kpolys.cc, kspoly.cc
