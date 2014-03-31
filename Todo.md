@@ -53,12 +53,16 @@ Possible sub-packages (higher level mathematical algorithms):
     * units.{cc,h} (??)
     * janet.{cc,h}
  * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
-    * {digitech,fast_mult,ideals}.{cc,h}
-    * misc.cc, timer.{cc,h}
-    * polys.{cc,h}, tmult.cc
-    * unused at the moment: IIntvec.h, old.* (old.CCRing.h old.Ideal.h old.lplist.cc old.lplist.h old.Number.h old.Poly.h old.PowerSeries.h old.si_gmp.h old.testpoly.cc old.testpoly.h)
-    * preimage.{h,cc} (high level algorithm)    
-    * mod2.h, structs.h (?!)
+    * common headers: mod2.h, structs.h
+    * polys.cc,h, ideals.cc,h (to be moved to libpolys?)
+    * fast_mult.cc,h, 
+    * preimage.cc,h - (high level algorithm?! which package?)
+    * digitech.cc,h
+    * tmult.cc
+    * timer.cc,h (to be moved to /Singular/?)
+    * febase.cc,h, feread.cc
+    * misc.cc
+    * unused at the moment in `/old`: IIntvec.h, old.* 
 
 These sub-packages are to be placed instead of `...` under `libSingular/kernel` on the Singular4 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
