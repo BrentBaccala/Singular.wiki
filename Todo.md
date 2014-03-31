@@ -37,6 +37,9 @@ Possible sub-packages (higher level mathematical algorithms):
  * ~~Linear algebra~~ (Done by Adi):
     * eigenval.{h,cc}, linearAlgebra.{cc,h}
     * {Minor,MinorInterface,MinorProcessor}.{h,cc}
+    * Cache.h, CacheImplementation.h, 
+    * interpolation.* 
+    * minpoly.*
  * ~~Groebner *walks*: {walkMain,walkProc,walkSupport}.{cc,h}~~ (Done by Adi)
  * ~~GBEngine with GB + syzygies, resolutions, ratgbring, sba (aka F5) and slimgb (aka F4 and tgb)~~ (Done by Adi):
     * F4.cc  F4.h  f5c.cc  f5c.h  f5data.cc  f5data.h  f5gb.cc  f5gb.h  f5lists.cc  f5lists.h
@@ -61,10 +64,8 @@ These sub-packages are to be placed instead of `...` under `libSingular/kernel` 
 [diagram](https://github.com/Singular/Sources/wiki/Todo#current-singular4-packagelibrary-inclusionusage-diagram) below.
 
 O: Moved the following files from `/Singular/` to `/kernel/`:
-  * Cache.h, CacheImplementation.h, Minor*
+  * Cache.h, CacheImplementation.h, Minor*, interpolation.*, minpoly.*
   * janet.*
-  * interpolation.*
-  * minpoly.*
 
 O: Moved the following from `/kernel/` to `/Singular/`:
   * for Windows: htmlhelp.{h,lib}
@@ -83,4 +84,4 @@ O: Moved the following from `/kernel/` to `/Singular/`:
   * ...???
 
 ## Current Singular4 package/library inclusion/usage diagram:
-![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/files/S4.png)
+![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/d.png)
