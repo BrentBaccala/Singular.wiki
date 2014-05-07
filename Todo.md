@@ -1,6 +1,6 @@
 # Further separation of sub-packages within *kernel* 
 
-Note: use *sample* subpackage as an example for new kernel subpackages. It is recommended to start with 3 commits (see *fglm*: d3e2512fa2f04365279bc6ac289aceafdd3ceff6 and 066288456fa8bd509318f0501d9d2f78256ddda3):
+Note: It is recommended to start with 3 commits':
  1. separate sources:
    1. create a new directory (e.g. [/kernel/somepackage](https://github.com/Singular/Sources/tree/spielwiese/kernel/sample)) in kernel for your sub-package
    1. move the necessary *sources* there with ```git mv``` (NOTE: please don't change them!)
@@ -52,7 +52,7 @@ Possible sub-packages (higher level mathematical algorithms):
     * tgb.cc  tgbgauss.cc  tgbgauss.h  tgb.h  tgb_internal.h
     * units.{cc,h} (??)
     * janet.{cc,h}
- * misc -- candidates for ```kernelUtils``` or to be moved into */Singular* or */libpolys* (TODO!): 
+ * misc -- candidates for ```kernelCommon``` or to be moved into */Singular* or */libpolys* (TODO!): 
     * common headers: mod2.h, structs.h
     * polys.cc,h, ideals.cc,h (to be moved to libpolys?)
     * fast_mult.cc,h, 
@@ -75,7 +75,7 @@ O: Moved the following from `/kernel/` to `/Singular/`:
   * for Windows: htmlhelp.{h,lib}
 
 
-### Plan/TODOs: 
+### Plan: 
 
 1. find related files/parts of code for each package
 1. assign people
@@ -85,7 +85,6 @@ O: Moved the following from `/kernel/` to `/Singular/`:
   * simplest (most independent) first
 1. the left-overs (`kernelUtils`) should not contain significant mathematical parts (at the end):
   * polys.{h,cc} (with `ring currRing`)
-  * ...???
 
 ## Current Singular4 package/library inclusion/usage diagram:
-![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/d.png)
+![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/D.png)
