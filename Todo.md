@@ -87,4 +87,4 @@ O: Moved the following from `/kernel/` to `/Singular/`:
   * polys.{h,cc} (with `ring currRing`)
 
 ## Current Singular4 package/library inclusion/usage diagram:
-![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/D.png)
+![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/DD.png)
