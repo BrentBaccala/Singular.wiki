@@ -22,8 +22,7 @@ for step by step instructions.
   * `--with-readline=static --disable-shared --enable-static --without-pic`
   * `--enable-p-procs-static --disable-p-procs-dynamic`
   * `--with-builtinmodules=A,M,...` means that the listed modules are to be built-in. Possible internal built-ins are:
-    * `syzextra`
-    * `staticdemo`, `bigintm`  (demos)
+    * `syzextra`, `staticdemo`, `bigintm`  (default if no modules were listed)
     * `gfanlib`, `polymake`, `pyobject`, `singmathic` (optional)
   Note that if you want to built-in an extra module,m say `M` you will have to do the following:
     1. make sure your module defines `extern "C" int SI_MOD_INIT0(M)(SModulFunctions*)` but no `mod_init`
