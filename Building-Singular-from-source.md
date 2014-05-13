@@ -24,14 +24,14 @@ for step by step instructions.
 
 Moreover modules may be built-in as follows:
 * `--with-builtinmodules=A,M,...` means that the listed modules are to be built-in. Possible internal built-ins are:
-    1 `syzextra`  (default if no modules were listed)
-    1 `gfanlib`, `polymake`, `pyobject`, `singmathic` (optional)
-    1. `staticdemo`, `bigintm` (demos)
+  * `syzextra`  (default if no modules were listed)
+  * `gfanlib`, `polymake`, `pyobject`, `singmathic` (optional)
+  * `staticdemo`, `bigintm` (demos)
 Note that if you want to built-in an extra module,m say `M` you will have to do the following:
-  1. built `M`, generate a valid `M.la` file and place them in `$BUILTDIR/Singular/dyn_modules/M/`
+  * built `M`, generate a valid `M.la` file and place them in `$BUILTDIR/Singular/dyn_modules/M/`
     * one can also set `BUILTIN_LIBS=LD_FLAGS_FOR_EMBEDDING_M`
-  1. In configure time explicitly set `--with-builtinmodules=...,M,...`
-  1. built-ins are required to provide `extern "C" int SI_MOD_INIT0(M)(SModulFunctions*)` but no `mod_init` symbols!
+  * In configure time explicitly set `--with-builtinmodules=...,M,...`
+  * built-ins are required to provide `extern "C" int SI_MOD_INIT0(M)(SModulFunctions*)` but no `mod_init` symbols!
 
 Note: modules are not required to be static...
 
