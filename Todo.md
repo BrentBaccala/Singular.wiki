@@ -88,3 +88,5 @@ O: Moved the following from `/kernel/` to `/Singular/`:
 
 ## Current Singular4 package/library inclusion/usage diagram:
 ![S4 Diagramm](http://www.mathematik.uni-kl.de/~motsak/DD.png)
+
+[Show diaram](http://www.mathematik.uni-kl.de/~motsak/DD.png)
