@@ -25,12 +25,10 @@ for step by step instructions.
     * `syzextra`, `staticdemo`, `bigintm`  (default if no modules were listed)
     * `gfanlib`, `polymake`, `pyobject`, `singmathic` (optional)
   Note that if you want to built-in an extra module,m say `M` you will have to do the following:
-    1. make sure your module defines `extern "C" int SI_MOD_INIT0(M)(SModulFunctions*)` but no `mod_init`
     1. built `M`, generate a valid `M.la` file and place them in `$BUILTDIR/Singular/dyn_modules/M/`
-       * experimental: alternatively one can set `BUILTIN_LIBS=FLAGS_FOR_LIBRARY_OR_MODULE_M`
+       * one can also set `BUILTIN_LIBS=LD_FLAGS_FOR_EMBEDDING_M`
     1. In configure time explicitly set `--with-builtinmodules=...,M,...`
-
-
+    1. built-ins are required to provide `extern "C" int SI_MOD_INIT0(M)(SModulFunctions*)` but no `mod_init` symbols!
  
 
 ## Debug version of Singular 
