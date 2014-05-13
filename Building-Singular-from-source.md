@@ -16,11 +16,23 @@ for step by step instructions.
 1. `make install`
 1. developers are also encouraged to run `make distcheck`
 
-## Static version can be built as follows:
+## Totally static Singular can be built as follows:
 
-* use the following configure arguments: `--with-readline=static --disable-shared --enable-static --enable-p-procs-static --without-pic`
+* use the following configure arguments: 
+  * `--with-readline=static --disable-shared --enable-static --without-pic`
+  * `--enable-p-procs-static --disable-p-procs-dynamic`
+  * `--with-builtinmodules=A,M,...` means that the listed modules are to be built-in. Possible internal built-ins are:
+    * `syzextra`
+    * `staticdemo`, `bigintm`  (demos)
+    * `gfanlib`, `polymake`, `pyobject`, `singmathic` (optional)
+  Note that if you want to built-in an extra module,m say `M` you will have to do the following:
+    1. make sure your module defines `extern "C" int SI_MOD_INIT0(M)(SModulFunctions*)` but no `mod_init`
+    1. built `M`, generate a valid `M.la` file and place them in `$BUILTDIR/Singular/dyn_modules/M/`
+       * experimental: alternatively one can set `BUILTIN_LIBS=FLAGS_FOR_LIBRARY_OR_MODULE_M`
+    1. In configure time explicitly set `--with-builtinmodules=...,M,...`
 
-Note that no dynamic modules will be built and installed!
+
+ 
 
 ## Debug version of Singular 
 
