@@ -30,7 +30,7 @@
    interpreter would be easier, most of the internal modules might
    vanish....
    However, we have them, so we should keep the option.
->
+
 > H.:
 > Beside the main Singular, parts are used by:
 > - SAGE/GAP: libsingular.so
@@ -70,7 +70,7 @@
 > > properly.
 > > I've used system, but would argue for a easier way to do "proper"
 > > functions, developed as part of the project and there to stay.
->
+
  *  a re-structuring in the interpreter should make it easier to interact
    with it. Currently, while not difficult, it is non-trivial to add new
    functions, hence there are not nearly enough of them. The easier the
@@ -90,17 +90,17 @@
         through the interpreter
       as a benefit, at the end of the project, the student may or may
       not "finalize" it: write documentation and tests.
->
+
 > H.:
 > Documentation is a strong requirement - I would not accept any
 > (nontrivial) code without, it would become useless in some weeks.
->
+
       Writing tests in c at this point will make it not happen.
 
       I'd rather put many more functions in the interpreter (maybe
       reserve a namespace for "internal" or "testing" only to keep users
       out? and then test this way.
->
+
 > H.:
 > It is there: see Singular/extra.cc
 >   jjSYSTEM: the offical part
@@ -112,7 +112,7 @@
 > > discovered when trying to use my (brilliant) new function that the
 > > interface is orthogonal to most needs, so I'd rather have the interfaces
 > > made easier instead of using system (which was very handy)
->
+
       Obvious exception: python, gap and similar bindings.
 
  * modularization is important - but not as a goal in its own. We need
@@ -132,7 +132,7 @@
 
    Although, I claim, even here the dependency is here: certain
    algorithms make only sense if the underlying integers support some
-   runtime behaviour: eg
+   runtime behavior: e.g.
    Prod a_i for a_i integers
    iff integer multiplication is sub-quadratic, then
    Prod a_i = Prod a_2i * Prod a_2i+1
@@ -178,7 +178,6 @@ Also executable size is mostly irrelevant.
 > > complexity of allowing to switch functions off. This results in a large
 > > number of ifdefs and similar (which are probably not tested in all
 > > combinations)
->
 
 
 ## Proposal, 1st round:
@@ -231,21 +230,13 @@ judging of merit/ importance or anyhting else implied.
 >   `Omalloc`
 >   `Xmalloc`
 >   `NTL`
->
-> > H.:
-> > NTL should be external (like Flint and GMP)
->
-> > C.:
-> > While I agree, I still have not manage to compile with NTL... thus my
-> > sugestion to include a versio of NTL that is known to work in this
-> > path...
->
 >   Tests/
 >     ideally a test file/ directoy per module
 >   Documentation/
 >     also, ideally a file/ directory per module
->
->
+
+
+
 > H.:
 > If the documentation is at a different place as the corresponding sources
 > they tend to diverge over time - ideally they should be in the same
@@ -254,7 +245,16 @@ judging of merit/ importance or anyhting else implied.
 > > C.:
 > > Indeed - however, then the file get really really large (especially with
 > > lots of examples)
+
+> > H.:
+> > NTL should be external (like Flint and GMP)
 >
+> > C.:
+> > While I agree, I still have not manage to compile with NTL... thus my
+> > suggestion to include a version of NTL that is known to work in this
+> > path...
+
+
 
 
 Each of the Sources subdirectories should produce (in dev mode) an
