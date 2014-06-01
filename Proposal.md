@@ -1,0 +1,324 @@
+Proposal by Claus
+
+First: the goal
+
+ - the structure of singular (file system and logic) needs to be easily
+   transparent and extensible. In particular for a (new) user, it should
+   be "obvious" where things are
+ - the development cycle (edit-compile-run) should be as fast as
+   possible as our time is expensive.
+ - it needs to be easy to produce a release (where easy might still mean
+   a different configuration)
+ - a wish/ observation: the build system & navigation should be as
+   simple as possible. The more "tools" are used, the steeper the
+   learning curve (eg, trivial example grep vs git grep, currently, due
+   to lack of documentation, my students nearly despair over getting new
+   files into the system. Result: unnecessarily long single files, just
+   to avoid the build system)
+ - the (re) structuring needs to be "cheap", ie we cannot spent too much
+   time on this. Our main goal is mathematics, not software engineering.
+
+
+Considerations:
+
+ - what is the market? ie. how many users need the ability to link/ run
+   parts of singular? It is worth our time to support that? Should it be
+   possible to build w/o factory?
+   Big External dependencies (python, gfan, ...) are different, here
+   there is a point, although I am not necessarily convinced that
+   dynamic modules are worth the pain. If adding stuff to the
+   interpreter would be easier, most of the internal modules might
+   vanish....
+   However, we have them, so we should keep the option.
+
+
+
+==H
+Beside the main Singular, parts are used by:
+- SAGE/GAP: libsingular.so
+- Macaulay2: factory
+So we need at least the possibility to provide Singular as a shared
+library and have factory as a (mostly) seperate part of Singular.
+
+==C
+Fine - but this is going to be tricky if factory would start using
+Singular for number field arithmetic - which should happen as soon as
+we've the number fields up properly. They will be much faster...
+
+
+==H
+On the other side, dynamic modules: syzextra should be integrated in
+the main part, gfanlib can be integrated,
+but the interface to python should not be part of the main Singular
+(or do we really want a complete python intepreter and library there?),
+
+==C
+We don't
+
+==H
+and polymake cannot  be part of the main Singular (because of its
+internal design). And if we have the possibility of dynamic modules
+
+==C
+Fine.
+
+==H
+anyway, why not use it also for development etc.?
+
+=C
+I'd like for developement to be as close to the final thing as possible,
+otherwise, the interpreter interface won't be tested (as it's not used).
+The experience in KaSH/Magma is that only stuff that is put into the
+proper place with external bindings (interpreter) is actually tested
+properly.
+I've used system, but would argue for a easier way to do "proper"
+functions, devloped as part of the project and there to stay.
+
+
+
+
+ - a re-structuring in the interpreter should make it easier to interact
+   with it. Currently, while not difficult, it is non-trivial to add new
+   functions, hence there are not nearly enough of them. The easier the
+   process here, the more complete the interface is going to be.
+ - testing: form my point of view, the product is the Singular
+   executable, not the library, hence I'd do (only) script-testing.
+   Reason:
+    - target is the interpreter, not the library
+    - for the interpreter, we have well documented testing procedures
+    - non-trivial data-structures (interesting rings, interesting crings,
+      interesting ideals, ...) are a pain to construct in c, hence the
+      test in c will mostly cover easy cases.
+    - it adds the bar for the new developer. I see the "typical"
+      scenario as follows
+      - a student writes a new algorithm for Singular
+      - for easy testing and development, the algorithm is made available
+        through the interpreter
+      as a benefit, at the end of the project, the student may or may
+      not "finalise" it: write documentation and tests.
+
+
+==H
+Documentation is a strong requirement - I would not accept any
+(nontrivial) code without, it would become useless in some weeks.
+
+
+      Writing tests in c at this point will make it not happen.
+
+      I'd rather put many more functions in the interpreter (maybe
+      reserve a namespace for "internal" or "testing" only to keep users
+      out? and then test this way.
+
+==H
+It is there: see Singular/extra.cc
+  jjSYSTEM: the offical part
+  jjEXTENDED_SYSTEM: the internal functions
+
+==C
+I'd call this "hacks" rather than functions. The reason to make then
+into proper functions is to also test the user interface: frequently I
+discovered when trying to use my (brilliant) new function that the
+interface is orthogonal to most needs, so I'd rather have the interfaces
+made easier instead of using system (which was very handy)
+
+
+      Obvious exception: python, gap and similar bindings.
+
+ - modularisation is important - but not as a goal in its own. We need
+   clear, well defined, mathematical interfaces for the modules.
+   In the long term, the only things that is to guarantee the
+   consistency of singular is the mathematics.
+   That implies that "hacks" that make sense somewhere to "speed things
+   up" are very suspicious. Almost always, there is a way to get the
+   same result with proper mathematical interfaces.
+
+ - interdependencies: I don't think to reduce them is particular
+   important. It is important to know about them and document them, but
+   in the long run, all non-trivial algorithms in any area are going to
+   use a vast amount of the system, thus will depend of "everything".
+
+   Exception, possibly, integers, FF_p small p, memory management.
+
+   Although, I claim, even here the dependency is here: certain
+   algorithms make only sense if the underlying integers support some
+   runtime behaviour: eg
+   Prod a_i for a_i integers
+   iff integer multiplication is sub-quadratic, then
+   Prod a_i = Prod a_2i * Prod a_2i+1
+   offers a recursive algorithm that is much faster in reality.
+   If the integers are classical, this is only unnecessarily
+   complicated. So, top-level algorithms are optimised for behaviour
+   that is (usually) NOT defined in the interface, thus changing the
+   underlying integers will have interesting results...
+
+   The same argument is easily made for the memory management: singular
+   is optimised for omalloc. Unless a new manager has the same or
+   similar runtime behaviour, exchange is difficult.
+
+   This scales up to all levels. Whenever a crossover point for
+   different methods is used, it will depend on the current state.
+   Changing anything fundamental will imply a check of everything
+   above. Possible exception: the rare case that s.th. is always faster
+   (if this exists at all)
+
+It used to be very important in larger projects to reduce dependencies
+and such as the linkers were slow, but now, that is no longer a
+problem...
+Also executable size is mostly irrelevant.
+
+==H
+Indirect  executable size matters:
+with most modern CPUs the role of cache become more and more important,
+and caches are much smaller than the available memory.
+And with a larger executable the probability of cache misses increases.
+Example: Intel i7: L1 Instruction cache: 32KB
+                   L1 Data cache: 32KB
+                   L2 cache: 256KB
+                   L3 cache: 8 MB
+                   TLB: 4 MB
+
+==C
+Well, I'd like to see this in reality: what counts is that the partion
+of the code currently run is in the cache, the rest of the executable is
+in general not even in memory at all. So claim is that a tight loop in a
+huge executable runs the same speed with the same cache misses as the
+same loop in a small executable.
+But this is (for me) essentially about remove complexity, here the
+complexity of allowing to switch functions off. This results in a large
+number of ifdefs and similar (which are probably not tested in all
+combinations)
+
+
+
+Proposal, 1st round:
+
+
+a basically flat file system structure, modules are mostly defined by
+the directories. Admittedly, some of the modules don't exist at all so
+far...
+The list is NOT complete and there is NO intended order. There is NO
+judging of merit/ importance or anyhting else implied.
+
+Singular/
+  Sources/
+    interpreter
+    coeffs
+    Z, Q, Z/nZ, GF(p)
+    mult poly
+    uni poly
+    fin ext
+    real
+    complex
+    doubles
+    uni function field
+    mult function field
+    lin_alg
+    ideals (in mult. poly ring)
+    cring/ ring
+    modules (over mult poly ring)
+    modules (over Euclidean (c)rings/ fields)
+    Groebner
+    groebner walk
+    fglm
+    maps
+    combinatoric
+    factory
+    numerical lin alg
+    roots in C
+    number fields
+    orders in number fields
+    IO
+    OSWrapper
+    ADTs (lists, hashes, sets, ...)
+    misc (at least sorting of lists, ...)
+  DynModules/
+    blah/
+      src/
+      doc/
+      tst/
+  Omalloc
+  Xmalloc
+  NTL
+
+==H
+NTL should be external (like Flint and GMP)
+
+==C
+While I agree, I still have not manage to compile with NTL... thus my
+sugestion to include a versio of NTL that is known to work in this
+path...
+
+
+  Tests/
+    ideally a test file/ directoy per module
+  Documentation/
+    also, ideally a file/ directory per module
+
+
+==H
+If the documentation is at a different place as the corresponding sources
+they tend to diverge over time - ideally they should be in the same
+file.
+
+==C
+Indeed - however, then the file get really really large (especially with
+lots of examples)
+
+
+
+
+Each of the Sources subdirectories should produce (in dev mode) an
+individual shared library - with the exception of interpreter which
+should contain the executable. Thus, in development, a make in a single
+small directory is all that is required to test the new stuff.
+For release, one could create a libSingular as before and produce a
+staticly linked executable.
+
+I personally, would also like an include directory in Singular that
+contains all the public interfaces of the modules. Only reason: it is
+easier to just
+#include "blah.h"
+then to code
+#include "poly/blah.h"
+in particular, since blah.h might migrate to Singular/blah/blah.h if
+this turns out to be a rather sophisticated module. (or due to
+refactoring)
+Internal includes should definitely reside with their modules.
+
+But then, as this is mainly lazyness, I do not have any strong feelings
+there. One way or other, the difference between internal headers and
+external interfaces need to be clear.
+
+General: I'd like to see way more static functions to break down long
+algorithms. Coding and documentation should be in english if possible.
+Documentation need to contain information about the algorithms, the
+requirements and the results, all stated in mathematical terms.
+(As an example: it took me quite some time and lots of questions to
+figure out the difference between
+ Div, IntDiv and ExactDiv
+and I'm still not sure.
+If there are "easy" rules about naming conventions for files/
+directories, they should be spelled out in some easy-to-find readme.
+Again, my preference is for long names and no abbreviations unless
+necessary as my abbreviations will not be anyone elses. Using
+tab-completion, I hardly ever type them anyway.
+
+We NEED documentation about the build system. It needs to be easy, even
+for relative beginners, to add a file/ directory to the system.
+Maybe even using a script: newdir, newfile
+Otherwise people are strongly encouraged to add to existing files/ dirs
+just to avoid the creation of new stuff.
+
+
+The main moving of files would need to be done in a very small time
+frame as the required pull operations are going to be painful (the patch
+will probably not merge cleanly). Adding new directories later should be
+non-critical and patch friendly.
+
+It is not clear (to me) from the documentation (on Singular/ github) how
+to actually produce patches for singular, change singular in the main
+repository and I don't know how to change this. My background is for
+everyone to commit against one central repository (the svn way) which is
+not the git way. The git way has many advantages, but, as my students
+complain regularily, it comes with a steep learning curve.
+
