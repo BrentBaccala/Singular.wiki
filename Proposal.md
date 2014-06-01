@@ -2,22 +2,12 @@
 
 ## The goal
 
-*  the structure of singular (file system and logic) needs to be easily
-   transparent and extensible. In particular for a (new) user, it should
-   be "obvious" where things are
-*  the development cycle (edit-compile-run) should be as fast as
-   possible as our time is expensive.
-*  it needs to be easy to produce a release (where easy might still mean
-   a different configuration)
-*  a wish/ observation: the build system & navigation should be as
-   simple as possible. The more "tools" are used, the steeper the
-   learning curve (e.g. trivial example grep vs git grep, currently, due
-   to lack of documentation, my students nearly despair over getting new
-   files into the system. Result: unnecessarily long single files, just
-   to avoid the build system)
-*  the (re) structuring needs to be "cheap", ie we cannot spent too much
-   time on this. Our main goal is mathematics, not software engineering.
-
+*  the structure of singular (file system and logic) needs to be easily transparent and extensible. In particular for a (new) user, it should be "obvious" where things are
+*  the development cycle (edit-compile-run) should be as fast as possible as our time is expensive.
+*  it needs to be easy to produce a release (where easy might still mean a different configuration)
+*  a wish/ observation: the build system & navigation should be as simple as possible. The more "tools" are used, the steeper the learning curve (e.g. trivial example grep vs git grep, currently, due to lack of documentation, my students nearly despair over getting new files into the system. 
+Result: unnecessarily long single files, just to avoid the build system)
+*  the (re) structuring needs to be "cheap", i.e. we cannot spent too much time on this. Our main goal is mathematics, not software engineering.
 
 ## Considerations:
 
@@ -33,8 +23,10 @@
 
 > H.:
 > Beside the main Singular, parts are used by:
-> - SAGE/GAP: libsingular.so
-> - Macaulay2: factory
+> 
+>  * SAGE/GAP: libsingular.so
+>  * Macaulay2: factory
+>
 > So we need at least the possibility to provide Singular as a shared
 > library and have factory as a (mostly) separate part of Singular.
 >
@@ -44,30 +36,22 @@
 > > we've the number fields up properly. They will be much faster...
 >
 > H.:
-> On the other side, dynamic modules: syzextra should be integrated in
-> the main part, gfanlib can be integrated,
-> but the interface to python should not be part of the main Singular
-> (or do we really want a complete python interpreter and library there?),
+> On the other side, dynamic modules: syzextra should be integrated in the main part, gfanlib can be integrated, but the interface to python should not be part of the main Singular (or do we really want a complete python interpreter and library there?),
 >
-> > C.:
-> > We don't
+> > C.: We don't
 >
-> H.:
-> and polymake cannot  be part of the main Singular (because of its
-> internal design). And if we have the possibility of dynamic modules
+> H.: and polymake cannot  be part of the main Singular (because of its internal design). And if we have the possibility of dynamic modules
 >
-> > C.:
-> > Fine.
+> > C.: Fine.
 >
-> H.:
-> anyway, why not use it also for development etc.?
+> H.: anyway, why not use it also for development etc.?
 >
-> > C.:
-> > I'd like for development to be as close to the final thing as possible,
+> > C.: I'd like for development to be as close to the final thing as possible,
 > > otherwise, the interpreter interface won't be tested (as it's not used).
 > > The experience in KaSH/Magma is that only stuff that is put into the
 > > proper place with external bindings (interpreter) is actually tested
 > > properly.
+> > 
 > > I've used system, but would argue for a easier way to do "proper"
 > > functions, developed as part of the project and there to stay.
 
@@ -78,22 +62,19 @@
  * testing: form my point of view, the product is the Singular
    executable, not the library, hence I'd do (only) script-testing.
    Reason:
-    * target is the interpreter, not the library
-    *  for the interpreter, we have well documented testing procedures
-    *  non-trivial data-structures (interesting rings, interesting crings,
+   * target is the interpreter, not the library
+   *  for the interpreter, we have well documented testing procedures
+   *  non-trivial data-structures (interesting rings, interesting crings,
       interesting ideals, ...) are a pain to construct in c, hence the
       test in c will mostly cover easy cases.
-    * it adds the bar for the new developer. I see the "typical"
-      scenario as follows
-      * a student writes a new algorithm for Singular
-      * for easy testing and development, the algorithm is made available
-        through the interpreter
-      as a benefit, at the end of the project, the student may or may
-      not "finalize" it: write documentation and tests.
+   * it adds the bar for the new developer. I see the "typical" scenario as follows:
 
-> H.:
-> Documentation is a strong requirement - I would not accept any
-> (nontrivial) code without, it would become useless in some weeks.
+     * a student writes a new algorithm for Singular
+     * for easy testing and development, the algorithm is made available through the interpreter
+
+     as a benefit, at the end of the project, the student may or may not "finalize" it: write documentation and tests.
+
+> H.: Documentation is a strong requirement - I would not accept any (nontrivial) code without, it would become useless in some weeks.
 
       Writing tests in c at this point will make it not happen.
 
@@ -101,13 +82,11 @@
       reserve a namespace for "internal" or "testing" only to keep users
       out? and then test this way.
 
-> H.:
-> It is there: see Singular/extra.cc
->   jjSYSTEM: the offical part
->   jjEXTENDED_SYSTEM: the internal functions
+> H.: It is there: see Singular/extra.cc
+>  * jjSYSTEM: the offical part
+>  * jjEXTENDED_SYSTEM: the internal functions
 >
-> > C.:
-> > I'd call this "hacks" rather than functions. The reason to make then
+> > C.: I'd call this "hacks" rather than functions. The reason to make then
 > > into proper functions is to also test the user interface: frequently I
 > > discovered when trying to use my (brilliant) new function that the
 > > interface is orthogonal to most needs, so I'd rather have the interfaces
@@ -157,23 +136,24 @@ and such as the linkers were slow, but now, that is no longer a
 problem...
 Also executable size is mostly irrelevant.
 
-> H.:
-> Indirect  executable size matters:
+> H.: Indirect  executable size matters:
 > with most modern CPUs the role of cache become more and more important,
 > and caches are much smaller than the available memory.
 > And with a larger executable the probability of cache misses increases.
-> Example: Intel i7: L1 Instruction cache: 32KB
->                    L1 Data cache: 32KB
->                    L2 cache: 256KB
->                    L3 cache: 8 MB
->                    TLB: 4 MB
+> 
+> Example: Intel i7: 
+>  * L1 Instruction cache: 32KB
+>  *                  L1 Data cache: 32KB
+>  *                  L2 cache: 256KB
+>  *                  L3 cache: 8 MB
+>  *                  TLB: 4 MB
 >
-> > C.:
-> > Well, I'd like to see this in reality: what counts is that the partion
+> > C.: Well, I'd like to see this in reality: what counts is that the partion
 > > of the code currently run is in the cache, the rest of the executable is
 > > in general not even in memory at all. So claim is that a tight loop in a
 > > huge executable runs the same speed with the same cache misses as the
 > > same loop in a small executable.
+> > 
 > > But this is (for me) essentially about remove complexity, here the
 > > complexity of allowing to switch functions off. This results in a large
 > > number of ifdefs and similar (which are probably not tested in all
@@ -186,6 +166,7 @@ Also executable size is mostly irrelevant.
 a basically flat file system structure, modules are mostly defined by
 the directories. Admittedly, some of the modules don't exist at all so
 far...
+
 The list is NOT complete and there is NO intended order. There is NO
 judging of merit/ importance or anyhting else implied.
 
@@ -237,22 +218,13 @@ judging of merit/ importance or anyhting else implied.
 
 
 
-> H.:
-> If the documentation is at a different place as the corresponding sources
-> they tend to diverge over time - ideally they should be in the same
-> file.
+> H.: If the documentation is at a different place as the corresponding sources they tend to diverge over time - ideally they should be in the same file.
 >
-> > C.:
-> > Indeed - however, then the file get really really large (especially with
-> > lots of examples)
+> > C.: Indeed - however, then the file get really really large (especially with lots of examples)
 
-> > H.:
-> > NTL should be external (like Flint and GMP)
+> > H.: NTL should be external (like Flint and GMP)
 >
-> > C.:
-> > While I agree, I still have not manage to compile with NTL... thus my
-> > suggestion to include a version of NTL that is known to work in this
-> > path...
+> > C.: While I agree, I still have not manage to compile with NTL... thus my suggestion to include a version of NTL that is known to work in this path...
 
 
 
