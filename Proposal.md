@@ -1,42 +1,48 @@
 # Proposal by Claus
 
+> O.: GENERAL TODO: more documentation for newbies and make it **easily** available for them? Collect FAQ?
+
 ## The goal
 
 *  the structure of singular (file system and logic) needs to be easily transparent and extensible. In particular for a (new) user, it should be "obvious" where things are
+
+> O.: mostly done
+
 *  the development cycle (edit-compile-run) should be as fast as possible as our time is expensive.
+
+> O.: done
+
 *  it needs to be easy to produce a release (where easy might still mean a different configuration)
-*  a wish/ observation: the build system & navigation should be as simple as possible. The more "tools" are used, the steeper the learning curve (e.g. trivial example grep vs git grep, currently, due to lack of documentation, my students nearly despair over getting new files into the system. 
+
+> O.: done
+
+*  a wish/observation: the build system & navigation should be as simple as possible. The more "tools" are used, the steeper the learning curve (e.g. trivial example grep vs git grep, currently, due to lack of documentation, my students nearly despair over getting new files into the system. 
 Result: unnecessarily long single files, just to avoid the build system)
+
+> O.: our build system is as simple as possible considering the requirements posed on it. 
+> Reading wiki or asking the kernel team members may be helpful for newbies.
+
 *  the (re) structuring needs to be "cheap", i.e. we cannot spent too much time on this. Our main goal is mathematics, not software engineering.
+
+> O.: any restructuring is expensive. **Singular restructuring** have been mostly done already (save for `/Singular/`) and starting it anew will cost a lot.
 
 ## Considerations:
 
- *  what is the market? i.e. how many users need the ability to link/ run
-   parts of singular? It is worth our time to support that? Should it be
-   possible to build w/o factory?
-   Big External dependencies (python, gfan, ...) are different, here
-   there is a point, although I am not necessarily convinced that
-   dynamic modules are worth the pain. If adding stuff to the
-   interpreter would be easier, most of the internal modules might
-   vanish....
-   However, we have them, so we should keep the option.
+ *  what is the market? 
+    i.e. how many users need the ability to link/run parts of singular? 
+    It is worth our time to support that? Should it be possible to build w/o factory?
+    Big External dependencies (python, gfan, ...) are different, here there is a point, although I am not necessarily convinced that dynamic modules are worth the pain. If adding stuff to the interpreter would be easier, most of the internal modules might vanish....  However, we have them, so we should keep the option.
 
-> H.:
-> Beside the main Singular, parts are used by:
-> 
+> H.: Beside the main Singular, parts are used by:
 >  * SAGE/GAP: libsingular.so
 >  * Macaulay2: factory
 >
 > So we need at least the possibility to provide Singular as a shared
 > library and have factory as a (mostly) separate part of Singular.
 >
-> > C.:
-> > Fine - but this is going to be tricky if factory would start using
-> > Singular for number field arithmetic - which should happen as soon as
-> > we've the number fields up properly. They will be much faster...
+> > C.: Fine - but this is going to be tricky if factory would start using Singular for number field arithmetic - which should happen as soon as we've the number fields up properly. They will be much faster...
 >
-> H.:
-> On the other side, dynamic modules: syzextra should be integrated in the main part, gfanlib can be integrated, but the interface to python should not be part of the main Singular (or do we really want a complete python interpreter and library there?),
+> H.: On the other side, dynamic modules: syzextra should be integrated in the main part, gfanlib can be integrated, but the interface to python should not be part of the main Singular (or do we really want a complete python interpreter and library there?),
 >
 > > C.: We don't
 >
@@ -46,14 +52,15 @@ Result: unnecessarily long single files, just to avoid the build system)
 >
 > H.: anyway, why not use it also for development etc.?
 >
-> > C.: I'd like for development to be as close to the final thing as possible,
-> > otherwise, the interpreter interface won't be tested (as it's not used).
-> > The experience in KaSH/Magma is that only stuff that is put into the
-> > proper place with external bindings (interpreter) is actually tested
-> > properly.
+> > C.: I'd like for development to be as close to the final thing as possible, otherwise, the interpreter interface won't be tested (as it's not used). The experience in KaSH/Magma is that only stuff that is put into the proper place with external bindings (interpreter) is actually tested properly.
 > > 
-> > I've used system, but would argue for a easier way to do "proper"
-> > functions, developed as part of the project and there to stay.
+> > I've used system, but would argue for a easier way to do "proper" functions, developed as part of the project and there to stay.
+
+> > > O.: "dynamic modules" were mostly introduced in order to simplify development and ease the maintenance cost. One tests them by loading them into a once compiled Singular without rebuilding anything else. 
+> > > The plan was to turn most of Singular parts into separate "dynamic modules". 
+> > > Moreover currently "dynamic modules" can be built into Singular if necessary. 
+> > > After some initial environment setup - developing "dynamic modules" is much easier than hacking the Singular internals directly.
+
 
  *  a re-structuring in the interpreter should make it easier to interact
    with it. Currently, while not difficult, it is non-trivial to add new
