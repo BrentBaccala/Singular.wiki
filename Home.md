@@ -6,6 +6,8 @@ These pages are oriented towards developers. See [the Singular web site](http://
 
 [[Step by Step Instructions for Contributing to Singular]]
 
+[[Step by Step Instructions for Kernel Developers]]
+
 # Development notes
 * [[Building Singular from source]] (short version for experts)
 * [[Development model]]
