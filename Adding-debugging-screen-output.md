@@ -2,16 +2,16 @@ Here we discuss how to add debugging screen output to an already present Singula
 
 * In the file `libpolys/coeffs/coeffs.h` we add a screen output to the function `n_Add` (which adds two numbers): 
 
-  To do this change
+  To do this, change
 
-       ```javascript 
+  ```javascript 
        static inline number n_Add(number a, number b, const coeffs r) 
          { 
             assume(r != NULL); 
             assume(r->cfAdd!=NULL);  
             return r->cfAdd(a, b, r); 
           }
-        ```
+   ```
 
     into
 
