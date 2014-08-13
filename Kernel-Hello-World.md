@@ -48,4 +48,26 @@
     system("myadd", x, y);
     
 * We now discuss how to add a function to Singular, which should stay there permanently:  
+  1. embed into Singular interpreter
+    * add new header: myadd.h, sources: myadd.cc to libSingular.la (see doxygen build system documentation: <http://www.mathematik.uni-kl.de/~motsak/dox/html/adding_kernel_package.html>)
+    * myadd.h:
+#ifndef MYADD_H
+#define MYADD_H
+/****************************************
+*  Computer Algebra System SINGULAR     *
+****************************************/
+/**
+@file myadd.h doxy docu for myadd
+*/
+#include <kernel/structs.h>
+
+poly myadd (const poly p2, const poly p2, ring r);
+BOOLEAN myadd (leftv h, leftv res);
+#endif
+
+ 
+  2. as a loadable module
+
+
+
 * Contribute your changes to the Singular repository as described in [[Step by Step Instructions for Contributing to Singular]].
