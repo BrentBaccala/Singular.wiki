@@ -23,7 +23,7 @@ If you have written a Singular library and would like this to become part of Sin
 
      This step you may want to do every time before you do changes in your local repository.
 
-     If you have other people contributing to your repository, you have to be careful with this step. For details see ***   
+     If you have other people contributing to your repository, you have to be careful with this step. For details see [[Instructions for contributing to private repositories]].
 
 6. Update your personal github repository:
    * `git push myorigin spielwiese`
