@@ -35,9 +35,10 @@ We assume that you are in the `Sources` directory.
   ```c
   static inline number n_Add(number a, number b, const coeffs r) 
      { 
-         assume(r != NULL); 
-         assume(r->cfAdd!=NULL);  
-         return r->cfAdd(a, b, r); 
+    ring r;
+    number n=1;
+    number m=2;
+    n+m;
      }
   ```
 
