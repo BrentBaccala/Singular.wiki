@@ -1,6 +1,6 @@
 * We assume that you have installed Singular from the sources as described in [[Step by Step Installation Instructions for Singular]]. 
 
-*We first describe to add a debugging screen output to a given arithmetic function.
+* We first describe to add a debugging screen output to a given arithmetic function.
 
   * In the file libpolys/coeffs/coeffs.h we add a screen output to the function n_Add (which adds two numbers): Change
 
