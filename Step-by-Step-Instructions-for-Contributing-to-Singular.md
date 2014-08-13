@@ -21,7 +21,9 @@ If you have written a Singular library and would like this to become part of Sin
 5. Update your local repository:
    * `git pull --rebase origin spielwiese`
 
-     This step you may want to do every time before you do changes in your local repository.   
+     This step you may want to do every time before you do changes in your local repository.
+
+     If you have other people contributing to your repository, you have to be careful with this step. For details see ***   
 
 6. Update your personal github repository:
    * `git push myorigin spielwiese`
