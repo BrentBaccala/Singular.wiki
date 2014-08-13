@@ -2,7 +2,15 @@ Here we discuss how to quickly add an experimental feature to Singular to make i
 
 The file `extras.cc` 
 
-/*==================== myadd ==================================*/
+* In the file `extras.cc` add in the function
+  ```c
+    static BOOLEAN jjEXTENDED_SYSTEM(leftv res, leftv h)
+  ```
+  
+  after some `else` the code
+
+  ```c 
+  /*==================== myadd ==================================*/
     if(strcmp(sys_cmd,"myadd")==0)
     { // input: h, output: res
  
@@ -20,9 +28,13 @@ The file `extras.cc`
       return FALSE;
     }
     else
-  * Compile Singular by `make`
-  * Start Singular by `./Singular/Singular`
-  * Try out your function by
+  ```
+
+* Compile Singular by doing `make`
+* Start Singular by `./Singular/Singular`
+* Try out your function by
+
+  ```c
     ring r=0,(x,y),dp;
     system("myadd", x, y);
- 
+  ```
