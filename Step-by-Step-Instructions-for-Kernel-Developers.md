@@ -11,3 +11,5 @@ We discuss the following topics:
   Here we discuss how to add debugging screen output to an already present Singular function.
 
 * [[Adding an experimental function to Singular]]
+
+  Here we discuss how to quickly add an experimental feature to Singular to make it available in the Interpreter. 
