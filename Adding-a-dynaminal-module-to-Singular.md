@@ -1,0 +1,1 @@
+Adding a dynaminal module to Singular
