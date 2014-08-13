@@ -20,7 +20,7 @@ Here we discuss how to add debugging screen output to an already present Singula
       { 
            assume(r != NULL);
            assume(r->cfAdd!=NULL);
-           Print("n_Add(a,b,r), a: ");
+           Print("n_Add(a,b,r) called with argument a = ");
            n_Print(a,r); 
            PrintLn(); 
            return r->cfAdd(a, b, r); 
