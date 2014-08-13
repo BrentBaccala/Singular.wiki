@@ -2,9 +2,9 @@ Here we discuss how to add debugging screen output to an already present Singula
 
 We assume that you are in the `Sources` directory.
 
-* In the file `libpolys/coeffs/coeffs.h` we add a screen output to the function `n_Add` (which adds two numbers): 
+* We add a screen output to the function `n_Add` (which adds two numbers): 
 
-  To do this, change
+  To do this, in the file `libpolys/coeffs/coeffs.h` change
 
   ```c
   static inline number n_Add(number a, number b, const coeffs r) 
