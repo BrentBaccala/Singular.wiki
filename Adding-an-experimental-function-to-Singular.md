@@ -2,3 +2,27 @@ Here we discuss how to quickly add an experimental feature to Singular to make i
 
 The file `extras.cc` 
 
+/*==================== myadd ==================================*/
+    if(strcmp(sys_cmd,"myadd")==0)
+    { // input: h, output: res
+ 
+      // 1st argument
+      assume( h->Typ() != POLY_CMD);
+      poly p1 = (poly)h->Data(); h = h->next;
+      // 2nd argument
+      assume( h->Typ() != POLY_CMD);
+      poly p2 = (poly)h->Data(); 
+
+      poly sum = p_Add_q(pMult(p1, p1), pMult(p2, p2), currRing);
+      
+      res->rtyp=POLY_CMD;
+      res->data=(void *)sum;
+      return FALSE;
+    }
+    else
+  * Compile Singular by `make`
+  * Start Singular by `./Singular/Singular`
+  * Try out your function by
+    ring r=0,(x,y),dp;
+    system("myadd", x, y);
+ 
