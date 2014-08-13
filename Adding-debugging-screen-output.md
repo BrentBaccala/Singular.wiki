@@ -32,7 +32,7 @@ We assume that you are in the `Sources` directory.
 * Compile Singular by doing `make` 
 * Start Singular by `./Singular/Singular`
 * Try out the screen output by doing
-  ```c
+  ```python
     ring r;
     number n=1;
     number m=2;
