@@ -1,5 +1,7 @@
 Here we discuss how to add debugging screen output to an already present Singular function.
 
+We assume that you are in the `Sources` directory.
+
 * In the file `libpolys/coeffs/coeffs.h` we add a screen output to the function `n_Add` (which adds two numbers): 
 
   To do this, change
@@ -27,10 +29,12 @@ Here we discuss how to add debugging screen output to an already present Singula
        }
     ```
 
-  * Compile Singular by `make`
-  * Start Singular by `./Singular/Singular`
-  * Try out the screen output by
-    `ring r;`
-    `number n=1;`
-    `number m=2;`
+* Compile Singular by doing `make` 
+* Start Singular by `./Singular/Singular`
+* Try out the screen output by
+    ```c
+    ring r;
+    number n=1;
+    number m=2;
+    ```
     `n+m;`
