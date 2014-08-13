@@ -1,5 +1,9 @@
 Here we collect instructions which describe how to add your own new functions to the Singular Kernel and how to make them available in the Interpreter.
 
+* We assume that you have installed Singular from the sources as described in [[Step by Step Installation Instructions for Singular]]. 
+
+
+
 We discuss the following topics:
 
 * [[Kernel Hello World]]
