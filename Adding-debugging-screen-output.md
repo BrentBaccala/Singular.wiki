@@ -1,0 +1,1 @@
+Here we describe at an example how to add debugging screen output.
