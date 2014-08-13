@@ -9,3 +9,5 @@ We discuss the following topics:
 * [[Adding debugging screen output]]
 
   Here we discuss how to add debugging screen output to an already present Singular function.
+
+* [[Adding an experimental function to Singular]]
