@@ -32,6 +32,15 @@ We assume that you are in the `Sources` directory.
 * Compile Singular by doing `make` 
 * Start Singular by `./Singular/Singular`
 * Try out the screen output by doing
+  ```c
+  static inline number n_Add(number a, number b, const coeffs r) 
+     { 
+         assume(r != NULL); 
+         assume(r->cfAdd!=NULL);  
+         return r->cfAdd(a, b, r); 
+     }
+  ```
+
   ```python
     ring r;
     number n=1;
