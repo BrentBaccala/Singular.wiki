@@ -1,6 +1,6 @@
 Here we discuss how to quickly add an experimental feature to Singular to make it available in the Interpreter. Note that your function should not stay in this environment.
 
-The file `extras.cc` 
+The file `extras.cc` there is a wrapper function `jjEXTENDED_SYSTEM` which allows you to add your own code to be immediately available in the interpreter. Note that this will not check the types of the arguments automatically. This is usually only intended for testing purposes, so your code should not stay in here but should eventually move either to some proper place in some existing file (see ***) or to a new file (see ***).
 
 * In the file `extras.cc` add in the function
   ```c
