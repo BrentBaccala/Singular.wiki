@@ -19,4 +19,33 @@
     `number n=1;`
     `number m=2;`
     `n+m;`
+* We now discuss how to add an experimental function to Singular, which will be accessible in the interpreter:
+  * Add your function to the file `extra.cc`.
+  * We add the following function, which will add the squares of two polynomials:
+
+/*==================== myadd ==================================*/
+    if(strcmp(sys_cmd,"myadd")==0)
+    { // input: h, output: res
+ 
+      // 1st argument
+      assume( h->Typ() != POLY_CMD);
+      poly p1 = (poly)h->Data(); h = h->next;
+      // 2nd argument
+      assume( h->Typ() != POLY_CMD);
+      poly p2 = (poly)h->Data(); 
+
+      poly sum = p_Add_q(pMult(p1, p1), pMult(p2, p2), currRing);
+      
+      res->rtyp=POLY_CMD;
+      res->data=(void *)sum;
+      return FALSE;
+    }
+    else
+  * Compile Singular by `make`
+  * Start Singular by `./Singular/Singular`
+  * Try out your function by
+    ring r=0,(x,y),dp;
+    system("myadd", x, y);
+    
+* We now discuss how to add a function to Singular, which should stay there permanently:  
 * Contribute your changes to the Singular repository as described in [[Step by Step Instructions for Contributing to Singular]].
