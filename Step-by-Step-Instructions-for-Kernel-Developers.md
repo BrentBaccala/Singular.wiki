@@ -22,7 +22,7 @@ We discuss the following topics:
 
   Here we discuss how to add a new source code file to Singular, include it into the build system and make it available in the interpreter.
 
-* [[Adding a dynaminal module to Singular]]
+* [[Adding a dynamical module to Singular]]
 
   Here we discuss how to add a new dynamical module to Singular and include it into the build system.
 
