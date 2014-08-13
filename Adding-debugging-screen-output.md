@@ -32,9 +32,9 @@ We assume that you are in the `Sources` directory.
 * Compile Singular by doing `make` 
 * Start Singular by `./Singular/Singular`
 * Try out the screen output by doing
-    ```c
+  ```c
     ring r;
     number n=1;
     number m=2;
     n+m;
-    ```
+  ```
