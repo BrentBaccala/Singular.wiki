@@ -20,9 +20,7 @@ The file `extras.cc`
       // 2nd argument
       assume( h->Typ() != POLY_CMD);
       poly p2 = (poly)h->Data(); 
-
       poly sum = p_Add_q(pMult(p1, p1), pMult(p2, p2), currRing);
-      
       res->rtyp=POLY_CMD;
       res->data=(void *)sum;
       return FALSE;
