@@ -1,1 +1,1 @@
-Here we describe at an example how to add debugging screen output.
+Here we discuss how to add debugging screen output to an already present Singular function.
