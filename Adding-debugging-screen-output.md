@@ -33,16 +33,6 @@ We assume that you are in the `Sources` directory.
 * Start Singular by `./Singular/Singular`
 * Try out the screen output by doing
   ```c
-  static inline number n_Add(number a, number b, const coeffs r) 
-     { 
-    ring r;
-    number n=1;
-    number m=2;
-    n+m;
-     }
-  ```
-
-  ```python
     ring r;
     number n=1;
     number m=2;
