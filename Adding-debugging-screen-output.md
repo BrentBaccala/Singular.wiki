@@ -5,18 +5,27 @@ Here we discuss how to add debugging screen output to an already present Singula
   To do this, change
 
   ```c
-       static inline number n_Add(number a, number b, const coeffs r) 
-         { 
-            assume(r != NULL); 
-            assume(r->cfAdd!=NULL);  
-            return r->cfAdd(a, b, r); 
-          }
+  static inline number n_Add(number a, number b, const coeffs r) 
+     { 
+         assume(r != NULL); 
+         assume(r->cfAdd!=NULL);  
+         return r->cfAdd(a, b, r); 
+     }
    ```
 
     into
 
-       `static inline number n_Add(number a, number b, const coeffs r)
-       { assume(r != NULL); assume(r->cfAdd!=NULL); Print("n_Add(a,b,r), a: "); n_Print(a,r); PrintLn(); return r->cfAdd(a, b, r); }`
+   ```c
+   static inline number n_Add(number a, number b, const coeffs r)
+      { 
+           assume(r != NULL);
+           assume(r->cfAdd!=NULL);
+           Print("n_Add(a,b,r), a: ");
+           n_Print(a,r); 
+           PrintLn(); 
+           return r->cfAdd(a, b, r); 
+       }
+    ```
 
   * Compile Singular by `make`
   * Start Singular by `./Singular/Singular`
