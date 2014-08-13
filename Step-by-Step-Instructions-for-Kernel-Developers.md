@@ -13,3 +13,16 @@ We discuss the following topics:
 * [[Adding an experimental function to Singular]]
 
   Here we discuss how to quickly add an experimental feature to Singular to make it available in the Interpreter. 
+
+* [[Adding a new function to an existing file]]
+
+  Here we discuss adding a function which will fit in some existing file and make it available in the interpreter.
+
+* [[Adding a new source file to Singular]]
+
+  Here we discuss how to add a new source code file to Singular, include it into the build system and make it available in the interpreter.
+
+* [[Adding a dynaminal module to Singular]]
+
+  Here we discuss how to add a new dynamical module to Singular and include it into the build system.
+
