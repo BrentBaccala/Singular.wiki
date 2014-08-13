@@ -4,8 +4,14 @@ Here we discuss how to add debugging screen output to an already present Singula
 
   To do this change
 
-       `static inline number n_Add(number a, number b, const coeffs r) 
-       { assume(r != NULL); assume(r->cfAdd!=NULL); return r->cfAdd(a, b, r); }`
+       ```javascript 
+       static inline number n_Add(number a, number b, const coeffs r) 
+         { 
+            assume(r != NULL); 
+            assume(r->cfAdd!=NULL);  
+            return r->cfAdd(a, b, r); 
+          }
+        ```
 
     into
 
