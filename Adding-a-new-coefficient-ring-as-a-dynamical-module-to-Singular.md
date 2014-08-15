@@ -1,0 +1,1 @@
+Adding a new coefficient ring as a dynamical module to Singular
