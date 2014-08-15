@@ -1,1 +1,1 @@
-Adding a new coefficient ring as a dynamical module to Singular
+As an example we discuss here how to integrate a new coeffcient ring (myOwnIntegers) as a dynamical module to Singular and include it into the build system.
