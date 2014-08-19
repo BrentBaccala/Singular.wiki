@@ -7,6 +7,7 @@ Lets take the same example as before: we want to add the functinos that takes tw
 
 in libpolys/coeffs/numbers.cc add the function:
 
+```c
 number n_myAdd(number A, number B, const coeffs R)
 {
   number AA = n_Mult(A, A, R),
@@ -16,6 +17,7 @@ number n_myAdd(number A, number B, const coeffs R)
   n_Delete(&BB, R);
   return CC;
 }
+```
 
 (Be sure you understand the memory management, in particular, the reason for the calls to n_Delete())
 Now, after a compile, the function is ready to use - however, it is not yet sValCmd1 dArith1available in the interpreter.
