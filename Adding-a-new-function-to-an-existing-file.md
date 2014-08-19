@@ -1,4 +1,4 @@
-Adding a new function to an existing file.
+Here we describe how to add new function to an existing file.
 
 Lets take the same example as before: we want to add the functinos that takes two numbers, A and B and computes A^2+B^2. In `libpolys/coeffs/numbers.h` add the line
 ```c
