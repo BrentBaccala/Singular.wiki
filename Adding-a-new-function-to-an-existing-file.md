@@ -32,8 +32,11 @@ Lets take the same example as before: we want to add the functinos that takes tw
     (it is not important, but try to keep the list alphabetically sorted)
   * In `Singular/table.h`:
     * in `cmdnames cmds[]` add in the correct (alphabetical) position:
+
       `"myAdd",        0, MYADD_CMD ,          CMD_2`
+
       (where CMD_2 indicates that we take to arguments)
+
     * find sValCmd2 dArith2 and add
       ,{D(jjMyAdd),   MYADD_CMD,            NUMBER_CMD,     NUMBER_CMD, NUMBER_CMD, ALLOW_PLURAL | ALLOW_RING}
   * In `Singular/iparith.cc` add a function
