@@ -1,6 +1,6 @@
 Adding a new function to an existing file.
 
-Lets take the same example as before: we want to add the functinos that takes two numbers, A and B and computes A^2+B^2. In libpolys/coeffs/numbers.h add the line
+Lets take the same example as before: we want to add the functinos that takes two numbers, A and B and computes A^2+B^2. In `libpolys/coeffs/numbers.h` add the line
 ```c
   number n_myAdd(number A, number B, const coeffs R);
 ```
