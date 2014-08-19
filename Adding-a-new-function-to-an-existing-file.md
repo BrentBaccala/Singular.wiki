@@ -5,7 +5,7 @@ Lets take the same example as before: we want to add the functinos that takes tw
   number n_myAdd(number A, number B, const coeffs R);
 ```
 
-in libpolys/coeffs/numbers.cc add the function:
+In `libpolys/coeffs/numbers.cc` add the function:
 
 ```c
 number n_myAdd(number A, number B, const coeffs R)
