@@ -37,8 +37,10 @@ Lets take the same example as before: we want to add the functinos that takes tw
 
       (where CMD_2 indicates that we take to arguments)
 
-    * find sValCmd2 dArith2 and add
-      ,{D(jjMyAdd),   MYADD_CMD,            NUMBER_CMD,     NUMBER_CMD, NUMBER_CMD, ALLOW_PLURAL | ALLOW_RING}
+    * find `sValCmd2 dArith2` and add
+
+      `,{D(jjMyAdd),   MYADD_CMD,            NUMBER_CMD,     NUMBER_CMD, NUMBER_CMD, ALLOW_PLURAL | ALLOW_RING}`
+
   * In `Singular/iparith.cc` add a function
      ```c
      static BOOLEAN jjMyAdd(leftv res, leftv v)
