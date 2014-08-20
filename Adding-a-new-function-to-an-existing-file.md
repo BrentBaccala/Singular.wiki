@@ -43,12 +43,11 @@ Lets take the same example as before: we want to add the functinos that takes tw
 
   * In `Singular/iparith.cc` add a function
      ```c
-     static BOOLEAN jjMyAdd(leftv res, leftv v)
+     static BOOLEAN jjMyAdd(leftv res, leftv u,leftv v)
      {
-         number a=(number)v->Data();
-         v = v->Next();
+         number a=(number)u->Data();
          number b=(number)v->Data(),
-         c = n_myAdd(a,b,currRing);
+         number c = n_myAdd(a,b,currRing);
          res ->data = (char *)c;
          return FALSE;
      }
