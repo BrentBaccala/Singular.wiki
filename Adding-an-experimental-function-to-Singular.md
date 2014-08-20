@@ -16,16 +16,22 @@ As an example, we show how to add a function which for two polynomial a and b wi
     if(strcmp(sys_cmd,"myadd")==0)
     { // input: h, output: res
  
-      // 1st argument
-      assume( h->Typ() != POLY_CMD);
-      poly p1 = (poly)h->Data(); h = h->next;
-      // 2nd argument
-      assume( h->Typ() != POLY_CMD);
-      poly p2 = (poly)h->Data(); 
-      poly sum = p_Add_q(pMult(p1, p1), pMult(p2, p2), currRing);
-      res->rtyp=POLY_CMD;
-      res->data=(void *)sum;
-      return FALSE;
+      // test type of arguments
+      if((h->Typ() == POLY_CMD)
+      && (h->next!=NULL)
+      && (h->next->Typ() == POLY_CMD))
+      {
+        // 1st argument
+        poly p1 = (poly)h->Data(); h = h->next;
+        // 2nd argument
+        poly p2 = (poly)h->Data(); 
+        poly sum = p_Add_q(pMult(p1, p1), pMult(p2, p2), currRing);
+        res->rtyp=POLY_CMD;
+        res->data=(void *)sum;
+        return FALSE;
+      }
+      else
+        return TRUE;
     }
     else
   ```
