@@ -42,6 +42,6 @@ We assume that you are in the `Sources` directory.
 Remarks:
 * one should never add such code the the n_-routines but to the specific npAdd, nlAdd etc.
 * if one really want to catch all additions, patch jjPLUS_N in Singular/iparith.cc
-* n_Print is a bad hacki - it destroys the current output buffer,
+* n_Print is a bad hack - it destroys the current output buffer,
   the correct routine for writing numbers is n_Write
   (which is a little bit uneasy to use because it outputs into a buffer, not the screen)
