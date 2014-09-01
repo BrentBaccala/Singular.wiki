@@ -39,7 +39,7 @@ We assume that you are in the `Sources` directory.
     number m=2;
     n+m;
   ```
-Remarks:
+Warnings, why you should do this only for testing purposes and remove afterwards:
 * one should never add such code the the n_-routines but to the specific npAdd, nlAdd etc.
 * if one really want to catch all additions, patch jjPLUS_N in Singular/iparith.cc
 * n_Print is a bad hack - it destroys the current output buffer,
