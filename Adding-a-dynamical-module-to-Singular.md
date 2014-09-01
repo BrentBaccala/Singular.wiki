@@ -1,2 +1,1 @@
-
-Adding a dynamical module to Singular [ftp://www.mathematik.uni-kl.de/pub/Math/Singular/doc/modules.pdf](C/C++ Modules in Singular)
+Here we give a brief description how to add a dynamical module to Singular, for more details see [C/C++ Modules in Singular](ftp://www.mathematik.uni-kl.de/pub/Math/Singular/doc/modules.pdf)
