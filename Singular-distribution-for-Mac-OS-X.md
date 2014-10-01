@@ -1,4 +1,3 @@
-
 We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular4*.dmg` with an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
 
 
@@ -6,6 +5,7 @@ We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.
 
 Note that in this release: 
 * we use GMP instead of MPIR for Singular and cdd' tools!
+* syzextra and gfanlib dynamic modules are built-in
 * polymake-related functionality was not built-in since there exists no static build of libpolymake at the moment 
 * we include no pyobject dynamic module & Python 
 * we include no mathicgb dynamic module & tbb, mathic, memtailor
@@ -16,14 +16,15 @@ Download links:
 * pure 64 bit: [**Singular4-0-1_64.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular4-0-1_64.dmg)
 * 32 bit Singular + 64 bit tools: [**Singular4-0-1_32.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular4-0-1_32.dmg)
 
-Note that `Singular.app` contains a recent (static, all-in-one) build of Singular for Mac OS X, with the following  libraries built into the Singular executable module:
+Note that `Singular.app` contains a recent (static, all-in-one) build of Singular (git commit id: 13f5550) for Mac OS X, with the following  libraries built into the Singular executable module:
 
 * ncurses: 5.9-20131116
 * readline: 6.2
 * mpfr: 3.1.2
 * mpir: 2.6.0 (used instead of GMP for 3rd party 64-bit tools)
-* flint: 
-* ntl: 
+* flint: 2.4.4
+* ntl: 6.2.0
+* gmp: 6.0.0
 * cddlib: 094g
 
 Moreover this package is quite big since it includes most of 3rd party tools, which may be used by Singular libraries.
