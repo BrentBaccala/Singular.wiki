@@ -13,7 +13,6 @@ Note that `Singular.app` contains a recent (static, all-in-one) build of Singula
 * ncurses: 5.9-20131116
 * readline: 6.2
 * mpfr: 3.1.2
-* mpir: 2.6.0 (used instead of GMP for 3rd party 64-bit tools)
 * flint: 2.4.4
 * ntl: 6.2.0
 * gmp: 6.0.0
@@ -28,6 +27,7 @@ The following standalone 3rd party tools are included:
 * TOPCOM: 0.17.4
 * cddlib: 094g
 * gfan: 0.5
+* mpir: 2.6.0 (used instead of GMP for some 3rd party 64-bit tools)
 * surf, surfer, [display](https://gist.github.com/malex984/8031689#file-display-cc): static native build for Mac OS X without any need for X11!
 
 Note that in this release: 
