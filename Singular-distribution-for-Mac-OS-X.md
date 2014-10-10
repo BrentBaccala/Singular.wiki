@@ -2,13 +2,13 @@
 
 ---- 
 
-We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular4*.dmg` with an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app`.
+We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular4*.dmg` which, after download, yields an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app` upon double-clicking.
 
 Download links: 
 * pure 64 bit: [**Singular4-0-1_64.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular4-0-1_64.dmg)
 * 32 bit Singular + 64 bit tools: [**Singular4-0-1_32.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular4-0-1_32.dmg)
 
-Note that `Singular.app` contains a recent (static, all-in-one) build of Singular (git commit id: 13f5550) for Mac OS X, with the following  libraries built into the Singular executable module:
+Note that `Singular.app` contains a (static, all-in-one) build of Singular (git commit id: 13f5550) for Mac OS X, with the following 3rd party libraries already built into the Singular executable module:
 
 * ncurses: 5.9-20131116
 * readline: 6.2
@@ -18,9 +18,8 @@ Note that `Singular.app` contains a recent (static, all-in-one) build of Singula
 * gmp: 6.0.0
 * cddlib: 094g
 
-Moreover this package is quite big since it includes most of 3rd party tools, which may be used by Singular libraries.
-
-The following standalone 3rd party tools are included:
+Furthermore, the following 3rd party software packages are included in
+`Singular.app`:
 
 * 4ti2: 1.6
 * Normaliz: 2.7
@@ -37,13 +36,11 @@ Note that in this release:
 * we include no pyobject dynamic module & Python 
 * we include no mathicgb dynamic module & tbb, mathic, memtailor
 
-
-
 Purpose: Singular.app will start Singular within a new Terminal window
 
-Note: in order to start Singular within EMacs (which is thus required) just rename Singular.app into ESingular.app. 
+Note: in order to start Singular within EMacs (which is then required), just rename (a copy of) Singular.app into ESingular.app. 
 
-Note2: for runing Singular inside an X11 terminal (X11 is required for this) - one can use  `Singular.app/Contents/bin/TSingular`
+Note2: for runing Singular inside an X11 terminal (X11 is required for this) one can use  `Singular.app/Contents/bin/TSingular`
 
 ps: `Singular.app` can be moved to any (writeable) location (e.g. /Applications), but please do not rename it into anything else than ESingular.app. **Note that dragging an application into your Dock does NOT copy it but creates a link to its _original_ location!**  
 
