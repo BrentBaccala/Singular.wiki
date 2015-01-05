@@ -31,7 +31,7 @@ Furthermore, the following 3rd party software packages are included in
 * surf, surfer, [display](https://gist.github.com/malex984/8031689#file-display-cc): static native build for Mac OS X without any need for X11!
 
 Note that _in this release_: 
-* we use GMP instead of MPIR for Singular, flint and cdd' tools!
+* we use GMP instead of MPIR for Singular and cdd' tools!
 * syzextra, gfanlib and *pyobject* dynamic modules are built-in
 * polymake-related functionality was not built-in since there exists no static build of libpolymake at the moment 
 * pyobject dynamic module embedds Python into Singular
