@@ -82,7 +82,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `cd flint-2.4`
 
    Compile flint and install into the folder tmp in your home directory
-   * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-shared --with-mpfr=/usr`
+   * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-static`
    * `make -j 2`
    * `make install`
 
