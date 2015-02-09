@@ -77,9 +77,9 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Create a directory and download FLINT:
    * `mkdir flint`
    * `cd flint`
-   * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
-   * `tar xvfz flint-2.4-beta1.tar.gz`
-   * `cd flint-2.4`
+   * `wget http://flintlib.org/flint-2.4.4.tar.gz`
+   * `tar xvfz flint-2.4.4.tar.gz`
+   * `cd flint-2.4.4`
 
    Compile flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-static`
