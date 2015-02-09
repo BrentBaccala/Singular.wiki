@@ -65,7 +65,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `cd cddlib-094g`
 
    Compile cddlib and install into the folder tmp in your home directory:
-   * `./configure --prefix=/home/tmp`
+   * `./configure --prefix=/home/tmp --disable-static`
    * `make -j 2`
    * `make install`
 
@@ -101,7 +101,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Compile 4ti2:
    * `./configure`
    * `make`
-   * `make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
+   * `make install` (requires write permissionsi to /usr, if you don't have ask your administrator to install 4ti2)
 
    Return to the folder Singular4:
    * `cd ../../`
