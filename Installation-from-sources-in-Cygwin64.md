@@ -42,13 +42,13 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Download NTL:
    * `mkdir ntl`
    * `cd ntl`
-   * `wget http://www.shoup.net/ntl/ntl-6.0.0.tar.gz`
-   * `tar -xvf ntl-6.0.0.tar.gz`
-   * `cd ntl-6.0.0`
+   * `wget http://www.shoup.net/ntl/ntl-8.1.2.tar.gz`
+   * `tar -xvf ntl-8.1.2.tar.gz`
+   * `cd ntl-8.1.2`
    * `cd src`
 
    Compile NTL and install into the folder tmp in your home directory:
-   * `./configure DEF_PREFIX=/home/tmp NTL_GMP_LIP=on`
+   * `./configure DEF_PREFIX=/home/tmp NTL_GMP_LIP=on SHARED=on`
    * `make`
    * `make install`
   
