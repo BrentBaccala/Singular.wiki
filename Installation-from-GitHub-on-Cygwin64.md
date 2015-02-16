@@ -38,9 +38,23 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
    Although you can now compile Singular, we strongly recommend to install some more scientific packages (otherwise some features will not be available).
    
-3. Install NTL:
+3. Install the static version of GMP:
 
-   Download NTL:
+   * wget https://gmplib.org/download/gmp/gmp-6.0.0a.tar.xz
+   * tar xf gmp-6.0.0a.tar.xz
+   * cd gmp-6.0.0
+   * ./configure --prefix=/usr --disable-shared
+   * make && make install
+
+4. Install the static version of readline:
+
+   * wget http://ftp.gnu.org/gnu/readline/readline-6.3.tar.gz
+   * tar xf readline-6.3.tar.gz
+   * cd readline-6.3
+   * ./configure --prefix=/usr --disable-shared
+   * make && make install
+
+5  Download NTL:
    * `mkdir ntl`
    * `cd ntl`
    * `wget http://www.shoup.net/ntl/ntl-6.0.0.tar.gz`
@@ -56,7 +70,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Return to the folder Singular4
    * `cd ../../../`
 
-4. Install CDDLIB:
+6. Install CDDLIB:
 
    Download CDDLIB:
    * `mkdir cddlib`
@@ -73,7 +87,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Return to the folder Singular4:
    * `cd ../../`
 
-5. Install FLINT:
+7. Install FLINT:
 
    Create a directory and download FLINT:
    * `mkdir flint`
@@ -89,7 +103,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Return to the folder Singular4
    * `cd ../../`
 
-6. Download and install 4ti2 (used by some Singular commands for lattice computations):
+8. Download and install 4ti2 (used by some Singular commands for lattice computations):
 
    Create a directory and download 4ti2:
    * `mkdir 4ti2`
@@ -106,7 +120,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Return to the folder Singular4:
    * `cd ../../`
 
-7. Compile Singular:
+9. Compile Singular:
 
   We specify the location of NTL, FLINT and the location to install the Singular binaries.
    * `cd Sources`
@@ -115,7 +129,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `make -j 2`
    * `make install`
 
-8. Run the Singular binary
+10. Run the Singular binary
   (this should now be located in the folder Singular4 in your home directory):
    * `cd /home`
    * `./Singular4/bin/Singular`
