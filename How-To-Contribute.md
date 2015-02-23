@@ -14,7 +14,7 @@ Feel free to ask for comments or a review of your changes on the mailing list as
 Before sending a pull request to merge your changes, make sure that
 
  * any new functions are properly documented
- * new functions are tested ([how to test](http://singular-team.blogspot.de/2011/03/testing-contributed-libraries.html))<br>
+ * new functions are tested ([how to write a test](http://singular-team.blogspot.de/2011/03/testing-contributed-libraries.html))<br>
     * consider special cases! Optimally all decision branches of new functions should be covered by tests
  * the Singular test suite passes without failure. [Instructions on running the test suite](Running-test) is available on this wiki.
 
