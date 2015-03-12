@@ -5,7 +5,7 @@
 We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular4*.dmg` which, after download, yields an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app` upon double-clicking.
 
 Download links: 
-* pure 64 bit: [**Singular401_64.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular402_64.dmg)
+* pure 64 bit: [**Singular402_64.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular402_64.dmg)
 * 32 bit Singular + 64 bit tools: [**Singular402_32.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular402_32.dmg)
 
 Note that `Singular.app` contains a (static, all-in-one) build of Singular (git commit id ~ [#542f92f1](https://github.com/Singular/Sources/commit/542f92f10705ed215900e20693f2325f35ffec54)) for Mac OS X, with the following 3rd party libraries already built into the Singular executable module:
