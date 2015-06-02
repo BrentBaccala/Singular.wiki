@@ -64,7 +64,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `make -j 2`
    * `make install`
    * `export LD_LIBRARY_PATH=$HOME/tmp/lib`
-       (if you are building only a statically linked version of flint)
+       (if you are not building only a statically linked version of flint)
 
    Return to the folder Singular4:
    * `cd ../../`
