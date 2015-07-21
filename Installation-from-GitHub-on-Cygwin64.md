@@ -1,3 +1,17 @@
+Latest Singular release 4.0.2 is available as package on both 32 bit and 64 bit Cygwin.
+
+https://cygwin.com/ml/cygwin-announce/2015-05/msg00041.html
+
+Also available at that date were:
+
+* 4ti2-1.6.2-1
+* cddlib-094g-1
+* ntl-8.1.2-1
+* flint-2.4.5-1
+* surf-1.0.6-1 
+
+---------------- old info ---------------------------------
+
 This page describes the installation of Singular from the latest sources from GitHub on Windows 64-bit systems using Cygwin64.
 
 Use this if you need a feature introduced after the last release or if you want to develop for Singular.
