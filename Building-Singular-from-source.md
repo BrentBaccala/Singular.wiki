@@ -48,8 +48,9 @@ Note: modules are not required to be static...
 
 # Build the old ```master``` Singular as follows:
 
-1. get the sources with `git clone -b trunk git://github.com/Singular2/Sources.git <directory_name>`
+1. get the sources with `git clone -b trunk git://github.com/Singular/Sources.git <directory_name>`
 1. `cd <directory_name_from_above>`
+1. git checkout master
 1. run `./configure` from the root directory
 1. `make install` (or `make -jN install`, where N as above), and _yes_ it should really be `install`!
 1. everything will be put to the newly created directory "$Architecture-$OS/" (e.g. x86_64-Linux, ix86-Linux etc.)
