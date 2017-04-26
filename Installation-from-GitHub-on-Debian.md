@@ -6,30 +6,30 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
 1. Install the necessary packages:
 
-  (requires root privileges, if you do not have root access, ask your administator to install these packages, you may check with `dpkg -l <package name>` whether the package is installed already)
+   (requires root privileges, if you do not have root access, ask your administator to install these packages, you may check with `dpkg -l <package name>` whether the package is installed already)
 
-  a. Version control system Git used to download Singular:
-     * `sudo apt-get install git`
+   a. Version control system Git used to download Singular:
+   * `sudo apt-get install git`
 
-  b. Tools necessary to compile Singular:
-     * `sudo apt-get install build-essential`
-     * `sudo apt-get install autoconf`
-     * `sudo apt-get install autogen`
-     * `sudo apt-get install libtool`
-     * `sudo apt-get install libreadline6-dev`
-     * `sudo apt-get install libglpk-dev`
+   b. Tools necessary to compile Singular:
+   * `sudo apt-get install build-essential`
+   * `sudo apt-get install autoconf`
+   * `sudo apt-get install autogen`
+   * `sudo apt-get install libtool`
+   * `sudo apt-get install libreadline6-dev`
+   * `sudo apt-get install libglpk-dev`
    
-  c. Tools necessary to build dep packages
-     * `sudo apt-get install debhelper`
+   c. Tools necessary to build dep packages
+   * `sudo apt-get install debhelper`
 
-  d. Scientific libraries used by Singular:
-     * `sudo apt-get install libgmp-dev`
-     * `sudo apt-get install libmpfr-dev`
-     * `sudo apt-get install libcdd-dev`
-     * `sudo apt-get install libntl-dev`
+   d. Scientific libraries used by Singular:
+   * `sudo apt-get install libgmp-dev`
+   * `sudo apt-get install libmpfr-dev`
+   * `sudo apt-get install libcdd-dev`
+   * `sudo apt-get install libntl-dev`
  
-  e. Third party math software called by Singular:
-     * `sudo apt-get install graphviz` (visualization of graphs)
+   e. Third party math software called by Singular:
+   * `sudo apt-get install graphviz` (visualization of graphs)
 
 2. Clone Singular from the git repository:
 
@@ -53,13 +53,13 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
 3. Download and build Flint:
 
-  Create a directory and download Flint:
+   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
    * `git clone https://github.com/wbhart/flint2.git flint2`
    * `cd flint2`
 
-  Compile Flint and install into the folder tmp in your home directory
+   Compile Flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
