@@ -19,7 +19,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
      * `sudo apt-get install libreadline6-dev`
      * `sudo apt-get install libglpk-dev`
    
-  c. Tools necessary to build deb packages
+  c. Tools necessary to build dep packages
      * `sudo apt-get install debhelper`
 
   d. Scientific libraries used by Singular:
