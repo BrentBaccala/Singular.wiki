@@ -5,7 +5,7 @@ There are three basic ways to obtain Singular:
 Do this if you need a new feature introduced after the last release, or if you want to develop for Singular.
 
 * Step by step instructions Linux systems:
-  * [Debian based systems](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile Flint, 4ti2, Surf, and Surfer.
+  * [Installation from GitHub on Debian](Installation from GitHub on Debian) (e.g. Ubuntu), includes instructions to compile Flint, 4ti2, Surf, and Surfer.
   * [Fedora based systems](Installation from GitHub on Fedora), includes instructions to compile Flint and 4ti2.
 
 * Shell scripts for doing the process automatically on Linux systems:
