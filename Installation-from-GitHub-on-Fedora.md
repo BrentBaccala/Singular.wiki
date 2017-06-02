@@ -6,7 +6,7 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
 1. Install the necessary packages:
 
-  (requires root privileges, if you do not have root access, ask your administator to install these packages)
+   (requires root privileges, if you do not have root access, ask your administator to install these packages)
 
    a. Version control system Git used to download Singular:
       * `sudo yum install git`
