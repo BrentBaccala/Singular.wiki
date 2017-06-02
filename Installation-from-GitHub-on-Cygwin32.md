@@ -120,7 +120,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `cd /home`
    * `./Singular4/bin/Singular`
 
-9. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Cygwin32).
+9. If you want to use the plotting tools Surfer and Surf follow these [[instructions|Installation of Surfer on Cygwin32]].
 
 
 
