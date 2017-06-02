@@ -6,24 +6,24 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
 1. Install the necessary packages:
 
-  (requires root privileges, if you do not have root access, ask your administator to install these packages)
+   (requires root privileges, if you do not have root access, ask your administator to install these packages)
 
-  a. Tools necessary to compile Singular:
-     * `sudo yum install gcc`
-     * `sudo yum install gcc-c++`
-     * `sudo yum install autoconf`
-     * `sudo yum install autogen`
-     * `sudo yum install libtool`
-     * `sudo yum install readline-devel`
+   a. Tools necessary to compile Singular:
+      * `sudo yum install gcc`
+      * `sudo yum install gcc-c++`
+      * `sudo yum install autoconf`
+      * `sudo yum install autogen`
+      * `sudo yum install libtool`
+      * `sudo yum install readline-devel`
 
-  b. Scientific libraries used by Singular:
-     * `sudo yum install gmp-devel`
-     * `sudo yum install mpfr-devel`
-     * `sudo yum install cddlib-devel`
-     * `sudo yum install ntl-devel`
+   b. Scientific libraries used by Singular:
+      * `sudo yum install gmp-devel`
+      * `sudo yum install mpfr-devel`
+      * `sudo yum install cddlib-devel`
+      * `sudo yum install ntl-devel`
      
-  c. Third party math software called by Singular:
-     * `sudo yum install graphviz` (visualization of graphs)
+   c. Third party math software called by Singular:
+      * `sudo yum install graphviz` (visualization of graphs)
 
 2. Clone Singular from the git repository:
 
@@ -46,14 +46,14 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
 3. Download and build Flint:
 
-  Create a directory and download Flint:
+   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
    * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
    * `tar xvfz flint-2.4-beta1.tar.gz`
    * `cd flint-2.4`
 
-  Compile Flint and install into the folder tmp in your home directory
+   Compile Flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
