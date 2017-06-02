@@ -8,26 +8,26 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
   (requires root privileges, if you do not have root access, ask your administator to install these packages)
 
-  a. Version control system Git used to download Singular:
-     * `sudo yum install git`
+   a. Version control system Git used to download Singular:
+      * `sudo yum install git`
 
-  b. Tools necessary to compile Singular:
-     * `sudo yum install gcc`
-     * `sudo yum install gcc-c++`
-     * `sudo yum install autoconf`
-     * `sudo yum install autogen`
-     * `sudo yum install libtool`
-     * `sudo yum install readline-devel`
+   b. Tools necessary to compile Singular:
+      * `sudo yum install gcc`
+      * `sudo yum install gcc-c++`
+      * `sudo yum install autoconf`
+      * `sudo yum install autogen`
+      * `sudo yum install libtool`
+      * `sudo yum install readline-devel`
 
-  c. Scientific libraries used by Singular:
-     * `sudo yum install gmp-devel`
-     * `sudo yum install mpfr-devel`
-     * `sudo yum install cddlib-devel`
-     * `sudo yum install ntl-devel`
+   c. Scientific libraries used by Singular:
+      * `sudo yum install gmp-devel`
+      * `sudo yum install mpfr-devel`
+      * `sudo yum install cddlib-devel`
+      * `sudo yum install ntl-devel`
      
-  d. Third party math software called by Singular:
-     * `sudo yum install graphviz` (visualization of graphs)
-     * `sudo yum install 4ti2` (Markov bases, graver bases, ... for toric ideals)
+   d. Third party math software called by Singular:
+      * `sudo yum install graphviz` (visualization of graphs)
+      * `sudo yum install 4ti2` (Markov bases, graver bases, ... for toric ideals)
 
 2. Clone Singular from the git repository:
 
