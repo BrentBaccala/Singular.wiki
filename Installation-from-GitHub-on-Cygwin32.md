@@ -108,7 +108,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
 7. Compile Singular:
 
-  We specify the location of NTL, FLINT and the location to install the Singular binaries.
+   We specify the location of NTL, FLINT and the location to install the Singular binaries.
    * `cd Sources`
    * `./autogen.sh`
    * `./configure --without-python --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
@@ -116,7 +116,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `make install`
 
 8. Run the Singular binary
-  (this should now be located in the folder Singular4 in your home directory):
+   (this should now be located in the folder Singular4 in your home directory):
    * `cd /home`
    * `./Singular4/bin/Singular`
 
