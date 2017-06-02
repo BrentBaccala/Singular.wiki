@@ -1,4 +1,4 @@
-Latest Singular release 4.0.2 is available as package on both 32 bit and 64 bit Cygwin.
+Note: Singular release 4.0.2 is available as package on both 32 bit and 64 bit Cygwin.
 
 https://cygwin.com/ml/cygwin-announce/2015-05/msg00041.html
 
@@ -10,7 +10,6 @@ Also available at that date were:
 * flint-2.4.5-1
 * surf-1.0.6-1 
 
----------------- old info ---------------------------------
 
 This page describes the installation of Singular from the latest sources from GitHub on Windows 64-bit systems using Cygwin64.
 
@@ -136,7 +135,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
 9. Compile Singular:
 
-  We specify the location of NTL, FLINT and the location to install the Singular binaries.
+   We specify the location of NTL, FLINT and the location to install the Singular binaries.
    * `cd Sources`
    * `./autogen.sh`
    * `./configure --without-python --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
@@ -144,9 +143,9 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `make install`
 
 10. Run the Singular binary
-  (this should now be located in the folder Singular4 in your home directory):
-   * `cd /home`
-   * `./Singular4/bin/Singular`
+    (this should now be located in the folder Singular4 in your home directory):
+    * `cd /home`
+    * `./Singular4/bin/Singular`
 
 
 
