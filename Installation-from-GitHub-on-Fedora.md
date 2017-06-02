@@ -51,13 +51,13 @@ This version of the instructions was tested on Fedora 19 for Singular 4.
 
 3. Download and build Flint:
 
-  Create a directory and download Flint:
+   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
    * `git clone git://github.com/wbhart/flint2.git flint2`
    * `cd flint2`
 
-  Compile Flint and install into the folder tmp in your home directory
+   Compile Flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
