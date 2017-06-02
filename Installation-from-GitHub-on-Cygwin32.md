@@ -1,3 +1,5 @@
+Note: Singular release 4.0.2 is available as package on both 32 bit and 64 bit Cygwin.
+
 This page describes the installation of Singular from the latest sources from GitHub on Windows 32-bit systems using Cygwin.
 
 Use this if you need a feature introduced after the last release or if you want to develop for Singular.
