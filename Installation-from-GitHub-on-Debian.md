@@ -103,8 +103,8 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd`
    * `./Singular4/bin/Singular`
 
-7. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Debian).
+7. If you want to use the plotting tools Surfer and Surf follow these [[instructions|Installation of Surfer on Debian]].
 
-8. If you want to create a Debian package to distribute Singular follow these [instructions](Creating a Singular Debian package).
+8. If you want to create a Debian package to distribute Singular follow these [[instructions|Creating a Singular Debian package]].
 
 
