@@ -6,7 +6,7 @@ Do this if you need a new feature introduced after the last release, or if you w
 
 * Step by step instructions Linux systems:
   * [[Debian based systems|Installation from GitHub on Debian]] (e.g. Ubuntu), includes instructions to compile Flint, 4ti2, Surf, and Surfer.
-  * [Fedora based systems](Installation from GitHub on Fedora), includes instructions to compile Flint and 4ti2.
+  * [[Fedora based systems|Installation from GitHub on Fedora]], includes instructions to compile Flint and 4ti2.
 
 * Shell scripts for doing the process automatically on Linux systems:
   * [Debian based systems](Installation from GitHub on Debian via Shell Script) (Singular, Flint, 4ti2)
