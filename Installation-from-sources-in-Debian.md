@@ -6,24 +6,24 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
 1. Install the necessary packages:
 
-  (requires root privileges, if you do not have root access, ask your administator to install these packages, you may check with `dpkg -l <package name>` whether the package is installed already)
+   (requires root privileges, if you do not have root access, ask your administator to install these packages, you may check with `dpkg -l <package name>` whether the package is installed already)
 
-  a. Tools necessary to compile Singular:
-     * `sudo apt-get install build-essential`
-     * `sudo apt-get install autoconf`
-     * `sudo apt-get install autogen`
-     * `sudo apt-get install libtool`
-     * `sudo apt-get install libreadline6-dev`
-     * `sudo apt-get install libglpk-dev`
+   a. Tools necessary to compile Singular:
+      * `sudo apt-get install build-essential`
+      * `sudo apt-get install autoconf`
+      * `sudo apt-get install autogen`
+      * `sudo apt-get install libtool`
+      * `sudo apt-get install libreadline6-dev`
+      * `sudo apt-get install libglpk-dev`
 
-  b. Scientific libraries used by Singular:
-     * `sudo apt-get install libgmp-dev`
-     * `sudo apt-get install libmpfr-dev`
-     * `sudo apt-get install libcdd-dev`
-     * `sudo apt-get install libntl-dev`
+   b. Scientific libraries used by Singular:
+      * `sudo apt-get install libgmp-dev`
+      * `sudo apt-get install libmpfr-dev`
+      * `sudo apt-get install libcdd-dev`
+      * `sudo apt-get install libntl-dev`
  
-  c. Third party math software called by Singular:
-     * `sudo apt-get install graphviz` (visualization of graphs)
+   c. Third party math software called by Singular:
+      * `sudo apt-get install graphviz` (visualization of graphs)
 
 2. Download Singular:
 
@@ -46,14 +46,14 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
 3. Download and build Flint:
 
-  Create a directory and download Flint:
+   Create a directory and download Flint:
    * `mkdir flint`
    * `cd flint`
    * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
    * `tar xvfz flint-2.4-beta1.tar.gz`
    * `cd flint-2.4`
 
-  Compile Flint and install into the folder tmp in your home directory
+   Compile Flint and install into the folder tmp in your home directory
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
@@ -94,5 +94,5 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd`
    * `./Singular4/bin/Singular`
 
-7. If you want to use the plotting tools Surfer and Surf follow these [instructions](Installation of Surfer on Debian).
+7. If you want to use the plotting tools Surfer and Surf follow these [[instructions|Installation of Surfer on Debian]].
 
