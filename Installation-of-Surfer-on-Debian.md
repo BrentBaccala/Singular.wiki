@@ -19,8 +19,14 @@ This version of the instructions was tested on Ubuntu 13.04. It requires sudo pe
    * `mkdir surfer`
    * `cd surfer`
    * `wget http://data.imaginary2008.de/software/surfer/surfer.tar.bz2`
-   * `tar -xvf surfer.tar.bz2`
-   * `tar -xvf surf-for-surfer.tar.gz`
+   * `tar jxvf surfer.tar.bz2`
+   * `tar zxvf surf-for-surfer.tar.gz`
+   
+gcc >=6 require a patched version of surf:
+   * rm -rf surf-1.0.5
+   * wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/misc/surf-1.0.6-gcc6.tar.gz
+   * tar zxvf surf-1.0.6-gcc6.tar.gz
+   * mv surf-1.0.6 surf-1.0.5
 
 3. Compile and install Surf
    (after this step you can use Surf to plot curves and surfaces):
