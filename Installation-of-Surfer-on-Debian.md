@@ -21,23 +21,26 @@ This version of the instructions was tested on Ubuntu 13.04. It requires sudo pe
    * `wget http://data.imaginary2008.de/software/surfer/surfer.tar.bz2`
    * `tar jxvf surfer.tar.bz2`
    * `tar zxvf surf-for-surfer.tar.gz`
-   
-gcc >=6 require a patched version of surf:
-   * rm -rf surf-1.0.5
-   * wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/misc/surf-1.0.6-gcc6.tar.gz
-   * tar zxvf surf-1.0.6-gcc6.tar.gz
-   * mv surf-1.0.6 surf-1.0.5
+  
+3. install surf
+   (after this step you can use surf to plot curves and surfaces):
 
-3. Compile and install Surf
-   (after this step you can use Surf to plot curves and surfaces):
-   * `cd surf-1.0.5`
-   * `./configure --disable-gui`
-   * `make`
-   * `sudo make install`
-   * `cd ..`
+   * 3a. gcc >=6 require a patched version of surf:
+      * `rm -rf surf-1.0.5`
+      * `wget ftp://www.mathematik.uni-kl.de/pub/Math/Singular/misc/surf-1.0.6-gcc6.tar.gz`
+      * `tar zxvf surf-1.0.6-gcc6.tar.gz`
+      * `mv surf-1.0.6 surf-1.0.5`
+      * `cd surf-1.0.5`
+      * `./configure --disable-gui`
+      * `make`
+      * `sudo make install`
+      * `cd ..`
+   * 3b. newer version of debian/ubuntu have a pacakge for it:
+      * `sudo apt-get install surf-alggeo`
+      * `ln -s /usr/bin/surf-alggeo /usr/local.bin/surf`
 
 4. Check whether Surf works by doing in Singular:
-   (of course Surf can also be used as a stand-alone program)
+   (of course surf can also be used as a stand-alone program)
    * `LIB "surf.lib";`
    * `ring R = 0,(x,y),dp;`
    * `ideal J = x^3-y^2;`
