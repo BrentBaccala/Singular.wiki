@@ -35,9 +35,9 @@ This version of the instructions was tested on Ubuntu 13.04. It requires sudo pe
       * `make`
       * `sudo make install`
       * `cd ..`
-   * 3b. newer version of debian/ubuntu have a pacakge for it:
+   * 3b. newer versions of debian/ubuntu have a package for surf:
       * `sudo apt-get install surf-alggeo`
-      * `ln -s /usr/bin/surf-alggeo /usr/local.bin/surf`
+      * `ln -s /usr/bin/surf-alggeo /usr/local/bin/surf`
 
 4. Check whether Surf works by doing in Singular:
    (of course surf can also be used as a stand-alone program)
