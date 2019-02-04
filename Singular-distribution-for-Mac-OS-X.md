@@ -4,11 +4,11 @@
 
 We distribute Singular in a form of an [_Apple Disk Image_](http://en.wikipedia.org/wiki/Apple_Disk_Image#Data_format) `Singular4*.dmg` which, after download, yields an [_Application Bundle_](http://en.wikipedia.org/wiki/Application_bundle) `Singular.app` upon double-clicking.
 
-Download links: 
-* pure 64 bit: [**Singular402_64.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular402_64.dmg)
-* 32 bit Singular + 64 bit tools: [**Singular402_32.dmg**](http://www.mathematik.uni-kl.de/~motsak/files/Singular402_32.dmg)
+Download link: 
+* (https://www.singular.uni-kl.de/index.php/singular-download/install-os-x.html)
 
-Note that `Singular.app` contains a (static, all-in-one) build of Singular (git commit id ~ [#542f92f1](https://github.com/Singular/Sources/commit/542f92f10705ed215900e20693f2325f35ffec54)) for Mac OS X, with the following 3rd party libraries already built into the Singular executable module:
+
+Note that `Singular.app` contains a (static, all-in-one) build of Singular for Mac OS X, with the following 3rd party libraries already built into the Singular executable module:
 
 * ncurses: 5.9-20131116
 * readline: 6.2
@@ -45,8 +45,6 @@ Note: in order to start Singular inside an X11 terminal (X11 is required for thi
 
 ps: `Singular.app` can be moved to any (writeable) location (e.g. /Applications), but please do not rename it into anything else than ESingular.app or TSingular.app. **Note that dragging an application into your Dock does NOT copy it but creates a link to its _original_ location!**  
 
-ps2: Known to work on MAC OS X: 10.6 & 10.8, ARCH: x86_64 & i386, was mostly build with GCC: 4.8
-
-ps3: Alternatively one can either build Singular from sources as described with many details on this Wiki or use a fink package.
+ps3: Alternatively one can either build Singular from sources as described with many details on this Wiki or use a fink or homebrew package.
 
 Any feedback is welcome!
