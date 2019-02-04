@@ -1,4 +1,4 @@
-## Singular 4.0.2
+## Singular for Mac Os X
 
 ---- 
 
