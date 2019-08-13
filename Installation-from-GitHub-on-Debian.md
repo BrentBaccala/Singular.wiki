@@ -18,6 +18,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `sudo apt-get install libtool`
    * `sudo apt-get install libreadline6-dev`
    * `sudo apt-get install libglpk-dev`
+
       Or on one command:
    * `sudo apt-get install build-essential autoconf autogen libtool libreadline6-dev libglpk-dev`
 
@@ -30,6 +31,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `sudo apt-get install libmpfr-dev`
    * `sudo apt-get install libcdd-dev`
    * `sudo apt-get install libntl-dev`
+
    Or on one command:
    * `sudo apt-get install libgmp-dev libmpfr-dev libcdd-dev libntl-dev`
  
