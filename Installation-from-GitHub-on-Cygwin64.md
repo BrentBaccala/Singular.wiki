@@ -29,7 +29,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
    c. Scientific libraries used by Singular:
 
-      `libgmp-devel`, `libmpfr-devel`, `mpfr`
+      `libgmp-devel`, `libmpfr-devel`, `mpfr`, `libntl-devel`, `cddlib-devel`, `libflint-devel`
 
 2. Clone Singular from the git repository:
 
@@ -45,78 +45,12 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `cd Singular4`
 
    Download Singular from the git repository:
-   * `git clone https://github.com/Singular/Sources.git`
+   * `git clone https://github.com/Singular/Singular.git`
 
    If you want to update to the latest version in the future use `git pull` and do step 6 (compiling Singular) again.
 
-   Although you can now compile Singular, we strongly recommend to install some more scientific packages (otherwise some features will not be available).
-   
-3. Install the static version of GMP:
 
-   * wget https://gmplib.org/download/gmp/gmp-6.0.0a.tar.xz
-   * tar xf gmp-6.0.0a.tar.xz
-   * cd gmp-6.0.0
-   * ./configure --prefix=/usr --disable-shared
-   * make && make install
-
-4. Install the static version of readline:
-
-   * wget http://ftp.gnu.org/gnu/readline/readline-6.3.tar.gz
-   * tar xf readline-6.3.tar.gz
-   * cd readline-6.3
-   * ./configure --prefix=/usr --disable-shared
-   * make && make install
-
-5  Download NTL:
-   * `mkdir ntl`
-   * `cd ntl`
-   * `wget http://www.shoup.net/ntl/ntl-6.0.0.tar.gz`
-   * `tar -xvf ntl-6.0.0.tar.gz`
-   * `cd ntl-6.0.0`
-   * `cd src`
-
-   Compile NTL and install into the folder tmp in your home directory:
-   * `./configure DEF_PREFIX=/home/tmp NTL_GMP_LIP=on`
-   * `make`
-   * `make install`
-  
-   Return to the folder Singular4
-   * `cd ../../../`
-
-6. Install CDDLIB:
-
-   Download CDDLIB:
-   * `mkdir cddlib`
-   * `cd cddlib`
-   * `wget ftp://ftp.ifor.math.ethz.ch/pub/fukuda/cdd/cddlib-094g.tar.gz`
-   * `tar -xvf cddlib-094g.tar.gz`
-   * `cd cddlib-094g`
-
-   Compile cddlib and install into the folder tmp in your home directory:
-   * `./configure --prefix=/home/tmp`
-   * `make -j 2`
-   * `make install`
-
-   Return to the folder Singular4:
-   * `cd ../../`
-
-7. Install FLINT:
-
-   Create a directory and download FLINT:
-   * `mkdir flint`
-   * `cd flint`
-   * `git clone git://github.com/wbhart/flint2.git flint2`
-   * `cd flint2`
-
-   Compile flint and install into the folder tmp in your home directory
-   * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-shared --with-mpfr=/usr`
-   * `make -j 2`
-   * `make install`
-
-   Return to the folder Singular4
-   * `cd ../../`
-
-8. Download and install 4ti2 (used by some Singular commands for lattice computations):
+3. Download and install 4ti2 (used by some Singular commands for lattice computations):
 
    Create a directory and download 4ti2:
    * `mkdir 4ti2`
@@ -133,19 +67,18 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Return to the folder Singular4:
    * `cd ../../`
 
-9. Compile Singular:
+4. Compile Singular:
 
    We specify the location of NTL, FLINT and the location to install the Singular binaries.
-   * `cd Sources`
+   * `cd Singular`
    * `./autogen.sh`
-   * `./configure --without-python --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
+   * `./configure -C --enable-gfanlib --disable-p-procs-dynamic --enable-p-procs-static --with-builtinmodules=gfanlib,gitfan,interval,loctriv,partialgb,syzextra,customstd,cohomo,subsets,freealgebra,systhreads --without-python --without-pythonmodule`
    * `make -j 2`
    * `make install`
 
-10. Run the Singular binary
-    (this should now be located in the folder Singular4 in your home directory):
-    * `cd /home`
-    * `./Singular4/bin/Singular`
+5. Run the Singular binary
+    (this should now be located in the folder /usr/local/bin in your home directory):
+    * `Singular`
 
 
 
