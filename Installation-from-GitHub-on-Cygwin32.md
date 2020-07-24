@@ -64,7 +64,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    * `mkdir cddlib`
    * `cd cddlib`
    * `wget ftp://ftp.ifor.math.ethz.ch/pub/fukuda/cdd/cddlib-094g.tar.gz`
-   * `tar -xvf cddlib-094g.tar.gz`
+   * `tar xf cddlib-094g.tar.gz`
    * `cd cddlib-094g`
 
    Compile cddlib and install into the folder tmp in your home directory:
@@ -80,11 +80,12 @@ This version of the instructions was tested on Windows 7 with Singular 4.
    Create a directory and download FLINT:
    * `mkdir flint`
    * `cd flint`
-   * `git clone git://github.com/wbhart/flint2.git flint2`
-   * `cd flint2`
+   * `wget http://www.flintlib.org/flint-2.6.1.tar.gz`
+   * `tar xf flint-2.6.1.tar.gz`
+   * `cd flint-2.6.1`
 
    Compile flint and install into the folder tmp in your home directory
-   * `./configure --with-gmp=/usr --prefix=/home/tmp --disable-shared --with-mpfr=/usr`
+   * `./configure --with-gmp=/usr --prefix=/home/tmp --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
 
@@ -110,10 +111,10 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
 7. Compile Singular:
 
-   We specify the location of NTL, FLINT and the location to install the Singular binaries.
+   We specify the location of NTL, FLINT and the location to install the Singular binaries and include all (usually dynamic) modules.
    * `cd Sources`
    * `./autogen.sh`
-   * `./configure --without-python --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
+   * `./configure -C --enable-gfanlib --disable-p-procs-dynamic --enable-p-procs-static --with-builtinmodules=gfanlib,gitfan,interval,loctriv,partialgb,syzextra,customstd,cohomo,subsets,freealgebra,systhreads --without-python --without-pythonmodule --with-ntl=/home/tmp --with-flint=/home/tmp --prefix=/home/Singular4`
    * `make -j 2`
    * `make install`
 
