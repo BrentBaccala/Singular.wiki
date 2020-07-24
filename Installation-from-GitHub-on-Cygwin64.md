@@ -69,7 +69,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.
 
 4. Compile Singular:
 
-   We specify the location of NTL, FLINT and the location to install the Singular binaries.
+   We include all (usually dynamic) modules.
    * `cd Singular`
    * `./autogen.sh`
    * `./configure -C --enable-gfanlib --disable-p-procs-dynamic --enable-p-procs-static --with-builtinmodules=gfanlib,gitfan,interval,loctriv,partialgb,syzextra,customstd,cohomo,subsets,freealgebra,systhreads --without-python --without-pythonmodule`
