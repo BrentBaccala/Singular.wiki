@@ -58,7 +58,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
 
    Although you can now compile Singular, we strongly recommend to install FLINT (otherwise some features will not be available).
 
-3. Download and build Flint:
+3. Download and build Flint (skip this step, if flint is already installed on your system):
 
    Create a directory and download Flint:
    * `mkdir flint`
@@ -76,7 +76,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    Return to the folder Singular4:
    * `cd ../../`
 
-4. Download and install 4ti2 (used by some Singular commands for lattice computations):
+4. Download and install 4ti2 (used by some Singular commands for lattice computations, skip this tep if 4ti2 exists on your system):
 
    Create a directory and download 4ti2:
    * `mkdir 4ti2`
