@@ -47,13 +47,17 @@ More details what is needed for resolution. Anne?
 
 ## Global functionaly
 
-Singular locus, Cohomology, etc
+Geometry in terms of (multi-)graded rings.
+
+Singular locus, cohomology, divisors, intersection numbers, rational maps, elimination, etc 
+
+What is needed? Wolfram?
 
 ## Subquotient Modules
 
 Subquotients, Hom, Ext, Tor, Baer sum, mapping cone, etc
 
-over polynomial rings, quotients thereof, Euclidean rings.
+Over polynomial rings, quotients thereof, Euclidean rings.
 
 Integrate the code based on [AbstractAlgebra.jl](https://github.com/wbhart/AbstractAlgebra.jl) into OSCAR through an abstraction layer (Alexander Dinges).
 
@@ -83,6 +87,6 @@ Christian?
 
 # Webpage
 
-Plans to transform the webpage.
+Plans, Links to renew the [webpage of Singular](https://www.singular.uni-kl.de/).
 
 
