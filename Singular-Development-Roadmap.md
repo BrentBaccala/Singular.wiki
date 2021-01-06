@@ -34,8 +34,17 @@ Roadmap for data structures to be created in OSCAR and functionality to be wrapp
 
 ## Algebraic Schemes
 
+Schemes in Charts, fundamental birational constructions (blowups, contraction, etc), 
+
 ## Subquotient Modules
 
+Subquotients, Hom, Ext, Tor, Baer sum, mapping cone, etc
+
+Integrate the code based on [AbstractAlgebra.jl](https://github.com/wbhart/AbstractAlgebra.jl) into OSCAR through an abstraction layer (Alexander Dinges).
+
+## Localizations
+
+# Non-commutative algebra in OSCAR
 
 # Singular/GPI-Space Framework
 
