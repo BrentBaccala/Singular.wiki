@@ -12,6 +12,8 @@ Links to the respective files in the Oscar repository?
 
 Which data structures have been created, what has been wrapped?
 
+Wolfram?
+
 ### Who wants to oversee which library:
 
 See the list of [Singular libraries](https://github.com/Singular/Singular/tree/spielwiese/Singular/LIB).
