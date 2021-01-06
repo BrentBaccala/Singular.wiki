@@ -45,7 +45,7 @@ Applications: resolution of singularities, cohomology (local)
 More details what is needed for elliptic fibrations. Simon?
 More details what is needed for resolution. Anne?
 
-## Global functionaly
+## Global geometry
 
 Geometry in terms of (multi-)graded rings.
 
