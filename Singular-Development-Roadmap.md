@@ -53,6 +53,12 @@ Singular locus, cohomology, divisors, intersection numbers, rational maps, elimi
 
 What is needed? Wolfram?
 
+## Interdisciplinary Algorithms
+
+[Computing GIT-Fans](https://github.com/oscar-system/GITFans) uses Gröbner bases, group theory, polyhedral geometry.
+
+Further ideas?
+
 ## Subquotient Modules
 
 Subquotients, Hom, Ext, Tor, Baer sum, mapping cone, etc
