@@ -42,6 +42,9 @@ Schemes in Charts, fundamental birational constructions (blowups, contraction, e
 
 Applications: resolution of singularities, cohomology (local) 
 
+More details what is needed for elliptic fibrations. Simon?
+More details what is needed for resolution. Anne?
+
 ## Global functionaly
 
 Singular locus, Cohomology, etc
@@ -69,6 +72,8 @@ A first case to use parallel structures in terms of charts in algebraic geometry
 Further applications include the computation of GIT-fans, tropicalizations, and IBP relations for Feynman integrals.
 
 In the B5 project we aim at algorithms for elliptically fibered K3 surfaces, Feynman integrals, resolution of singularities, and algorithms for algebraic schemes in general.
+
+More details what is needed for K3. Simon?
 
 # Polynomial Solving
 
