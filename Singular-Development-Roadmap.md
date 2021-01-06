@@ -54,7 +54,7 @@ Integrate the code based on [AbstractAlgebra.jl](https://github.com/wbhart/Abstr
 
 ## Localizations
 
-Rings and modules, localization at prime ideals, see [graal.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/graal.lib).
+Rings and modules, localization at prime ideals, see [graal.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/graal.lib), germs.
 
 # Singular/GPI-Space Framework
 
