@@ -8,13 +8,15 @@ The goals are to specify the important functionality to be wrapped, the creation
 
 ### Test cases: [Primary decomposition](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/primdec.lib) and [normalization](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/normal.lib)
 
-Links to the respective files in the Oscar repository. Which data structures have been created, what has been wrapped.
+Links to the respective files in the Oscar repository? 
+
+Which data structures have been created, what has been wrapped?
 
 ### Who wants to oversee which library:
 
 See the list of [Singular libraries](https://github.com/Singular/Singular/tree/spielwiese/Singular/LIB).
 
-?
+All ?
 
 ## Access to Kernel functionality
 
@@ -22,29 +24,37 @@ The goal is to specify the functionality of the kernel to be passed on to OSCAR,
 
 Todo-List:
 
-?
+Hans ?
 
 ## What specifically has to be done for the non-commutative algebra functionality in Plural, Letterplace, etc:
 
 Roadmap for data structures to be created in OSCAR and functionality to be wrapped:
 
-?
+Viktor ?
 
 # Commutative Algebra and Algebraic Geometry in OSCAR
 
 ## Algebraic Schemes
 
-Schemes in Charts, fundamental birational constructions (blowups, contraction, etc), 
+Schemes in Charts, fundamental birational constructions (blowups, contraction, etc).
+
+Applications: resolution of singularities, cohomology (local) 
+
+## Global functionaly
+
+Singular locus, Cohomology, etc
 
 ## Subquotient Modules
 
 Subquotients, Hom, Ext, Tor, Baer sum, mapping cone, etc
 
+over polynomial rings, quotients thereof, Euclidean rings.
+
 Integrate the code based on [AbstractAlgebra.jl](https://github.com/wbhart/AbstractAlgebra.jl) into OSCAR through an abstraction layer (Alexander Dinges).
 
 ## Localizations
 
-# Non-commutative algebra in OSCAR
+Rings and modules, localization at prime ideals, see [graal.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/graal.lib).
 
 # Singular/GPI-Space Framework
 
@@ -54,10 +64,18 @@ To support this goal and further applications from computer algebra, we develop 
 
 A first case to use parallel structures in terms of charts in algebraic geometry to create an algorithm with scales superlinar  with the number of cores by finding an optimal covering in a parallel way has been implemented with the [Hironaka style smoothness test algorithm](https://www.springer.com/journal/10208).
 
-Further applications include the computation of GIT-fans, tropicalizations, Feynman integrals.
+Further applications include the computation of GIT-fans, tropicalizations, and IBP relations for Feynman integrals.
 
 In the B5 project we aim at algorithms for elliptically fibered K3 surfaces, Feynman integrals, resolution of singularities, and algorithms for algebraic schemes in general.
 
 # Polynomial Solving
 
 Plans, links etc.
+
+Christian?
+
+# Webpage
+
+Plans to transform the webpage.
+
+
