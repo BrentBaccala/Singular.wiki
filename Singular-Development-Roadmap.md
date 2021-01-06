@@ -6,10 +6,12 @@ On this page we collect and organize the current development plans for [Singular
 
 The goals are to specify the important functionality to be wrapped, the creation of the data structures in OSCAR necessary to wrap the respective library, and to do the wrapping.
 
-### Test cases: Primary decomposition and normalization
+### Test cases: [Primary decomposition](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/primdec.lib) and [normalization](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/normal.lib)
 
 
 ### Who wants to oversee which library:
+
+See the list of [Singular libraries](https://github.com/Singular/Singular/tree/spielwiese/Singular/LIB).
 
 ?
 
@@ -21,9 +23,9 @@ Todo-List:
 
 ?
 
-## What specifically has to be done for the non-commutative algebra functionality in Plural and Letterplace
+## What specifically has to be done for the non-commutative algebra functionality in Plural, Letterplace, etc:
 
-Roadmap for data structures to be created in OSCAR and functionality to be wrapped
+Roadmap for data structures to be created in OSCAR and functionality to be wrapped:
 
 ?
 
@@ -36,7 +38,16 @@ Roadmap for data structures to be created in OSCAR and functionality to be wrapp
 
 # Singular/GPI-Space Framework
 
-One of the key goals of the B5 project is to implement massively parallel computations in algebraic geometry.
+One of the key goals of the B5 project is to exploit parallel structures in algebraic geometry to do massively parallel computations.
+
+To support this goal and further applications from computer algebra, we develop the [Singular/GPI-Space Framework](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/).
+
+A first case to use parallel structures in terms of charts in algebraic geometry to create an algorithm with scales superlinar  with the number of cores by finding an optimal covering in a parallel way has been implemented with the [Hironaka style smoothness test algorithm](https://www.springer.com/journal/10208).
+
+
+
+
 
 # Polynomial Solving
 
+Plans, links etc.
