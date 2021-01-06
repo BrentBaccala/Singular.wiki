@@ -8,6 +8,7 @@ The goals are to specify the important functionality to be wrapped, the creation
 
 ### Test cases: [Primary decomposition](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/primdec.lib) and [normalization](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/normal.lib)
 
+Links to the respective files in the Oscar repository. Which data structures have been created, what has been wrapped.
 
 ### Who wants to oversee which library:
 
@@ -44,9 +45,9 @@ To support this goal and further applications from computer algebra, we develop 
 
 A first case to use parallel structures in terms of charts in algebraic geometry to create an algorithm with scales superlinar  with the number of cores by finding an optimal covering in a parallel way has been implemented with the [Hironaka style smoothness test algorithm](https://www.springer.com/journal/10208).
 
+Further applications include the computation of GIT-fans, tropicalizations, Feynman integrals.
 
-
-
+In the B5 project we aim at algorithms for elliptically fibered K3 surfaces, Feynman integrals, resolution of singularities, and algorithms for algebraic schemes in general.
 
 # Polynomial Solving
 
