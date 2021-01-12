@@ -12,6 +12,8 @@ Links to the respective files in the Oscar repository?
 
 Which data structures have been created, what has been wrapped?
 
+creating rings from the rings that singular creates: https://github.com/oscar-system/Singular.jl/pull/336
+
 Wolfram?
 
 ### Who wants to oversee which library:
