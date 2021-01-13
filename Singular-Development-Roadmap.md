@@ -44,7 +44,17 @@ Schemes in Charts, fundamental birational constructions (blowups, contraction, e
 
 Applications: resolution of singularities, cohomology (local) 
 
-More details what is needed for elliptic fibrations. Simon?
+More details what is needed for elliptic fibrations. 
+- basic functionality for elliptic curves over (1D-function-)fields:  
+-- Weierstrass models, creation of Weierstrass models from cubic or y^2=quartic with a point.
+-- group structure
+-- Weierstrass automorphisms
+-- Tate's algorithm and/or resolution of ADE surface singularities and exceptional divisors
+- intersection multiplicities, saturation, valuations
+- Weil divisors, Cartier divisors, pullback, pushforward
+- principal open sets, localizations
+- birational maps, that is, computations with function fields in several variables could sometimes be convenient ... though maybe too inefficient?
+
 More details what is needed for resolution. Anne?
 
 ## Global geometry
