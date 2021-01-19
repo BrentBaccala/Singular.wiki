@@ -99,9 +99,7 @@ More details what is needed for K3. Simon?
 
 # Polynomial Solving
 
-Plans, links etc.
-
-Christian?
+There will be a new package msolve.jl soon which implements exact polynomial system solving. The C binary of msolve is already in beta status: [https://msolve.lip6.fr/](https://msolve.lip6.fr/)
 
 # Webpage
 
