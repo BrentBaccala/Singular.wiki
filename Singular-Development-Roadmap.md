@@ -22,6 +22,13 @@ See the list of [Singular libraries](https://github.com/Singular/Singular/tree/s
 
 All ?
 
+Janko (mit Wolfram resp. Anne):
+paraplanecurves.lib
+classify2.lib
+integralbasis.lib
+divisors.lib
+gitfan.lib
+
 Christian:
 ffsolve.lib
 grwalk.lib
