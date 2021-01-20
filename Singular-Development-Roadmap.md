@@ -27,6 +27,13 @@ All ?
 The goal is to specify the functionality of the kernel to be passed on to OSCAR, and to create the necessary data structures in OSCAR.
 
 Todo-List:
+missing functions:
+* connected to primary decomposition: charseries, finduni, indepSet
+* connect to GB: janet, sba, fwalk, fglmquot
+* use Nemo instead: gcd, factorize, sqrfree
+* numerical solving: lagsolve, uressolve
+* linear algebra: tensor, mpresmat, resultant, minor  simplex, wedge, vandermond
+* non-commutative: nc_algebra, oppose, opposite, twostd
 
 Hans ?
 
