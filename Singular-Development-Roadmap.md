@@ -22,6 +22,12 @@ See the list of [Singular libraries](https://github.com/Singular/Singular/tree/s
 
 All ?
 
+Wolfram (mit Hans resp. Gerhard):
+
+normal.lib  (und andere libs zur Normalisierung)
+primdec.lib (und andere libs zur Primärzerlegung)
+
+
 Janko (mit Wolfram resp. Anne):
 paraplanecurves.lib
 classify2.lib
