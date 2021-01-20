@@ -71,6 +71,10 @@ Viktor ?
 
 # Commutative Algebra and Algebraic Geometry in OSCAR
 
+Siehe auch 
+https://oscar-system.github.io/Oscar.jl/previews/PR209/Rings/affine
+zur enstehenden Dokumenation.
+
 ## Algebraic Schemes
 
 Schemes in Charts, fundamental birational constructions (blowups, contraction, etc).
