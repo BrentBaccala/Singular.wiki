@@ -34,6 +34,7 @@ missing functions:
 * numerical solving: lagsolve, uressolve
 * linear algebra: tensor, mpresmat, resultant, minor  simplex, wedge, vandermond
 * non-commutative: nc_algebra, oppose, opposite, twostd
+* combinatoric: hilb, hilbert, mult
 
 Hans ?
 
