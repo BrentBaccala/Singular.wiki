@@ -73,7 +73,7 @@ Viktor ?
 
 Siehe auch 
 https://oscar-system.github.io/Oscar.jl/previews/PR209/Rings/affine
-zur enstehenden Dokumenation.
+zur enstehenden Dokumentation.
 
 ## Algebraic Schemes
 
