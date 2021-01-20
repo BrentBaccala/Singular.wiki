@@ -22,6 +22,18 @@ See the list of [Singular libraries](https://github.com/Singular/Singular/tree/s
 
 All ?
 
+Christian:
+ffsolve.lib
+grwalk.lib
+modstd.lib
+modular.lib
+parallel.lib
+ringgb.lib
+rwalk.lib
+solve.lib
+symodstd.lib
+tasks.lib
+
 ## Access to Kernel functionality
 
 The goal is to specify the functionality of the kernel to be passed on to OSCAR, and to create the necessary data structures in OSCAR.
