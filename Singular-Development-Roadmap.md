@@ -22,7 +22,7 @@ See the list of [Singular libraries](https://github.com/Singular/Singular/tree/s
 
 All ?
 
-Wolfram (mit Hans resp. Gerhard):
+Wolfram (mit Hans und Gerhard):
 
 normal.lib  (und andere libs zur Normalisierung)
 primdec.lib (und andere libs zur Primärzerlegung)
