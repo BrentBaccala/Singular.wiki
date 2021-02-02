@@ -47,6 +47,23 @@ solve.lib
 symodstd.lib
 tasks.lib
 
+Viktor
+
+Johannes Hoffmann (SB) via Viktor's request
+olga.lib 
+ncfrac.lib 
+ncloc.lib
+ncrat.lib
+
+O. Motsak (?) can be requested (works at Imaginary), preferrably by Gert-Martin
+central.lib
+perron.lib
+
+Sharwan Tiwari (?) need to be requested, preferrably by Wolfram
+ncModslimgb.lib
+ncHilb.lib
+
+
 ## Access to Kernel functionality
 
 The goal is to specify the functionality of the kernel to be passed on to OSCAR, and to create the necessary data structures in OSCAR.
