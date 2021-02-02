@@ -124,6 +124,12 @@ Integrate the code based on [AbstractAlgebra.jl](https://github.com/wbhart/Abstr
 
 Rings and modules, localization at prime ideals, see [graal.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/graal.lib), germs.
 
+Viktor: I want to point out at the implementation by Johannes Hoffmann (now a postdoc at SB, with Roland Speicher), which
+realizes algorithms from two joint papers of us (JSC spec issues for ISSAC 17 and 18) for constructive arithmetics
+with left and right fractions from fairly general Ore localizations (3 types, loc. at a prime ideal is just one of them). 
+It applies to GR-algebras and therefore to commutative affine rings. There are three libraries, which differ
+in interfaces/object-oriented or not aspects mainly: olga.lib, ncfrac.lib and ncloc.lib .
+
 # Singular/GPI-Space Framework
 
 One of the key goals of the B5 project is to exploit parallel structures in algebraic geometry to do massively parallel computations.
