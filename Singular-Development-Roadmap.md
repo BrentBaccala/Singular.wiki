@@ -47,19 +47,45 @@ solve.lib
 symodstd.lib
 tasks.lib
 
-Viktor
+Viktor, PLURAL Libs:
+bfun.lib
+dmod.lib
+dmodapp.lib
+dmodideal.lib
+dmodloc.lib
+dmodvar.lib
+involut.lib
+ncalg.lib
+ncdecomp.lib
+nchilbert.lib
+nchomolog.lib
+ncpreim.lib
+nctools.lib
+purityfiltration.lib
+ratgb.lib
+bimodules.lib
 
-Johannes Hoffmann (SB) via Viktor's request
+Viktor, LETTERPLACE Libs:
+fpadim.lib
+fpalgebras.lib
+fpaprops.lib
+freegb.lib
+
+
+Johannes Hoffmann (SB) via Viktor's request:
 olga.lib 
 ncfrac.lib 
 ncloc.lib
 ncrat.lib
 
-O. Motsak (?) can be requested (works at Imaginary), preferrably by Gert-Martin
+Albert Heinle (somewhat accessible via Viktor's request): 
+ncfactor.lib
+
+O. Motsak (?) can be requested (works at Imaginary), preferrably by Gert-Martin:
 central.lib
 perron.lib
 
-Sharwan Tiwari (?) need to be requested, preferrably by Wolfram
+Sharwan Tiwari (?) need to be requested, preferrably by Wolfram:
 ncModslimgb.lib
 ncHilb.lib
 
