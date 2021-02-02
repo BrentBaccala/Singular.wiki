@@ -58,7 +58,11 @@ missing functions:
 * use Nemo instead: gcd, factorize, sqrfree
 * numerical solving: lagsolve, uressolve
 * linear algebra: tensor, mpresmat, resultant, minor  simplex, wedge, vandermond
-* non-commutative: nc_algebra, oppose, opposite, twostd
+* non-commutative Plural (applies to GR-algebras): nc_algebra, twostd (in additional to the 
+classical std, slimgb, lift, NF, syz, modulo, which apply to left-sided objects)
+* non-commutative Letterplace (applies to general, also free, algebras): twostd, lift, syz, modulo,
+NF, lpDivision (apply to two-sided objects) and rightstd (+more functions to apply to right-sided
+and left-sided objects, preferrably over qring)
 * combinatoric: hilb, hilbert, mult
 
 Hans ?
