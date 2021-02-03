@@ -130,7 +130,7 @@ LETTERPLACE: (Two-sided) Groebner bases in the free algebra and the normal form 
 factorization.
 
 
-# Necessary Data Structures in OSCAR to warp the libraries
+# Necessary Data Structures in OSCAR to wrap the libraries
 
 ## paraplanecurves.lib:
 
