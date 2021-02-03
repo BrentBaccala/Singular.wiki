@@ -130,9 +130,11 @@ LETTERPLACE: (Two-sided) Groebner bases in the free algebra and the normal form 
 factorization.
 
 
-# Necessary Data Structures in OSCAR to wrap the libraries
+# Necessary Data Structures in OSCAR to wrap the libraries and procedures to be wrapped
 
 ## paraplanecurves.lib:
+
+   ### Data structures:
 
    * ring homomorphisms
    * affine/projective algebraic varieties/schemes
@@ -147,6 +149,8 @@ factorization.
    * divisors
    * sections
    * L(D)
+
+   ### Procedures
 
 # Commutative Algebra and Algebraic Geometry in OSCAR
 
