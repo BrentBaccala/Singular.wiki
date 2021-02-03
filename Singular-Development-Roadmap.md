@@ -123,6 +123,24 @@ Roadmap for data structures to be created in OSCAR and functionality to be wrapp
 
 Viktor ?
 
+# Necessary Data Structures in OSCAR to warp the libraries
+
+## paraplanecurves.lib:
+
+   * ring homomorphisms
+   * affine/projective algebraic varieties/schemes
+   * coordinate ring
+   * rational functions
+   * open subsets thereof
+   * morphisms
+   * rational maps
+
+   At a later stage:
+
+   * divisors
+   * sections
+   * L(D)
+
 # Commutative Algebra and Algebraic Geometry in OSCAR
 
 Siehe auch 
