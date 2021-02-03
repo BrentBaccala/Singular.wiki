@@ -89,6 +89,13 @@ Sharwan Tiwari (?) need to be requested, preferrably by Wolfram:
 ncModslimgb.lib
 ncHilb.lib
 
+Anne:
+sing.lib
+classify*.lib (with Janko and Magdaleen)
+hnoether.lib
+spcurve.lib
+deform.lib (hopefully with help...)
+resolve.lib (and related)
 
 ## Access to Kernel functionality
 
