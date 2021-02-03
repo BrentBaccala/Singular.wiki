@@ -204,7 +204,7 @@ data associated to homogeneous ideals
 
     degree:                  degree(I)                             (type integer)
     Hilbert function:        hilbert_function(I)                   (abstract function)
-    Hilbert series:          hilbert_series(I)                     (type univariate rational function)
+    Hilbert series:          hilbert_series(I)                     (type list (of two polynomials))
     reduced Hilbert series:  reduced_Hilbert_series(I)             (type univariate rational function)
     Hilbert polynomial:      hilbert_polynomial(I)                 (type univariate polynomial)
 
