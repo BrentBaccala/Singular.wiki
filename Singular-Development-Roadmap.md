@@ -164,11 +164,11 @@ Claus and coworkers are about to provide the following functionality:
 
 constructors
 
-   I = ideal(...)
+    I = ideal(...)
 
 conversions
 
-   .....
+    .....
 
 operations on ideals
  
@@ -189,7 +189,7 @@ operations on ideals
 
 tests on ideals
   
-    homogenetity test:      ishomogeneous(I)
+    homogeneity test:       ishomogeneous(I)
     equality test:          I==J
     containment test:       issubset(I,J)    oder    I \subseteq J
     .....
@@ -202,15 +202,15 @@ data associated to ideals
     
 data associated to homogeneous ideals
 
-   degree:                  degree(I)                             (type integer)
-   Hilbert function:        hilbert_function(d,I)                 (type integer)
-   Hilbert series:          hilbert_series(I)                     (type univariate rational function)
-   reduced Hilbert series:  reduced_Hilbert_series(I)             (type univariate rational function)
-   Hilbert polynomial:      hilbert_polynomial(I)                 (type univariate polynomial)
+    degree:                  degree(I)                             (type integer)
+    Hilbert function:        hilbert_function(d,I)                 (type integer)
+    Hilbert series:          hilbert_series(I)                     (type univariate rational function)
+    reduced Hilbert series:  reduced_Hilbert_series(I)             (type univariate rational function)
+    Hilbert polynomial:      hilbert_polynomial(I)                 (type univariate polynomial)
 
 ideals and ring maps
 
-   kernel, image
+    kernel, image
 
 ## Algebraic Schemes
 
