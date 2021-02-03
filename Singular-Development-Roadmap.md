@@ -138,9 +138,9 @@ factorization.
 
    * ring homomorphisms
    * affine/projective algebraic varieties/schemes
+   * open subsets thereof
    * coordinate ring
    * rational functions
-   * open subsets thereof
    * morphisms
    * rational maps
 
