@@ -158,6 +158,60 @@ Siehe auch
 https://oscar-system.github.io/Oscar.jl/previews/PR209/Rings/affine
 zur enstehenden Dokumentation.
 
+## Operations on ideals
+
+Claus and coworkers are about to provide the following functionality:
+
+constructors
+
+   I = ideal(...)
+
+conversions
+
+   .....
+
+operations on ideals
+ 
+    power:                  I^m
+    sum:                    I+J
+    product:                I*J
+    
+    intersection:           intersect(I,J)  oder    I\cap J
+    ideal quotient:         I:J
+    saturation:             saturate(I,J) 
+    radical:                radical(I)
+    min. ass. primes:       minimal_associated_primes(I)         (type list)
+    ass. primes:            associated_primes(I)                 (type list)
+    prim. dec.:             primary_decomposition(I)             (type list)
+                            absolute_ primary_decomposition(I)   (type list)
+
+    Homogenization:         homogenize(I,t)
+
+tests on ideals
+  
+    homogenetity test:      ishomogeneous(I)
+    equality test:          I==J
+    containment test:       issubset(I,J)    oder    I \subseteq J
+    .....
+    
+data associated to ideals
+
+    generators:            gens(I)                                (type list)
+    dimension:             dim(I)                                 (type integer)
+    codimension:           codim(I)                               (type integer)
+    
+data associated to homogeneous ideals
+
+   degree:                  degree(I)                             (type integer)
+   Hilbert function:        hilbert_function(d,I)                 (type integer)
+   Hilbert series:          hilbert_series(I)                     (type univariate rational function)
+   reduced Hilbert series:  reduced_Hilbert_series(I)             (type univariate rational function)
+   Hilbert polynomial:      hilbert_polynomial(I)                 (type univariate polynomial)
+
+ideals and ring maps
+
+   kernel, image
+
 ## Algebraic Schemes
 
 Schemes in Charts, fundamental birational constructions (blowups, contraction, etc).
