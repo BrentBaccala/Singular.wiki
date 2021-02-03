@@ -185,7 +185,8 @@ operations on ideals
     prim. dec.:             primary_decomposition(I)             (type list)
                             absolute_ primary_decomposition(I)   (type list)
 
-    Homogenization:         homogenize(I,t)
+    homogenization:         homogenize(I,t)
+    dehomogenization:       dehomogenize(I,t)
 
 tests on ideals
   
