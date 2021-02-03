@@ -188,6 +188,8 @@ operations on ideals
     homogenization:         homogenize(I,t)
     dehomogenization:       dehomogenize(I,t)
 
+    elimination:            eliminate(I,S)    -- S a list of variables
+
 tests on ideals
   
     homogeneity test:       ishomogeneous(I)
