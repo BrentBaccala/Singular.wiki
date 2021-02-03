@@ -148,9 +148,9 @@ factorization.
 
    * divisors
    * sections
-   * L(D)
+   * data structure for L(D) aka abstract vector spaces
 
-   ### Procedures
+   ### Procedures to be wrapped:
 
 # Commutative Algebra and Algebraic Geometry in OSCAR
 
