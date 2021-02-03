@@ -121,7 +121,14 @@ Hans ?
 
 Roadmap for data structures to be created in OSCAR and functionality to be wrapped:
 
-Viktor ?
+Viktor:
+
+PLURAL: first Bernstein-Sato theories (for a hypersurface, for an ideal resp. morphism, for a variety);
+factorization (of functional operators like differential, recurrence etc.)
+
+LETTERPLACE: (Two-sided) Groebner bases in the free algebra and the normal form (division algorithm), then bi-syzygies and bi-lifts;
+factorization.
+
 
 # Necessary Data Structures in OSCAR to warp the libraries
 
