@@ -213,7 +213,9 @@ data associated to homogeneous ideals
 
 ideals and ring maps
 
-    kernel, image
+    kernel:               kernel(phi)
+    preimage:             preimage(phi,I)
+    surejectivity test:   issurjective(phi)
 
 ## Algebraic Schemes
 
