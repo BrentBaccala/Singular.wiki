@@ -233,7 +233,7 @@ Radical
     radical(I)                 ---> radical(I) if I is polynomial ring over field
                                     radicalZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
 
-Equidimensional decomposition variants
+Equidimensional decomposition
 
      weak_equidimensional_decomposition(I)          --->  equidim(I) if I is polynomial ring over field
 
