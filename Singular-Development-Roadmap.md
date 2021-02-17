@@ -179,12 +179,7 @@ operations on ideals
     intersection:           intersect(I,J)  oder    I\cap J
     ideal quotient:         I:J
     saturation:             saturate(I,J) 
-    radical:                radical(I)
-    min. ass. primes:       minimal_associated_primes(I)         (type list)
-    ass. primes:            associated_primes(I)                 (type list)
-    prim. dec.:             primary_decomposition(I)             (type list)
-                            absolute_ primary_decomposition(I)   (type list)
-
+    
     homogenization:         homogenize(I,t)
     dehomogenization:       dehomogenize(I,t)
 
@@ -215,7 +210,47 @@ ideals and ring maps
 
     kernel:               kernel(phi)
     preimage:             preimage(phi,I)
-    surejectivity test:   issurjective(phi)
+    surjectivity test:   issurjective(phi)
+
+## %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Primary Decomposition for ideals
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Christian and Dan, with the help of Claus (julia/OSCAR) and Gerhard, Hans, Wolfram (algorithms), will provide the following functionality (Claus and Christian will discuss on how to realize different methods (algorithms) and options in OSCAR), taken from primdec.lib, if not otherwise mentioned:
+
+Complete primary decomposition
+
+    primary_decomposition(I)   --->  primdecGTZ(I) by default if I is polynomial ring over field
+                                     primdecSY(I) if user writes method = SY
+				     primdecZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+
+Minimal associated primes
+
+    minimal_primes(I)          --->  minAssGTZ(I) by default if I is polynomial ring over field
+                                     minAssChar(I) if user writes method = charSets (or whatever is agreed upon here)
+				     minAssZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+
+Radical
+
+    radical(I)                 ---> radical(I) if I is polynomial ring over field
+                                    radicalZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+
+Equidimensional decomposition variants
+
+     weak_equidimensional_decomposition(I)          --->  equidim(I) if I is polynomial ring over field
+
+     equidimensional_hull(I)                        --->  equidimMax(I) if I is polynomial ring over field
+                                                    --->  equidimZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+
+     radical_equidimensional_hull(I)                --->  equiRadical(I)        
+
+     decomposition_radical_equidimensional_hull(I)  --->  prepareAss(I)      
+
+Absolute primary decomposition
+
+    absolute_primary_decomposition(I)               --->  absPrimdecGTZ   
+
+
 
 ## Algebraic Schemes
 
