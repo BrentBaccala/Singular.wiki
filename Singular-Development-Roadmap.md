@@ -212,7 +212,7 @@ ideals and ring maps
     preimage:             preimage(phi,I)
     surjectivity test:   issurjective(phi)
 
-## Normalization
+## Normalization of rings
 
 Dan is about to provide the following functionality taken from normal.lib (later: include different options):
 
