@@ -246,7 +246,7 @@ Equidimensional decomposition
 
 Absolute primary decomposition
 
-    absolute_primary_decomposition(I)               --->  absPrimdecGTZ   
+    absolute_primary_decomposition(I)               --->  absPrimdecGTZ(I)  
 
 
 
