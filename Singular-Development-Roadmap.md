@@ -212,6 +212,12 @@ ideals and ring maps
     preimage:             preimage(phi,I)
     surjectivity test:   issurjective(phi)
 
+## Normalization
+
+Dan is about to provide the following functionality taken from normal.lib (later: include different options):
+
+normalization(R)   --->  normal(I)       
+
 ## Primary Decomposition for ideals
 
 Christian and Dan, with the help of Claus (julia/OSCAR) and Gerhard, Hans, Wolfram (algorithms), will provide the following functionality (Claus and Christian will discuss on how to realize the use of different methods (algorithms) and options in OSCAR), taken from primdec.lib, if not otherwise mentioned:
