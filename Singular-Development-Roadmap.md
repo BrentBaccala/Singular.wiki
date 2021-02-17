@@ -212,11 +212,9 @@ ideals and ring maps
     preimage:             preimage(phi,I)
     surjectivity test:   issurjective(phi)
 
-## %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-Primary Decomposition for ideals
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+## Primary Decomposition for ideals
 
-Christian and Dan, with the help of Claus (julia/OSCAR) and Gerhard, Hans, Wolfram (algorithms), will provide the following functionality (Claus and Christian will discuss on how to realize different methods (algorithms) and options in OSCAR), taken from primdec.lib, if not otherwise mentioned:
+Christian and Dan, with the help of Claus (julia/OSCAR) and Gerhard, Hans, Wolfram (algorithms), will provide the following functionality (Claus and Christian will discuss on how to realize the use of different methods (algorithms) and options in OSCAR), taken from primdec.lib, if not otherwise mentioned:
 
 Complete primary decomposition
 
