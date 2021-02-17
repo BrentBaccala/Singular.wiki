@@ -220,7 +220,6 @@ Complete primary decomposition
 
     primary_decomposition(I)   --->  primdecGTZ(I) by default if I is polynomial ring over field
                                      primdecSY(I) if user writes method = SY
-
 				     primdecZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
 
 Minimal associated primes
