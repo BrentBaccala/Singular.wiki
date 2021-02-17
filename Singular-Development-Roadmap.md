@@ -216,7 +216,7 @@ ideals and ring maps
 
 Dan is about to provide the following functionality taken from normal.lib (later: include different options):
 
-normalization(R)   --->  normal(I)       
+    normalization(R)   --->  normal(I)       
 
 ## Primary Decomposition for ideals
 
