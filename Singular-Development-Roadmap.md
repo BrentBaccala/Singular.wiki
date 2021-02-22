@@ -130,7 +130,9 @@ LETTERPLACE: (Two-sided) Groebner bases in the free algebra and the normal form 
 factorization.
 
 To start with something easy but reasonable, let us offer the computation of the Bernstein-Sato ideal of an affine map.
-Function BernsteinSatoIdealOfAMorphism(F)
+
+    Function bernstein_sato_ideal_of_morphism(F)
+
 Input: an ideal F=<f_1,\ldots,f_m> in a commutative ring Q[x_1,\ldots,x_n]
 Output: an ideal B in a commutative ring Q[s_1,\ldots,s_m] (variables s_i correspond to the generators f_i)
 internally, a couple of noncommutative PLURAL algebras will be created and several noncommutative 
