@@ -46,13 +46,11 @@ This version of the instructions was tested on Windows 7 with Singular 4.0/Windo
    * `cd Singular`
    * `./autogen.sh`
    * `./configure -C --enable-gfanlib --disable-p-procs-dynamic --enable-p-procs-static --with-builtinmodules=gfanlib,gitfan,interval,loctriv,partialgb,syzextra,customstd,cohomo,subsets,freealgebra,systhreads --without-python --without-pythonmodule`
-   * `make -j 2`
-   * `make install`
-   Note for Singular 4.2:
    * for a statically linked binary of Singular, use the followowing additinal configure option:
       --disable-shared
    * for a dynamically linked binary of Singular, use the followowing additinal configure options:
       --disable-static --disable-cf-inline
+   * 'make install'
        
 5. Run the Singular binary
     (this should now be located in the folder /usr/local/bin in your home directory):
