@@ -2,20 +2,11 @@ Note: Singular release 4.0.2 is available as package on both 32 bit and 64 bit C
 
 https://cygwin.com/ml/cygwin-announce/2015-05/msg00041.html
 
-Also available at that date were:
-
-* 4ti2-1.6.2-1
-* cddlib-094g-1
-* ntl-8.1.2-1
-* flint-2.4.5-1
-* surf-1.0.6-1 
-
-
 This page describes the installation of Singular from the latest sources from GitHub on Windows 64-bit systems using Cygwin64.
 
 Use this if you need a feature introduced after the last release or if you want to develop for Singular.
 
-This version of the instructions was tested on Windows 7 with Singular 4.0
+This version of the instructions was tested on Windows 7 with Singular 4.0/Windows 10 with Singular 4.2
 
 1. Run `setup-x86_64.exe` and install (in addition to the standard selection) the following packages (you will be asked to resolve dependencies, answer yes):
 
@@ -29,7 +20,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.0
 
    c. Scientific libraries used by Singular:
 
-      `libgmp-devel`, `libmpfr-devel`, `mpfr`, `libntl-devel`, `cddlib-devel`, `libflint-devel`
+      `libgmp-devel`, `libmpfr-devel`, `mpfr`, `libntl-devel`, `cddlib-devel`, `libflint-devel`, 'lib4ti2-devel'
 
 2. Clone Singular from the git repository:
 
@@ -47,25 +38,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.0
    Download Singular from the git repository:
    * `git clone https://github.com/Singular/Singular.git`
 
-   If you want to update to the latest version in the future use `git pull` and do step 6 (compiling Singular) again.
-
-
-3. Download and install 4ti2 (used by some Singular commands for lattice computations):
-
-   Create a directory and download 4ti2:
-   * `mkdir 4ti2`
-   * `cd 4ti2`
-   * `wget http://www.4ti2.de/version_1.6/4ti2-1.6.tar.gz`
-   * `tar xvfz 4ti2-1.6.tar.gz`
-   * `cd 4ti2-1.6`
-
-   Compile 4ti2:
-   * `./configure`
-   * `make`
-   * `make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
-
-   Return to the folder Singular4:
-   * `cd ../../`
+   If you want to update to the latest version in the future use `git pull` and do step 4 (compiling Singular) again.
 
 4. Compile Singular:
 
@@ -76,9 +49,9 @@ This version of the instructions was tested on Windows 7 with Singular 4.0
    * `make -j 2`
    * `make install`
    Note for Singular 4.2:
-    * for a statically linked binary of Singular, use the followowing additinal configure option:
+   * for a statically linked binary of Singular, use the followowing additinal configure option:
       --disable-shared
-    * for a dynamically linked binary of Singular, use the followowing additinal configure options:
+   * for a dynamically linked binary of Singular, use the followowing additinal configure options:
       --disable-static --disable-cf-inline
        
 5. Run the Singular binary
