@@ -121,13 +121,20 @@ Hans ?
 
 Roadmap for data structures to be created in OSCAR and functionality to be wrapped:
 
-Viktor:
+Viktor: 
 
 PLURAL: first Bernstein-Sato theories (for a hypersurface, for an ideal resp. morphism, for a variety);
 factorization (of functional operators like differential, recurrence etc.)
 
 LETTERPLACE: (Two-sided) Groebner bases in the free algebra and the normal form (division algorithm), then bi-syzygies and bi-lifts;
 factorization.
+
+To start with something easy but reasonable, let us offer the computation of the Bernstein-Sato ideal of an affine map.
+Function BernsteinSatoIdealOfAMorphism(F)
+Input: an ideal F=<f_1,\ldots,f_m> in a commutative ring Q[x_1,\ldots,x_n]
+Output: an ideal B in a commutative ring Q[s_1,\ldots,s_m] (variables s_i correspond to the generators f_i)
+internally, a couple of noncommutative PLURAL algebras will be created and several noncommutative 
+Groebner bases will be computed.
 
 
 # Necessary Data Structures in OSCAR to wrap the libraries and procedures to be wrapped
