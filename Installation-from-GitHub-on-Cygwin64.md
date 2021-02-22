@@ -50,7 +50,7 @@ This version of the instructions was tested on Windows 7 with Singular 4.0/Windo
       `--disable-shared`
    * for a dynamically linked binary of Singular, use the followowing additinal configure options:
       `--disable-static --disable-cf-inline`
-   * 'make install'
+   * `make install`
        
 5. Run the Singular binary
     (this should now be located in the folder /usr/local/bin in your home directory):
