@@ -249,7 +249,7 @@ Minimal associated primes
 Radical
 
     radical(I)                 ---> radical(I) if I is polynomial ring over field
-                                    radicalZ(I) taken from primdecint.lib if I is from polynomial ring over the integers
+                                    radicalZ(I) taken from primdecint.lib if I is from polynomial ring over integers
 
 Equidimensional decomposition
 
