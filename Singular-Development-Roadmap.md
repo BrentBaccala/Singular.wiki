@@ -236,27 +236,27 @@ Christian and Dan, with the help of Claus (julia/OSCAR) and Gerhard, Hans, Wolfr
 
 Complete primary decomposition
 
-    primary_decomposition(I)   --->  primdecGTZ(I) by default if I is polynomial ring over field
+    primary_decomposition(I)   --->  primdecGTZ(I) by default if I is from polynomial ring over field
                                      primdecSY(I) if user writes method = SY
-				     primdecZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+				     primdecZ(I) taken from primdecint.lib if I is from polynomial ring over integers
 
 Minimal associated primes
 
-    minimal_primes(I)          --->  minAssGTZ(I) by default if I is polynomial ring over field
+    minimal_primes(I)          --->  minAssGTZ(I) by default if I is from polynomial ring over field
                                      minAssChar(I) if user writes method = charSets (or whatever is agreed upon here)
-				     minAssZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+				     minAssZ(I) taken from primdecint.lib if I is from polynomial ring over integers
 
 Radical
 
     radical(I)                 ---> radical(I) if I is polynomial ring over field
-                                    radicalZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+                                    radicalZ(I) taken from primdecint.lib if I is from polynomial ring over the integers
 
 Equidimensional decomposition
 
-     weak_equidimensional_decomposition(I)          --->  equidim(I) if I is polynomial ring over field
+     weak_equidimensional_decomposition(I)          --->  equidim(I) 
 
-     equidimensional_hull(I)                        --->  equidimMax(I) if I is polynomial ring over field
-                                                    --->  equidimZ(I) taken from primdecint.lib(I) if I is polynomial ring over the integers
+     equidimensional_hull(I)                        --->  equidimMax(I) if I is from polynomial ring over field
+                                                    --->  equidimZ(I) taken from primdecint.lib if I is from polynomial ring over integers
 
      radical_equidimensional_hull(I)                --->  equiRadical(I)        
 
