@@ -272,7 +272,8 @@ Absolute primary decomposition
 
 Schemes in Charts, fundamental birational constructions (blowups, contraction, etc).
 
-Applications: resolution of singularities, cohomology (local) 
+Applications: resolution of singularities, cohomology (local), computation of linear systems, elliptically fibered K3 surfaces
+
 
 More details what is needed for elliptic fibrations. 
 - basic functionality for elliptic curves over (1D-function-)fields:  
@@ -286,6 +287,45 @@ More details what is needed for elliptic fibrations.
 - birational maps, that is, computations with function fields in several variables could sometimes be convenient ... though maybe too inefficient?
 
 More details what is needed for resolution. Anne?
+
+Some detail on how an implementation may look like.
+
+Affine schemes
+Consists of the following data:
+
+    base ring
+    ambient polynomial algebra over a base ring
+    ideal
+    hash?
+    special type for principal open subsets?
+
+Morphisms of affine schemes
+
+    abstract type
+    domain -> affine scheme
+    codomain -> affine scheme
+    the associated algebra homomorphism
+    concrete types: isomorphism (knows about its inverse), open inclusion, closed embedding
+
+glueing affine schemes
+We work with principal open subsets D(f) where f is an element of the coordinate ring.
+We want to glue the arffine schemes U and V along W=U \cap V .
+We have two representations for W as principal open subsets. One as
+
+    U_f = U \cap D(f)
+    V_g = V \cap D(g)
+    The glueing should consist of the following data:
+    the inclusions U_f -> U and V_g -> V
+    and an isomorphism U_f -> V_g.
+
+open subsets of a (noetherian) affine scheme X=Spec R
+
+    an open subset U is written as U\V(J) for some ideal J of R
+    If J = (f1,...,fn), then U is the union of the D(f1),...,D(fn).
+    want the global section functor for such an open subset.
+    Tool: Cech complex indexed by f1,...,fn
+
+
 
 ## Global geometry
 
