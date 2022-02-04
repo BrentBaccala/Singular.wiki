@@ -22,11 +22,11 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
       * `sudo apt-get install libcdd-dev`
       * `sudo apt-get install libntl-dev`
       * `sudo apt-get install flint-dev`
-      * `sudo apt-get install 4ti2`  (optional)
- 
+      
    c. Third party math software called by Singular:
       * `sudo apt-get install graphviz` (visualization of graphs)
-
+      * `sudo apt-get install 4ti2`  (optional)
+ 
 2. Download Singular:
 
    Create a directory for the Singular binaries, we use here `Singular4` in your home directory:
