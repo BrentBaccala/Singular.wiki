@@ -21,6 +21,8 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
       * `sudo apt-get install libmpfr-dev`
       * `sudo apt-get install libcdd-dev`
       * `sudo apt-get install libntl-dev`
+      * `sudo apt-get install flint-dev`
+      * `sudo apt-get install 4ti2`  (optional)
  
    c. Third party math software called by Singular:
       * `sudo apt-get install graphviz` (visualization of graphs)
@@ -38,61 +40,28 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `mkdir Singular4`
    * `cd Singular4`
 
-   Download Singular and unpack:
+   Download Singular and unpack (substitute 4-0-0 with the current version)
    * `wget ftp://jim.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/singular-4.0.0.tar.gz`
    * `tar xvfz singular-4.0.0.tar.gz`
    
    Although you can now compile Singular, we strongly recommend to install FLINT (otherwise some features will not be available).
 
-3. Download and build Flint:
 
-   Create a directory and download Flint:
-   * `mkdir flint`
-   * `cd flint`
-   * `wget ftp://jim.mathematik.uni-kl.de/pub/Math/Singular/src/4-0-0/flint-2.4-beta1.tar.gz`
-   * `tar xvfz flint-2.4-beta1.tar.gz`
-   * `cd flint-2.4`
-
-   Compile Flint and install into the folder tmp in your home directory
-   * `./configure --with-gmp=/usr --prefix=$HOME/tmp --disable-shared --with-mpfr=/usr`
-   * `make -j 2`
-   * `make install`
-
-   Return to the folder Singular4:
-   * `cd ../../`
-
-4. Download and install 4ti2 (used by some Singular commands for lattice computations):
-
-   Create a directory and download 4ti2:
-   * `mkdir 4ti2`
-   * `cd 4ti2`
-   * `wget http://www.4ti2.de/version_1.6/4ti2-1.6.tar.gz`
-   * `tar xvfz 4ti2-1.6.tar.gz`
-   * `cd 4ti2-1.6`
-
-   Compile 4ti2:
-   * `./configure`
-   * `make`
-   * `sudo make install` (requires root permissions, if you don't have ask your administrator to install 4ti2)
-
-   Return to the folder Singular4:
-   * `cd ../../`
-
-5. Compile Singular:
+3. Compile Singular:
 
    We specify the location of Flint (tmp in your home directory) and the location to install the Singular binaries (Singular4 in your home directory). 
 
    We also build the gfanlib extension for convex polyhedral computations. To load this extension in Singular, do `LIB "gfanlib.so";`:
    * `cd singular-4.0.0`
-   * `./configure --with-flint=$HOME/tmp --enable-gfanlib --prefix=$HOME/Singular4`
+   * `./configure --enable-gfanlib --prefix=$HOME/Singular4`
    * `make -j 2`
    * `make install`
 
-6. Run the Singular binary:
+4. Run the Singular binary:
   
    This should be located in the folder Singular4 in your home directory.
    * `cd`
    * `./Singular4/bin/Singular`
 
-7. If you want to use the plotting tools Surfer and Surf follow these [[instructions|Installation of Surfer on Debian]].
+5. If you want to use the plotting tools Surfer and Surf follow these [[instructions|Installation of Surfer on Debian]].
 
