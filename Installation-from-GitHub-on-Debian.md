@@ -52,7 +52,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd Singular4`
 
    Download Singular from the git repository:
-   * `git clone https://github.com/Singular/Sources.git`
+   * `git clone https://github.com/Singular/Singular.git`
    
    If you want to update to the latest version in the future use `git pull` and do step 4 (compiling Singular) again.
 
