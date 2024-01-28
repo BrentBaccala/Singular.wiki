@@ -84,7 +84,7 @@ People (lmonade):
 * Burcin Erocal <burcin@erocal.org>
 * Sebastian Gutsche <sebastian.gutsche@rwth-aachen.de>
 * Simon King <simon.king@uni-jena.de>
-* Alexander Konovalov <alexk@mcs.st-andrews.ac.uk>
+* Olexandr Konovalov <obk1@st-andrews.ac.uk>
 * Benjamin Lorenz <blorenz@math.uni-frankfurt.de>
 * Yue Ren <yue.ren.kl@googlemail.com>
 * Flavia Stan <flavia.stan@gmail.com>
