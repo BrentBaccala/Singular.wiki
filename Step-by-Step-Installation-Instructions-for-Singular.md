@@ -43,4 +43,4 @@ Do this if you just want to use Singular.
 
 * Step by step instructions for Windows systems
 
-* [[Step by step instructions for Mac systems|https://github.com/Singular/Sources/wiki/Singular-distribution-for-Mac-OS-X]]
+* [[Step by step instructions for Mac systems|Singular distribution for Mac OS X]]
