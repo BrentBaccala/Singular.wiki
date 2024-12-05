@@ -1,6 +1,6 @@
 These are the generic installation instructions for experts, see 
 
-[Step by Step Installation Instructions for Singular](Step by Step Installation Instructions for Singular) 
+[[Step by Step Installation Instructions for Singular]]
 
 for step by step instructions.
 
