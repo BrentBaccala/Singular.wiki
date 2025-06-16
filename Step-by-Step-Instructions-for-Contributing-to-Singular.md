@@ -85,12 +85,13 @@ If you have written a Singular library and would like this to become part of Sin
     c. Run the test file and check for errors:
        * `regress.cmd -s $HOME/Singular4/bin/Singular Short/nameoftestfile.tst` where `nameoftestfile.tst` is the name of the test file.
 
-    If you did more serious changes in the system, you can run all tests available at once on our continuous integration server. You will need an account there. Please contact us if you want to do that.
+    If you did more serious changes in the system, you can run all tests available at once on [GitHub's continuous integration server](GitHub-Continuous-Integration.md)
 
 11. Create a pull request to ask for transfer of your changes to the main Singular repository:
     * log into GitHub
-    * click on you username
+    * click on your username
     * click on `Sources` in the lefthand list (popular repositories)
     * click on `compare` in the header of the list of files to see your changes.
     * click `Create pull request` to open a pull request. Write a message which describes your changes and click `Send pull request` to finish.
+    * GitHub's continuous integration system will run its test suite on the new pull request and email you the results
     * some people may start discussing with you in the instant messaging system of github about your changes. In this case you should be notified via email. You will also receive an email when your changes have been merged into the main Singular repository.
