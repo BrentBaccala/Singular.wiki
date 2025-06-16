@@ -8,13 +8,13 @@ Any pull request submitted to the main Singular repository will trigger a run of
 Any additional commits pushed to an existing pull request will trigger another test run.
 
 To run the test suite on your own GitHub branch, do this:
-* log into GitHub
-* if you haven't done so already, navigate to the Singular repository and create your own forked copy by clicking on the `Fork` button
-* push the code you want tested to your forked copy of Singular
-* navigate to your forked copy of Singular and click on `Actions`
-* click on `Run tests`
-* click on the `Run workflow` pulldown menu, select the branch you want to run the tests on, then click on `Run workflow`
-* the new workflow run will appear on the list of workflow runs; click on it to observe it while running
+1. log into GitHub
+1. if you haven't done so already, navigate to the Singular repository and create your own forked copy by clicking on the `Fork` button
+1. push the code you want tested to a branch of your forked copy of Singular
+1. navigate to your forked copy of Singular and click on `Actions`
+1. click on `Run tests`
+1. click on the `Run workflow` pulldown menu, select the branch you want to run the tests on, then click on `Run workflow`
+1. the new workflow run will appear on the list of workflow runs; click on it to observe it while running
 
 If the test suite fails, the workflow log will likely provide an explanation for why.  If it's not clear
 why tests are failing, an option is available when running the workflow to start an ssh server on the
